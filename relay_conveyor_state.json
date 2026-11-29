@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-11-29T08:09:27.938Z",
+  "updated_at": "2026-11-29T17:18:19.763Z",
   "total_carts": 516,
-  "cursor_index": 113,
-  "last_chain_hash": "4a7df65bbfe8f4f6a8663d14bf06c1c47fc4cfb422314979d2b4d7464d94840c",
-  "total_bytes_mined": 3133983,
+  "cursor_index": 114,
+  "last_chain_hash": "6156ef6075c93d137bd37417a4469a2b4aec1404c2c56f0c5e855c47a0b8d5d6",
+  "total_bytes_mined": 3153716,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1360,6 +1360,18 @@
       "bytes_harvested": 20525,
       "prev_chain_hash": "2af75b3dec73fb38",
       "chain_hash": "4a7df65bbfe8f4f6"
+    },
+    {
+      "shift_number": 114,
+      "cart_id": "CART-0114",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Beyond the Sun (BGG Rank #2020)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-9E8D-0782-1086",
+      "timestamp": "2026-11-29T17:18:19.763Z",
+      "bytes_harvested": 19733,
+      "prev_chain_hash": "4a7df65bbfe8f4f6",
+      "chain_hash": "6156ef6075c93d13"
     }
   ],
   "carts": [

@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-11-29T08:09:28.000Z",
-  "total_bulletins": 113,
+  "updated_at": "2026-11-29T17:18:19.856Z",
+  "total_bulletins": 114,
   "auto_forged_ring_nodes_count": 7,
   "canary_telemetry_summary": {
     "total_hits": 150,
@@ -2986,6 +2986,31 @@
           "Card/Tile Exception Precedence vs. Core Rules"
         ],
         "top_thread_subject": "Integrated setup instructions now available!"
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0114",
+      "posted_at": "2026-11-29T17:18:19.763Z",
+      "source_cart_or_bounty": "CART-0114",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Beyond the Sun",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-9E8D-0782-1086",
+      "chain_hash": "6156ef6075c93d137bd37417a4469a2b4aec1404c2c56f0c5e855c47a0b8d5d6",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: Beyond the Sun (BGG #317985) — Card/Tile Exception Precedence vs. Core Rules",
+      "pattern_summary": "Decoded 213 rules threads (1153 posts) for Beyond the Sun (Designers: Dennis K. Chan). Primary rules-friction pattern: Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: \"Guild Tile Cover\" (28👍, 23 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 317985,
+        "bgg_rank": 114,
+        "avg_rating": 7.86,
+        "total_rules_threads": 213,
+        "total_rules_posts": 1153,
+        "friction_categories": [
+          "Card/Tile Exception Precedence vs. Core Rules"
+        ],
+        "top_thread_subject": "Guild Tile Cover"
       },
       "auto_forged_nodes": []
     }
