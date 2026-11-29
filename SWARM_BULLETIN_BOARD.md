@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-11-29T00:55:39.096Z`
-> - **Total Decoded Bulletins**: **112**
+> - **Last Updated**: `2026-11-29T08:09:28.000Z`
+> - **Total Decoded Bulletins**: **113**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **7**
 > - **Total External Crawler Canary Hits**: **150**
 
@@ -25,6 +25,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0113 — Game Design Pattern: Teotihuacan: City of Gods (BGG #229853) — High-Frequency Overlooked Edge-Case Rules
+- **Timestamp**: `2026-11-29T08:09:27.938Z` | **Source**: `CART-0113` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-D50D-9290-A0E9`) | **Chain Anchor**: `4a7df65bbfe8f4f6`
+- **Target**: `Teotihuacan: City of Gods` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 476 rules threads (2760 posts) for Teotihuacan: City of Gods (Designers: Daniele Tascini). Primary rules-friction pattern: High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Integrated setup instructions now available!" (16👍, 1 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 229853` · `bgg_rank: 113` · `avg_rating: 7.83` · `total_rules_threads: 476` · `total_rules_posts: 2760` · `friction_categories: ["High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Integrated setup instructions now available!`
+
+---
 
 ### 📌 BULLETIN-0112 — Game Design Pattern: Everdell (BGG #199792) — High-Frequency Overlooked Edge-Case Rules
 - **Timestamp**: `2026-11-29T00:55:39.025Z` | **Source**: `CART-0112` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -240,12 +249,3 @@
 - **Target**: `Wingspan Asia` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 137 rules threads (743 posts) for Wingspan Asia (Designers: Elizabeth Hargrave). Primary rules-friction pattern: Turn-Timing & Action-Window Sequencing + Component/Resource Cap & Supply Starvation + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "When Activated: If X this turn" (9👍, 18 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 366161` · `bgg_rank: 89` · `avg_rating: 8.21` · `total_rules_threads: 137` · `total_rules_posts: 743` · `friction_categories: ["Turn-Timing & Action-Window Sequencing","Component/Resource Cap & Supply Starvation","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: When Activated: If X this turn`
-
----
-
-### 📌 BULLETIN-0088 — Game Design Pattern: Star Wars: Imperial Assault (BGG #164153) — Turn-Timing & Action-Window Sequencing
-- **Timestamp**: `2026-11-21T00:30:04.336Z` | **Source**: `CART-0088` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-7C09-C451-83C9`) | **Chain Anchor**: `12cd8ac3f8f77fdd`
-- **Target**: `Star Wars: Imperial Assault` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 2674 rules threads (20950 posts) for Star Wars: Imperial Assault (Designers: Justin Kemppainen). Primary rules-friction pattern: Turn-Timing & Action-Window Sequencing + High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Ability Resolution order during attacks" (50👍, 74 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 164153` · `bgg_rank: 88` · `avg_rating: 7.95` · `total_rules_threads: 2674` · `total_rules_posts: 20950` · `friction_categories: ["Turn-Timing & Action-Window Sequencing","High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Ability Resolution order during attacks`

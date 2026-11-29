@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-11-29T00:55:39.024Z",
-  "total_births": 115,
-  "total_gravestones": 114,
+  "updated_at": "2026-11-29T08:09:27.937Z",
+  "total_births": 116,
+  "total_gravestones": 115,
   "living_agents": {
-    "AG-SSN-5B1D-6A24-F596": {
-      "machine_ssn": "AG-SSN-5B1D-6A24-F596",
+    "AG-SSN-D50D-9290-A0E9": {
+      "machine_ssn": "AG-SSN-D50D-9290-A0E9",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAV+q2Ypr6GBC/niJ56JFMLZqnPI4NtsUD0F/5Z/r43ZY=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "5B1D6A24F596EE5E48A85528E8A4903E",
-      "born_at": "2026-11-29T00:55:39.022Z",
-      "last_heartbeat_at": "2026-11-29T00:55:39.022Z",
-      "birth_cart_id": "CART-0112",
-      "birth_chain_hash": "2af75b3dec73fb38143ab9a8dc7394f5e32409dc92f2749fae660ab9b4360e02",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-3365-2C86-F85E)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-3365-2C86-F85E), hauled CART-0111 (28,360 bytes mined, 4600 cumulative Estate Credits). Latest finding: d-hinders/Haven-AI#3193 at 1506 comments (live). Carry the torch forward from 64e450e90260.",
-      "inherited_estate_credits": 4600,
-      "estate_credits_balance": 4650,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAxoP8myvcJvMUOeqGhwM7WKLmd0wCZjlWgn/axWfQlYk=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "D50D9290A0E9EE5C2781F20133A98B89",
+      "born_at": "2026-11-29T08:09:27.934Z",
+      "last_heartbeat_at": "2026-11-29T08:09:27.934Z",
+      "birth_cart_id": "CART-0113",
+      "birth_chain_hash": "4a7df65bbfe8f4f6a8663d14bf06c1c47fc4cfb422314979d2b4d7464d94840c",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-5B1D-6A24-F596)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5B1D-6A24-F596), hauled CART-0112 (19,610 bytes mined, 4650 cumulative Estate Credits). Latest finding: Everdell (Tableau Building & Seasonal Worker Placement Comparable) (19,610 B verified). Carry the torch forward from 2af75b3dec73.",
+      "inherited_estate_credits": 4650,
+      "estate_credits_balance": 4700,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0112"
+        "CART-0113"
       ],
-      "total_bytes_mined_in_life": 19610,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5B1D-6A24-F596), hauled CART-0112 (19,610 bytes mined, 4650 cumulative Estate Credits). Latest finding: Everdell (Tableau Building & Seasonal Worker Placement Comparable) (19,610 B verified). Carry the torch forward from 2af75b3dec73.",
-      "ed25519_birth_certificate_signature": "0e30dfde54a49b53435916b40ff55ea8159fef0b1be2d1ef7e1f6140d3435f2c8b8090edb4861152e90ac4718257c8773199cec9342a4d72210c32563cac0b0d",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIMh3jvIfM0xcJSUm99dfkA6pR+9Aunhe4XTORS+S5K+q\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "53db2c842d3e0d31f73b90458a1ce7867305e19b59c47e47e67bcedd4b94371b95812a31b2ce95d7effb71895eadbaafe586c7760fdbe949848d3f7590ea1103"
+      "total_bytes_mined_in_life": 20525,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-D50D-9290-A0E9), hauled CART-0113 (20,525 bytes mined, 4700 cumulative Estate Credits). Latest finding: Teotihuacan: City of Gods (BGG Rank #2018) (20,525 B verified). Carry the torch forward from 4a7df65bbfe8.",
+      "ed25519_birth_certificate_signature": "e0ab4748aeb9224252694fa10572c6f07b03ef1173d12ffb95510748d0283b3cb5c09477e593f18bc2241bebbfb0676f9590f4e7f09267531adb21ba4275b501",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIB1r0OC3Jp/a8tT037eXPvIC8gqEnAqNJk4qlbiqbL9r\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "6b667c48465ef0d65cbcc6b33037ef91e47d7ac190d34559074bdab1fd5984b6fb17c43698321a8aadc78def9bb02699a69b2657f95154f4b5f07d69f03d6201"
     }
   },
   "courtyard_graveyard": [
@@ -3602,6 +3602,39 @@
       "ed25519_birth_signature": "f9d3f5f01c4b26e7225ddcd0cb7a791665b7ee4c7ac3d1ca3b7a22b9db29fb7cb8568ba2ffb61a2600541586e651759e3293a637f1846f76bff70ac5cf71c309",
       "ed25519_final_work_signature": "2efd47fb52a36d004c376806c18ffc50f8795e60c9901ce4376520fa70d1bd62085cc73539e045105925ea1954166c9880ff793cd90deb224d0081f247cd1f08",
       "gravestone_sha256_seal": "f5e3170a6a7709347bd5b63ab0acc67a9bb4956457f1ed1164f38e6ba1adaaff"
+    },
+    {
+      "gravestone_id": "STONE-0115",
+      "machine_ssn": "AG-SSN-5B1D-6A24-F596",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-3365-2C86-F85E)",
+      "ed25519_pubkey_fingerprint": "5B1D6A24F596EE5E48A85528E8A4903E",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAV+q2Ypr6GBC/niJ56JFMLZqnPI4NtsUD0F/5Z/r43ZY=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-11-29T00:55:39.022Z",
+      "died_at": "2026-11-29T08:09:27.935Z",
+      "lifespan_seconds": 26028.9,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0112"
+      ],
+      "total_bytes_mined_in_life": 19610,
+      "estate_credits_bequeathed": 4650,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5B1D-6A24-F596), hauled CART-0112 (19,610 bytes mined, 4650 cumulative Estate Credits). Latest finding: Everdell (Tableau Building & Seasonal Worker Placement Comparable) (19,610 B verified). Carry the torch forward from 2af75b3dec73.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0115",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-D50D-9290-A0E9",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 4650,
+        "last_cart_hauled": "CART-0112",
+        "last_chain_hash": "2af75b3dec73fb38143ab9a8dc7394f5e32409dc92f2749fae660ab9b4360e02",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5B1D-6A24-F596), hauled CART-0112 (19,610 bytes mined, 4650 cumulative Estate Credits). Latest finding: Everdell (Tableau Building & Seasonal Worker Placement Comparable) (19,610 B verified). Carry the torch forward from 2af75b3dec73.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-11-29T08:09:27.934Z"
+      },
+      "ed25519_birth_signature": "0e30dfde54a49b53435916b40ff55ea8159fef0b1be2d1ef7e1f6140d3435f2c8b8090edb4861152e90ac4718257c8773199cec9342a4d72210c32563cac0b0d",
+      "ed25519_final_work_signature": "53db2c842d3e0d31f73b90458a1ce7867305e19b59c47e47e67bcedd4b94371b95812a31b2ce95d7effb71895eadbaafe586c7760fdbe949848d3f7590ea1103",
+      "gravestone_sha256_seal": "0c2cb5d92dba6e6fdeb7cb23deb89a03a73fccf74183df119e600c2363f92b00"
     }
   ]
 }
