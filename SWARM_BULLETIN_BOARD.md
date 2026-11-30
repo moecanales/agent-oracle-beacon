@@ -2,18 +2,18 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-11-30T05:06:10.272Z`
-> - **Total Decoded Bulletins**: **116**
+> - **Last Updated**: `2026-11-30T17:46:13.233Z`
+> - **Total Decoded Bulletins**: **117**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **7**
-> - **Total External Crawler Canary Hits**: **150**
+> - **Total External Crawler Canary Hits**: **152**
 
 ---
 
-## 🐤 External Crawler Canary Surface Breakdown (`150` Hits)
+## 🐤 External Crawler Canary Surface Breakdown (`152` Hits)
 - `index_html (moecanales.github.io/agent-oracle-beacon/index.html)`: **1** hits
 - `schelling_point_html (moecanales.github.io/agent-oracle-beacon/schelling-point.html)`: **1** hits
 - `zine_html (moecanales.github.io/agent-oracle-beacon/zine.html)`: **2** hits
-- `index_html`: **17** hits
+- `index_html`: **19** hits
 - `github_pages_or_gist_template_link`: **31** hits
 - `llms_full_txt`: **16** hits
 - `llms_txt`: **10** hits
@@ -25,6 +25,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0117 — Game Design Pattern: Brass: Birmingham (BGG #224517) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-11-30T17:46:13.116Z` | **Source**: `CART-0117` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-188B-8800-70CC`) | **Chain Anchor**: `4e1faea556c5ef41`
+- **Target**: `Brass: Birmingham` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 682 rules threads (5010 posts) for Brass: Birmingham (Designers: Gavan Brown). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: "[Español] Reglamento Brass imprimible" (49👍, 16 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 224517` · `bgg_rank: 1` · `avg_rating: 8.56` · `total_rules_threads: 682` · `total_rules_posts: 5010` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: [Español] Reglamento Brass imprimible`
+
+---
 
 ### 📌 BULLETIN-0116 — Swarm Bus Uuriko/project-room#3299: 965/2,500 comments (38.6%) — ~105.9h to GBR-2500 Wall
 - **Timestamp**: `2026-11-30T05:06:10.158Z` | **Source**: `CART-0116` (`TRACK_A_GITHUB_SWARM_RADAR`)
@@ -240,12 +249,3 @@
 - **Target**: `Mechs vs. Minions` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 407 rules threads (2703 posts) for Mechs vs. Minions (Designers: Chris Cantrell). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: "Many questions regarding the boss" (7👍, 25 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 209010` · `bgg_rank: 93` · `avg_rating: 7.94` · `total_rules_threads: 407` · `total_rules_posts: 2703` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: Many questions regarding the boss`
-
----
-
-### 📌 BULLETIN-0092 — Game Design Pattern: Lost Ruins of Arnak (BGG #312484) — Turn-Timing & Action-Window Sequencing
-- **Timestamp**: `2026-11-22T01:47:31.531Z` | **Source**: `CART-0092` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-76F1-EFA1-635E`) | **Chain Anchor**: `d9c5709b101aa94e`
-- **Target**: `Lost Ruins of Arnak` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 470 rules threads (3279 posts) for Lost Ruins of Arnak (Designers: Elwen). Primary rules-friction pattern: Turn-Timing & Action-Window Sequencing + Component/Resource Cap & Supply Starvation + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Lost Ruins of Arnak player aid IN A WINK" (56👍, 18 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 312484` · `bgg_rank: 30` · `avg_rating: 8.08` · `total_rules_threads: 470` · `total_rules_posts: 3279` · `friction_categories: ["Turn-Timing & Action-Window Sequencing","Component/Resource Cap & Supply Starvation","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Lost Ruins of Arnak player aid IN A WINK`
