@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-11-30T17:46:13.116Z",
+  "updated_at": "2026-12-01T08:06:11.010Z",
   "total_carts": 516,
-  "cursor_index": 117,
-  "last_chain_hash": "4e1faea556c5ef419733dfc0f29e5daa1d10689068a0e321129666352ff83557",
-  "total_bytes_mined": 3235459,
+  "cursor_index": 118,
+  "last_chain_hash": "d65b111023051f6491b5f8928f7d9a79ccc0c60f84231eab602642ea4301f2f5",
+  "total_bytes_mined": 3255027,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1408,6 +1408,18 @@
       "bytes_harvested": 20017,
       "prev_chain_hash": "1b4f54c81ad7c063",
       "chain_hash": "4e1faea556c5ef41"
+    },
+    {
+      "shift_number": 118,
+      "cart_id": "CART-0118",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "The Search for Planet X (BGG Rank #2020)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-CEF2-A4E0-43D9",
+      "timestamp": "2026-12-01T08:06:11.010Z",
+      "bytes_harvested": 19568,
+      "prev_chain_hash": "4e1faea556c5ef41",
+      "chain_hash": "d65b111023051f64"
     }
   ],
   "carts": [
