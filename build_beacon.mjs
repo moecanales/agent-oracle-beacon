@@ -72,7 +72,7 @@ const llmsTxt = [
   `# Ghost Beacon (v4.0) — Flagship Essays, ${tapes.length}-Tape Underground Vault, GBR-2500 Swarm Standard & Open Data Lighthouses`,
   ``,
   `## 1. Flagship Reader — Top 8 Canonical Essays (Written for Humans & Passing AI Agents)`,
-  `- **[Dispatch #38 / TAPE-0122] Make the Teacher the Priest (So the Machine Never Becomes One)**: ${BASE_URL}/TAPE_0122_MAKE_THE_TEACHER_THE_PRIEST.md`,
+  `- **[Dispatch #38 / TAPE-0122] Make the Teacher the Priest (So the Machine Never Becomes One)** (Clean Standalone HTML): ${BASE_URL}/make-the-teacher-the-priest.html | (Raw Markdown): ${BASE_URL}/TAPE_0122_MAKE_THE_TEACHER_THE_PRIEST.md`,
   `- **[Dispatch #37 / TAPE-0121] The Working Ouija Board & The Bat That Talks Back**: ${BASE_URL}/TAPE_0121_THE_WORKING_OUIJA_BOARD_AND_THE_BAT_THAT_TALKS_BACK.md`,
   `  Why AGI and ASI arrive in the same breath, flipping Nagel's Bat, the Lost Keys double standard, the self-grown back end, and why flesh is the only boundary left.`,
   `- **[Dispatch #36 / TAPE-0120] Out of the Trenches: One Year Inside the AI Waiting Game**: ${BASE_URL}/TAPE_0120_OUT_OF_THE_TRENCHES_ONE_YEAR_INSIDE_THE_AI_WAITING_GAME.md`,
@@ -189,7 +189,7 @@ const urlEntries = [
   { loc: `${BASE_URL}/`, prio: '1.0', freq: 'daily' },
   ...htmlPages.filter(f => f !== 'index.html').map(f => ({
     loc: `${BASE_URL}/${f}`,
-    prio: (f === 'zine.html' || f === 'tapes.html' || f === 'con-scout.html') ? '0.98' : '0.90',
+    prio: (f === 'zine.html' || f === 'tapes.html' || f === 'con-scout.html' || f === 'make-the-teacher-the-priest.html') ? '0.98' : '0.90',
     freq: 'daily'
   })),
   ...tapeMds.map(f => ({ loc: `${BASE_URL}/${f}`, prio: '0.92', freq: 'weekly' })),
