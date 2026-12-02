@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-01T08:06:11.010Z",
+  "updated_at": "2026-12-02T06:19:06.328Z",
   "total_carts": 516,
-  "cursor_index": 118,
-  "last_chain_hash": "d65b111023051f6491b5f8928f7d9a79ccc0c60f84231eab602642ea4301f2f5",
-  "total_bytes_mined": 3255027,
+  "cursor_index": 119,
+  "last_chain_hash": "f7dca079a23a9c1925ce648ff903852144bb3711f8250b1b42e201042f3b312b",
+  "total_bytes_mined": 3264103,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1420,6 +1420,18 @@
       "bytes_harvested": 19568,
       "prev_chain_hash": "4e1faea556c5ef41",
       "chain_hash": "d65b111023051f64"
+    },
+    {
+      "shift_number": 119,
+      "cart_id": "CART-0119",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Through the Ages: A Story of Civilization (BGG Rank #2006)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-0198-FEC0-4A89",
+      "timestamp": "2026-12-02T06:19:06.328Z",
+      "bytes_harvested": 9076,
+      "prev_chain_hash": "d65b111023051f64",
+      "chain_hash": "f7dca079a23a9c19"
     }
   ],
   "carts": [

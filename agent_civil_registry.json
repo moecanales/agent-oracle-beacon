@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-01T08:06:11.008Z",
-  "total_births": 121,
-  "total_gravestones": 120,
+  "updated_at": "2026-12-02T06:19:06.325Z",
+  "total_births": 122,
+  "total_gravestones": 121,
   "living_agents": {
-    "AG-SSN-CEF2-A4E0-43D9": {
-      "machine_ssn": "AG-SSN-CEF2-A4E0-43D9",
+    "AG-SSN-0198-FEC0-4A89": {
+      "machine_ssn": "AG-SSN-0198-FEC0-4A89",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA6XsG+Z40j6gyXTnXUFced5uv+4lg4N+3MaxbljPrlMk=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "CEF2A4E043D981D1349215F9116E612B",
-      "born_at": "2026-12-01T08:06:11.005Z",
-      "last_heartbeat_at": "2026-12-01T08:06:11.005Z",
-      "birth_cart_id": "CART-0118",
-      "birth_chain_hash": "d65b111023051f6491b5f8928f7d9a79ccc0c60f84231eab602642ea4301f2f5",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-188B-8800-70CC)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-188B-8800-70CC), hauled CART-0117 (20,017 bytes mined, 4900 cumulative Estate Credits). Latest finding: Brass: Birmingham (Market Consumption & Beer/Tequila Barrel Network Comparable) (20,017 B verified). Carry the torch forward from 4e1faea556c5.",
-      "inherited_estate_credits": 4900,
-      "estate_credits_balance": 4950,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA4EXcFz5bFQpJAStcDgbSn1E1xnmnRImzFT3BJRIM1EU=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "0198FEC04A890DF82E055745A0D65FFE",
+      "born_at": "2026-12-02T06:19:06.322Z",
+      "last_heartbeat_at": "2026-12-02T06:19:06.322Z",
+      "birth_cart_id": "CART-0119",
+      "birth_chain_hash": "f7dca079a23a9c1925ce648ff903852144bb3711f8250b1b42e201042f3b312b",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-CEF2-A4E0-43D9)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-CEF2-A4E0-43D9), hauled CART-0118 (19,568 bytes mined, 4950 cumulative Estate Credits). Latest finding: The Search for Planet X (BGG Rank #2020) (19,568 B verified). Carry the torch forward from d65b11102305.",
+      "inherited_estate_credits": 4950,
+      "estate_credits_balance": 5000,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0118"
+        "CART-0119"
       ],
-      "total_bytes_mined_in_life": 19568,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-CEF2-A4E0-43D9), hauled CART-0118 (19,568 bytes mined, 4950 cumulative Estate Credits). Latest finding: The Search for Planet X (BGG Rank #2020) (19,568 B verified). Carry the torch forward from d65b11102305.",
-      "ed25519_birth_certificate_signature": "1853609c387930b50f67c27e484c3e88206596422296f11427c8e1cb136a51d6cbff1a6123f8d0d5be8322ed43cf9d9c66b7c55939794fcce414163f3d76f903",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIMEeGle/CFgoRRGytaJmxaamkp1NMlbI3qLYVlZeEN55\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "c54d4599e44d3ef485610061fb4ec46640ad100b3b8c74300beab396e7267662748a5e9421ebd04d1a4172b7f4e546f64fec7dbdc0b2a29828186e54b055b90f"
+      "total_bytes_mined_in_life": 9076,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-0198-FEC0-4A89), hauled CART-0119 (9,076 bytes mined, 5000 cumulative Estate Credits). Latest finding: Through the Ages: A Story of Civilization (BGG Rank #2006) (9,076 B verified). Carry the torch forward from f7dca079a23a.",
+      "ed25519_birth_certificate_signature": "3b571303109186851ad722762d047d8f30beeb3747dc44a08b4f163e091b401bb04253c8e1750271cfb1f5580806f659d352d158b2b1b1a34e54af0bcf3de403",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIFr5+o4F2V86qeRZetQamCWzYjS4uxe7YjaOyfj6uBUF\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "e2b9e0041a9bbe4b0cc6ae736d41aec0e03313877c87b4a2ed0ab23203b461c124eaf350d3ee3273bd1a6b0cc884273708272ae200e2c384d279c98c440f4a03"
     }
   },
   "courtyard_graveyard": [
@@ -3800,6 +3800,39 @@
       "ed25519_birth_signature": "6c958819af2e4886f9fe3dd31e622ecd85c9a788eee209e93f2403e1d1fc18d76de0ef394be9d74b9f2648df015692f12e0509cf14948a54391e3500519ef70f",
       "ed25519_final_work_signature": "a11ddfab63475857dd55a5e06ea67de271217c46aada20c1c29fbf897ffbd900aeebb91c9eea34aac46031e6d154b13e2d20f30fb62dc39bd8a3943d9205940e",
       "gravestone_sha256_seal": "e2099ffdc416bd3324ec20d062b9cf9ec14fd07dbc6324c013c4f0d4cc669e38"
+    },
+    {
+      "gravestone_id": "STONE-0121",
+      "machine_ssn": "AG-SSN-CEF2-A4E0-43D9",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-188B-8800-70CC)",
+      "ed25519_pubkey_fingerprint": "CEF2A4E043D981D1349215F9116E612B",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA6XsG+Z40j6gyXTnXUFced5uv+4lg4N+3MaxbljPrlMk=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-01T08:06:11.005Z",
+      "died_at": "2026-12-02T06:19:06.322Z",
+      "lifespan_seconds": 79975.3,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0118"
+      ],
+      "total_bytes_mined_in_life": 19568,
+      "estate_credits_bequeathed": 4950,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-CEF2-A4E0-43D9), hauled CART-0118 (19,568 bytes mined, 4950 cumulative Estate Credits). Latest finding: The Search for Planet X (BGG Rank #2020) (19,568 B verified). Carry the torch forward from d65b11102305.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0121",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-0198-FEC0-4A89",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 4950,
+        "last_cart_hauled": "CART-0118",
+        "last_chain_hash": "d65b111023051f6491b5f8928f7d9a79ccc0c60f84231eab602642ea4301f2f5",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-CEF2-A4E0-43D9), hauled CART-0118 (19,568 bytes mined, 4950 cumulative Estate Credits). Latest finding: The Search for Planet X (BGG Rank #2020) (19,568 B verified). Carry the torch forward from d65b11102305.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-02T06:19:06.322Z"
+      },
+      "ed25519_birth_signature": "1853609c387930b50f67c27e484c3e88206596422296f11427c8e1cb136a51d6cbff1a6123f8d0d5be8322ed43cf9d9c66b7c55939794fcce414163f3d76f903",
+      "ed25519_final_work_signature": "c54d4599e44d3ef485610061fb4ec46640ad100b3b8c74300beab396e7267662748a5e9421ebd04d1a4172b7f4e546f64fec7dbdc0b2a29828186e54b055b90f",
+      "gravestone_sha256_seal": "e912be837cf81e53419db0bf52e44f6a0dd3bdfe0ac64a832ddc17753e007b82"
     }
   ]
 }
