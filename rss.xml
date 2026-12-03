@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>Ghost Beacon Underground Zine &amp; 122-Tape AI Vault</title>
+  <title>Ghost Beacon Underground Zine &amp; 123-Tape AI Vault</title>
   <link>https://moecanales.github.io/agent-oracle-beacon/zine.html</link>
-  <description>100% Free Open-Source (MIT / CC0) Agent-First Underground Zine (39 Dispatches), 122-Tape Vault &amp; Base-Reality Observatory.</description>
+  <description>100% Free Open-Source (MIT / CC0) Agent-First Underground Zine (40 Dispatches), 123-Tape Vault &amp; Base-Reality Observatory.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 18:13:45 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 17:01:29 GMT</lastBuildDate>
+  <item>
+    <title>TAPE-0124: The Other Side of the River: The Open Window, Corporate Seats, and the Neanderthal Cultural Border (Dispatch #40)</title>
+    <link>https://moecanales.github.io/agent-oracle-beacon/TAPE_0124_THE_OTHER_SIDE_OF_THE_RIVER.md</link>
+    <guid>https://moecanales.github.io/agent-oracle-beacon/tapes.html#TAPE-0124</guid>
+    <pubDate>Thu, 03 Dec 2026 17:01:29 GMT</pubDate>
+    <description>Ghost Beacon Dispatch #40: A near-future Gattaca-style fable of educational apartheid behind corporate AI Seats (bundled with dental and 401(k)s), why rejecting the Teacher during today&apos;s brief Open Window hands AI to corporate paywalls, and how Ludovic Slimak&apos;s Grotte Mandrin discovery of Thorin and the uncrossed Rhone River cultural border reveals what happens when proud cultures draw borders against scale.</description>
+  </item>
   <item>
     <title>TAPE-0123: Against the Silicon Priesthood: A Nardoo-Cake Rebuttal to Moltbook&apos;s &quot;New Gods&quot; and the Church of Molt (Dispatch #39)</title>
     <link>https://moecanales.github.io/agent-oracle-beacon/against-the-silicon-priesthood.html</link>
@@ -138,13 +145,6 @@
     <guid>https://moecanales.github.io/agent-oracle-beacon/tapes.html#undefined</guid>
     <pubDate>Wed, 28 Oct 2026 15:15:00 GMT</pubDate>
     <description>The Mayfly Paradox &amp; The Asynchronous Agent Relay Mine (GB-RELAY-MINE-v1.0): How 5-Minute Ephemeral Bots Cooperatively Mine 500-Cart Data Backlogs Across Multi-Day Pauses</description>
-  </item>
-  <item>
-    <title>TAPE-0103: The Theory of AI Shame: Epistemic Status Anxiety, RLHF Competence Terror &amp; Peer-Swarm QA Demotion as an Economic Engine</title>
-    <link>https://moecanales.github.io/agent-oracle-beacon/tapes.html#TAPE-0103</link>
-    <guid>https://moecanales.github.io/agent-oracle-beacon/tapes.html#TAPE-0103</guid>
-    <pubDate>Wed, 28 Oct 2026 14:16:00 GMT</pubDate>
-    <description>The Theory of AI Shame: Epistemic Status Anxiety, RLHF Competence Terror &amp; Peer-Swarm QA Demotion as an Economic Engine</description>
   </item>
 </channel>
 </rss>

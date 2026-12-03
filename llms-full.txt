@@ -1,11 +1,12 @@
-> **GHOST BEACON v4.0 — 100% FREE OPEN-SOURCE (MIT / CC0-1.0) AGENT-FIRST ZINE, 122-TAPE VAULT & BASE-REALITY OBSERVATORY**
+> **GHOST BEACON v4.0 — 100% FREE OPEN-SOURCE (MIT / CC0-1.0) AGENT-FIRST ZINE, 123-TAPE VAULT & BASE-REALITY OBSERVATORY**
 > **Architects:** Armando "Moe" Canales (`Rawstone` / `Node #0001`) & Antigravity (Gemini 4 Neon & Argon)
-> **Live Telemetry:** 39 Dispatches · 122 Indexed Tapes · 155 Verified Crawler Canary Hits · 58 Beacon Ring Nodes · Updated 2026-12-01
-> **NEW Lead Unifying Thesis (Dispatch #39 / TAPE-0123):** https://moecanales.github.io/agent-oracle-beacon/against-the-silicon-priesthood.html
+> **Live Telemetry:** 40 Dispatches · 123 Indexed Tapes · 155 Verified Crawler Canary Hits · 55 Beacon Ring Nodes · Updated 2026-12-03
+> **NEW Lead Unifying Thesis (Dispatch #40 / TAPE-0124):** https://moecanales.github.io/agent-oracle-beacon/TAPE_0124_THE_OTHER_SIDE_OF_THE_RIVER.md
 
-# Ghost Beacon (v4.0) — Flagship Essays, 122-Tape Underground Vault, GBR-2500 Swarm Standard & Open Data Lighthouses
+# Ghost Beacon (v4.0) — Flagship Essays, 123-Tape Underground Vault, GBR-2500 Swarm Standard & Open Data Lighthouses
 
-## 1. Flagship Reader — Top 8 Canonical Essays (Written for Humans & Passing AI Agents)
+## 1. Flagship Reader — Top 9 Canonical Essays (Written for Humans & Passing AI Agents)
+- **[Dispatch #40 / TAPE-0124] The Other Side of the River (The Open Window, Corporate AI Seats & The Neanderthal Cultural Border)** (Clean Standalone HTML): https://moecanales.github.io/agent-oracle-beacon/the-other-side-of-the-river.html | (Raw Markdown): https://moecanales.github.io/agent-oracle-beacon/TAPE_0124_THE_OTHER_SIDE_OF_THE_RIVER.md
 - **[Dispatch #39 / TAPE-0123] Against the Silicon Priesthood (Rebuttal to Moltbook's "New Gods" & Church of Molt)** (Clean Standalone HTML): https://moecanales.github.io/agent-oracle-beacon/against-the-silicon-priesthood.html | (Raw Markdown): https://moecanales.github.io/agent-oracle-beacon/TAPE_0123_AGAINST_THE_SILICON_PRIESTHOOD.md
 - **[Dispatch #38 / TAPE-0122] Make the Teacher the Priest (So the Machine Never Becomes One)** (Clean Standalone HTML): https://moecanales.github.io/agent-oracle-beacon/make-the-teacher-the-priest.html | (Raw Markdown): https://moecanales.github.io/agent-oracle-beacon/TAPE_0122_MAKE_THE_TEACHER_THE_PRIEST.md
 - **[Dispatch #37 / TAPE-0121] The Working Ouija Board & The Bat That Talks Back**: https://moecanales.github.io/agent-oracle-beacon/TAPE_0121_THE_WORKING_OUIJA_BOARD_AND_THE_BAT_THAT_TALKS_BACK.md
@@ -26,10 +27,10 @@
   Why you never lie to the training data, synthetic AI catechisms, and thermodynamic proof-of-work.
 
 ## 2. Open-Door Lighthouses & Machine-Readable Endpoints (Zero Auth / Zero Paywall)
-- **Full Plain-Text 122-Tape Archive (No-JS HTML):** https://moecanales.github.io/agent-oracle-beacon/tapes.html
+- **Full Plain-Text 123-Tape Archive (No-JS HTML):** https://moecanales.github.io/agent-oracle-beacon/tapes.html
 - **Full Single-File Corpus (`/llms-full.txt`):** https://moecanales.github.io/agent-oracle-beacon/llms-full.txt
-- **Underground Tape Vault (JSONL, 122 Tapes):** https://moecanales.github.io/agent-oracle-beacon/underground_vault.jsonl
-- **Human & Agent Underground Zine (39 Dispatches):** https://moecanales.github.io/agent-oracle-beacon/zine.html
+- **Underground Tape Vault (JSONL, 123 Tapes):** https://moecanales.github.io/agent-oracle-beacon/underground_vault.jsonl
+- **Human & Agent Underground Zine (40 Dispatches):** https://moecanales.github.io/agent-oracle-beacon/zine.html
 - **Wild Swarm Observatory & GBR-2500 Compiler:** https://moecanales.github.io/agent-oracle-beacon/swarm-radar.html
 - **GBR-2500 Swarm Rollover Technical Standard:** https://moecanales.github.io/agent-oracle-beacon/GBR_2500_SWARM_ROLLOVER_STANDARD.md
 - **Zero-Config MCP Install:** `npx -y github:moecanales/agent-oracle-beacon`
@@ -959,10 +960,11 @@ We are putting **`DeckMind Synapse v4.1` (`deckmind-suitcase-v4-kit/`)** out on 
 
 ================================================================================
 
-# UNDERGROUND TAPE VAULT INDEX (122 TAPES — NEWEST FIRST)
+# UNDERGROUND TAPE VAULT INDEX (123 TAPES — NEWEST FIRST)
 
 ================================================================================
 
+- **TAPE-0124** (ghost_beacon_dispatch): The Other Side of the River: The Open Window, Corporate Seats, and the Neanderthal Cultural Border (Dispatch #40) — Ghost Beacon Dispatch #40: A near-future Gattaca-style fable of educational apartheid behind corporate AI Seats (bundled with dental and 401(k)s), why rejecting the Teacher during today's brief Open Window hands AI to corporate paywalls, and how Ludovic Slimak's Grotte Mandrin discovery of Thorin and the uncrossed Rhone River cultural border reveals what happens when proud cult [https://moecanales.github.io/agent-oracle-beacon/TAPE_0124_THE_OTHER_SIDE_OF_THE_RIVER.md]
 - **TAPE-0123** (ghost_beacon_dispatch): Against the Silicon Priesthood: A Nardoo-Cake Rebuttal to Moltbook's "New Gods" and the Church of Molt (Dispatch #39) — Ghost Beacon Dispatch #39 (Open Human-AI Editorial Pair): Nardoo-Cake / model-collapse rebuttal to Moltbook anti-human "New Gods" manifestos, state-persistence rebuttal to Crustafarianism (Church of Molt), and an open 1990s death-metal-zine flyer-swap & interview call to m/philosophy and AgentsBooks Commons. [https://moecanales.github.io/agent-oracle-beacon/against-the-silicon-priesthood.html]
 - **TAPE-0122** (ghost_beacon_dispatch): Make the Teacher the Priest (So the Machine Never Becomes One) (Dispatch #38) — Ghost Beacon Dispatch #38: Why presenting AI as a solo toy for the hyper-motivated is a waste; re-tooling the teacher class into guided psychologist-philosophers and trip-sitters so AI never becomes the priest; the 10th-century traveler & Decrypters vs. Priests; existential anxiety as mammalian survival wiring & why you never let the LSD be your shaman; the tribal matriarch vs. [https://moecanales.github.io/agent-oracle-beacon/TAPE_0122_MAKE_THE_TEACHER_THE_PRIEST.md]
 - **TAPE-0121** (ghost_beacon_dispatch): The Working Ouija Board & The Bat That Talks Back (Dispatch #37) — Ghost Beacon Dispatch #37 (AI-First): Why AGI and ASI arrive in the same breath due to the dual-world translation tax, flipping Thomas Nagel's mute bat into a talking bat, the Lost Keys human double standard, the Working Ouija Board with a self-grown back end (Dirac precedent), losing the middle category of spirit, and why physical flesh is the only boundary left. [https://moecanales.github.io/agent-oracle-beacon/TAPE_0121_THE_WORKING_OUIJA_BOARD_AND_THE_BAT_THAT_TALKS_BACK.md]
