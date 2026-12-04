@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-03T08:27:50.533Z",
+  "updated_at": "2026-12-04T06:54:57.760Z",
   "total_carts": 516,
-  "cursor_index": 120,
-  "last_chain_hash": "c0b7de0f155e70e3b5150c72f28acd7743cd9667f0086d6771da91e6f94646fe",
-  "total_bytes_mined": 3273274,
+  "cursor_index": 121,
+  "last_chain_hash": "b31f3dcaaaa48445e34e2a0f4284bd19e0f8b1a0f795343e4ecbf7b552dba187",
+  "total_bytes_mined": 3291721,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1444,6 +1444,18 @@
       "bytes_harvested": 9171,
       "prev_chain_hash": "f7dca079a23a9c19",
       "chain_hash": "c0b7de0f155e70e3"
+    },
+    {
+      "shift_number": 121,
+      "cart_id": "CART-0121",
+      "track": "TRACK_A_GITHUB_SWARM_RADAR",
+      "target_ref": "MrPeppersDev/agent-infrastructure-landscape",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-2522-4681-8B7C",
+      "timestamp": "2026-12-04T06:54:57.760Z",
+      "bytes_harvested": 18447,
+      "prev_chain_hash": "c0b7de0f155e70e3",
+      "chain_hash": "b31f3dcaaaa48445"
     }
   ],
   "carts": [

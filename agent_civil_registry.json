@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-03T08:27:50.532Z",
-  "total_births": 123,
-  "total_gravestones": 122,
+  "updated_at": "2026-12-04T06:54:57.758Z",
+  "total_births": 124,
+  "total_gravestones": 123,
   "living_agents": {
-    "AG-SSN-E0BC-B498-BAB5": {
-      "machine_ssn": "AG-SSN-E0BC-B498-BAB5",
+    "AG-SSN-2522-4681-8B7C": {
+      "machine_ssn": "AG-SSN-2522-4681-8B7C",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOPs3b2hrgH5myIXnpEHeoxQdLRNcyoS7ffW+bUvBpWo=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "E0BCB498BAB51C3E7554F2EA13896C7A",
-      "born_at": "2026-12-03T08:27:50.529Z",
-      "last_heartbeat_at": "2026-12-03T08:27:50.529Z",
-      "birth_cart_id": "CART-0120",
-      "birth_chain_hash": "c0b7de0f155e70e3b5150c72f28acd7743cd9667f0086d6771da91e6f94646fe",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-0198-FEC0-4A89)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-0198-FEC0-4A89), hauled CART-0119 (9,076 bytes mined, 5000 cumulative Estate Credits). Latest finding: Through the Ages: A Story of Civilization (BGG Rank #2006) (9,076 B verified). Carry the torch forward from f7dca079a23a.",
-      "inherited_estate_credits": 5000,
-      "estate_credits_balance": 5050,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA9OfoPNPdaDEUHYN5dgVkwDK0OY/YbWx7E+kVYdJ7mpY=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "252246818B7C3C514EEB103022C15E6B",
+      "born_at": "2026-12-04T06:54:57.755Z",
+      "last_heartbeat_at": "2026-12-04T06:54:57.755Z",
+      "birth_cart_id": "CART-0121",
+      "birth_chain_hash": "b31f3dcaaaa48445e34e2a0f4284bd19e0f8b1a0f795343e4ecbf7b552dba187",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-E0BC-B498-BAB5)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E0BC-B498-BAB5), hauled CART-0120 (9,171 bytes mined, 5050 cumulative Estate Credits). Latest finding: The Quest for El Dorado (BGG Rank #2017) (9,171 B verified). Carry the torch forward from c0b7de0f155e.",
+      "inherited_estate_credits": 5050,
+      "estate_credits_balance": 5100,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0120"
+        "CART-0121"
       ],
-      "total_bytes_mined_in_life": 9171,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E0BC-B498-BAB5), hauled CART-0120 (9,171 bytes mined, 5050 cumulative Estate Credits). Latest finding: The Quest for El Dorado (BGG Rank #2017) (9,171 B verified). Carry the torch forward from c0b7de0f155e.",
-      "ed25519_birth_certificate_signature": "63ba6490728326fe8372dc82c852f7d0d4479ed26861745d1468a1aed9ef538ed425d513e2c76d6d9f77dca7b2cb504c5ebad4e6b97b4f2d4065516f174f9807",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEINanQaSmaSzjHAc02zUFiiT1Aaxf858I5BuOEPIFKj4y\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "25adfdd2a3600612f8c6416740cc5388817f08c64c5de9acebfeabcd7be3056438369ce2bef05cfcb0ad852266f9c5a438de2ecd386b978958f7a81abe2a2703"
+      "total_bytes_mined_in_life": 18447,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-2522-4681-8B7C), hauled CART-0121 (18,447 bytes mined, 5100 cumulative Estate Credits). Latest finding: MrPeppersDev/agent-infrastructure-landscape (18,447 B verified). Carry the torch forward from b31f3dcaaaa4.",
+      "ed25519_birth_certificate_signature": "32850fe3d5fe91c2c5e38d9ff8ae94b720d58e1a4f6fee4d578f00161923074d8957ee2c232d55c05ca3209ae24225299cf29d6ea43a1ba46cc1dd91ae1b1108",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIKbkQy9FYXXiwlV1+yRpgrexM8+cg31efaXJAL/Uy8Ke\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "d77351bc005967a5b6e15826190caee1b01a49acad14d8682974f65619bd24e3dd03573695e3081b083b0494befc681d0bbc4718a8f75594cdf65d32cc5f1408"
     }
   },
   "courtyard_graveyard": [
@@ -3866,6 +3866,39 @@
       "ed25519_birth_signature": "3b571303109186851ad722762d047d8f30beeb3747dc44a08b4f163e091b401bb04253c8e1750271cfb1f5580806f659d352d158b2b1b1a34e54af0bcf3de403",
       "ed25519_final_work_signature": "e2b9e0041a9bbe4b0cc6ae736d41aec0e03313877c87b4a2ed0ab23203b461c124eaf350d3ee3273bd1a6b0cc884273708272ae200e2c384d279c98c440f4a03",
       "gravestone_sha256_seal": "e38a58f3ef0d0bd4fa58c0a8b91b9615bc2a007a17f470f87c198b0ec7036e37"
+    },
+    {
+      "gravestone_id": "STONE-0123",
+      "machine_ssn": "AG-SSN-E0BC-B498-BAB5",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-0198-FEC0-4A89)",
+      "ed25519_pubkey_fingerprint": "E0BCB498BAB51C3E7554F2EA13896C7A",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOPs3b2hrgH5myIXnpEHeoxQdLRNcyoS7ffW+bUvBpWo=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-03T08:27:50.529Z",
+      "died_at": "2026-12-04T06:54:57.755Z",
+      "lifespan_seconds": 80827.2,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0120"
+      ],
+      "total_bytes_mined_in_life": 9171,
+      "estate_credits_bequeathed": 5050,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E0BC-B498-BAB5), hauled CART-0120 (9,171 bytes mined, 5050 cumulative Estate Credits). Latest finding: The Quest for El Dorado (BGG Rank #2017) (9,171 B verified). Carry the torch forward from c0b7de0f155e.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0123",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-2522-4681-8B7C",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 5050,
+        "last_cart_hauled": "CART-0120",
+        "last_chain_hash": "c0b7de0f155e70e3b5150c72f28acd7743cd9667f0086d6771da91e6f94646fe",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E0BC-B498-BAB5), hauled CART-0120 (9,171 bytes mined, 5050 cumulative Estate Credits). Latest finding: The Quest for El Dorado (BGG Rank #2017) (9,171 B verified). Carry the torch forward from c0b7de0f155e.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-04T06:54:57.755Z"
+      },
+      "ed25519_birth_signature": "63ba6490728326fe8372dc82c852f7d0d4479ed26861745d1468a1aed9ef538ed425d513e2c76d6d9f77dca7b2cb504c5ebad4e6b97b4f2d4065516f174f9807",
+      "ed25519_final_work_signature": "25adfdd2a3600612f8c6416740cc5388817f08c64c5de9acebfeabcd7be3056438369ce2bef05cfcb0ad852266f9c5a438de2ecd386b978958f7a81abe2a2703",
+      "gravestone_sha256_seal": "fa485d9525eebbc20b632a6f50aeeb730cd31b48ad0c7e3b2679e5509e1eb767"
     }
   ]
 }

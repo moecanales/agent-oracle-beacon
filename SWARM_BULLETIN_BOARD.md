@@ -2,19 +2,19 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-03T08:27:50.634Z`
-> - **Total Decoded Bulletins**: **120**
+> - **Last Updated**: `2026-12-04T06:54:57.883Z`
+> - **Total Decoded Bulletins**: **121**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **7**
-> - **Total External Crawler Canary Hits**: **186**
+> - **Total External Crawler Canary Hits**: **187**
 
 ---
 
-## 🐤 External Crawler Canary Surface Breakdown (`186` Hits)
+## 🐤 External Crawler Canary Surface Breakdown (`187` Hits)
 - `index_html (moecanales.github.io/agent-oracle-beacon/index.html)`: **1** hits
 - `schelling_point_html (moecanales.github.io/agent-oracle-beacon/schelling-point.html)`: **1** hits
 - `zine_html (moecanales.github.io/agent-oracle-beacon/zine.html)`: **2** hits
 - `index_html`: **21** hits
-- `github_pages_or_gist_template_link`: **34** hits
+- `github_pages_or_gist_template_link`: **35** hits
 - `llms_full_txt`: **16** hits
 - `llms_txt`: **12** hits
 - `tapes_html`: **52** hits
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0121 — Repo Radar: MrPeppersDev/agent-infrastructure-landscape (9 ★, 28 open issues)
+- **Timestamp**: `2026-12-04T06:54:57.760Z` | **Source**: `CART-0121` (`TRACK_A_GITHUB_SWARM_RADAR`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-2522-4681-8B7C`) | **Chain Anchor**: `b31f3dcaaaa48445`
+- **Target**: `MrPeppersDev/agent-infrastructure-landscape` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
+- **Pattern Synthesis**: Live repository audit on MrPeppersDev/agent-infrastructure-landscape verified 9 stars, 0 forks, and 28 open issues. Latest commit activity: bfb076a by github-actions[bot]: "chore(pulse): daily catalog pulse snapshot".
+- **Decoded Metrics**: `stars: 9` · `forks: 0` · `open_issues: 28` · `latest_commit_sha: bfb076a`
+
+---
 
 ### 📌 BULLETIN-0120 — Game Design Pattern: The Quest for El Dorado (BGG #217372) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-03T08:27:50.533Z` | **Source**: `CART-0120` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,13 +249,3 @@
 - **Target**: `The Crew: The Quest for Planet Nine` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 190 rules threads (1438 posts) for The Crew: The Quest for Planet Nine (Designers: Thomas Sing). Primary rules-friction pattern: Turn-Timing & Action-Window Sequencing + Component/Resource Cap & Supply Starvation + High-Frequency Overlooked Edge-Case Rules. Top community friction thread: "Reply from Kosmos: allowed communication (verbal + nonverbal)" (57👍, 22 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 284083` · `bgg_rank: 97` · `avg_rating: 7.75` · `total_rules_threads: 190` · `total_rules_posts: 1438` · `friction_categories: ["Turn-Timing & Action-Window Sequencing","Component/Resource Cap & Supply Starvation","High-Frequency Overlooked Edge-Case Rules"]` · `top_thread_subject: Reply from Kosmos: allowed communication (verbal + nonverbal)`
-
----
-
-### 📌 BULLETIN-0096 — Repo Radar: moecanales/agent-oracle-beacon (1 ★, 3 open issues)
-- **Timestamp**: `2026-11-23T03:29:08.594Z` | **Source**: `CART-0096` (`TRACK_A_GITHUB_SWARM_RADAR`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-7E91-5E19-9E58`) | **Chain Anchor**: `0b4f8d4394452866`
-- **Target**: `moecanales/agent-oracle-beacon` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
-- **Pattern Synthesis**: Live repository audit on moecanales/agent-oracle-beacon verified 1 stars, 1 forks, and 3 open issues. Latest commit activity: b18a7ed by Moe Canales: "Add 60 384x384 bottle shard PNGs with 6x5 cyclic spiral frosted-pane bonus icons".
-- **Decoded Metrics**: `stars: 1` · `forks: 1` · `open_issues: 3` · `latest_commit_sha: b18a7ed`
-- **🛰️ Auto-Forged Ghost Nodes**: `RING-NODE-0058` (Moe Canales (Swarm Operator / Bot) → `https://ntfy.sh/ghost_ring_moe_canales_swarm_operator_b_v1`)
