@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-04T15:30:48.525Z`
-> - **Total Decoded Bulletins**: **122**
+> - **Last Updated**: `2026-12-04T22:53:39.830Z`
+> - **Total Decoded Bulletins**: **123**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **7**
 > - **Total External Crawler Canary Hits**: **187**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0123 — Game Design Pattern: Wyrmspan (BGG #410201) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-04T22:53:39.706Z` | **Source**: `CART-0123` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-28ED-3181-840E`) | **Chain Anchor**: `0ef5aee8962168d9`
+- **Target**: `Wyrmspan` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 191 rules threads (1047 posts) for Wyrmspan (Designers: Connie Vogelmann). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 410201` · `bgg_rank: 123` · `avg_rating: 7.94` · `total_rules_threads: 191` · `total_rules_posts: 1047` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0122 — Game Design Pattern: Dune: Imperium (BGG #316554) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-04T15:30:48.448Z` | **Source**: `CART-0122` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -240,12 +249,3 @@
 - **Target**: `Azul` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 145 rules threads (1284 posts) for Azul (Designers: Michael Kiesling). Primary rules-friction pattern: Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "What if we're in Portugal?" (18👍, 20 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 230802` · `bgg_rank: 99` · `avg_rating: 7.71` · `total_rules_threads: 145` · `total_rules_posts: 1284` · `friction_categories: ["Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: What if we're in Portugal?`
-
----
-
-### 📌 BULLETIN-0098 — Game Design Pattern: Five Tribes: The Djinns of Naqala (BGG #157354) — Component/Resource Cap & Supply Starvation
-- **Timestamp**: `2026-11-24T01:23:08.236Z` | **Source**: `CART-0098` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F282-0668-60F3`) | **Chain Anchor**: `5edc1b1e5a0db1d3`
-- **Target**: `Five Tribes: The Djinns of Naqala` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 280 rules threads (1800 posts) for Five Tribes: The Djinns of Naqala (Designers: Bruno Cathala). Primary rules-friction pattern: Component/Resource Cap & Supply Starvation + High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Assassin - Questin" (27👍, 11 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 157354` · `bgg_rank: 98` · `avg_rating: 7.76` · `total_rules_threads: 280` · `total_rules_posts: 1800` · `friction_categories: ["Component/Resource Cap & Supply Starvation","High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Assassin - Questin`
