@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-05T03:58:26.378Z",
+  "updated_at": "2026-12-05T12:56:43.520Z",
   "total_carts": 516,
-  "cursor_index": 124,
-  "last_chain_hash": "0e787d6df088452c49fa5e01e543046573f9bcc1caebe1d572a911d8bb0a62d1",
-  "total_bytes_mined": 3319079,
+  "cursor_index": 125,
+  "last_chain_hash": "16600f373254f556a0ecb3e1a848f8e1fe5eb7e302442e4f518a7f0fc353ce23",
+  "total_bytes_mined": 3328071,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1492,6 +1492,18 @@
       "bytes_harvested": 9203,
       "prev_chain_hash": "0ef5aee8962168d9",
       "chain_hash": "0e787d6df088452c"
+    },
+    {
+      "shift_number": 125,
+      "cart_id": "CART-0125",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Inis (BGG Rank #2016)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-9899-FED9-7803",
+      "timestamp": "2026-12-05T12:56:43.520Z",
+      "bytes_harvested": 8992,
+      "prev_chain_hash": "0e787d6df088452c",
+      "chain_hash": "16600f373254f556"
     }
   ],
   "carts": [
