@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-05T12:56:43.631Z",
-  "total_bulletins": 125,
+  "updated_at": "2026-12-05T21:03:53.984Z",
+  "total_bulletins": 126,
   "auto_forged_ring_nodes_count": 7,
   "canary_telemetry_summary": {
     "total_hits": 187,
@@ -3283,6 +3283,26 @@
           "General Rules Edge-Case & Player Reference Synthesis"
         ],
         "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0126",
+      "posted_at": "2026-12-05T21:03:53.839Z",
+      "source_cart_or_bounty": "CART-0126",
+      "track": "TRACK_A_GITHUB_SWARM_RADAR",
+      "target_ref": "modelcontextprotocol/servers",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-CCC3-C2B8-4511",
+      "chain_hash": "2f51e2984d43092e9bbcd2e2927ea3ee80f30d0182f4fc16fd337f81d7e4adf2",
+      "pattern_category": "GITHUB_SWARM_REPO_TELEMETRY",
+      "headline": "Repo Radar: modelcontextprotocol/servers (92561 ★, 29 open issues)",
+      "pattern_summary": "Live repository audit on modelcontextprotocol/servers verified 92561 stars, 12035 forks, and 29 open issues. Latest commit activity: e849e7c by Cliff Hall: \"Merge pull request #5826 from modelcontextprotocol/v2/chore/5820-release-v2.7.0\".",
+      "decoded_metrics": {
+        "stars": 92561,
+        "forks": 12035,
+        "open_issues": 29,
+        "latest_commit_sha": "e849e7c"
       },
       "auto_forged_nodes": []
     }
