@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-04T22:53:39.830Z`
-> - **Total Decoded Bulletins**: **123**
+> - **Last Updated**: `2026-12-05T03:58:26.504Z`
+> - **Total Decoded Bulletins**: **124**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **7**
 > - **Total External Crawler Canary Hits**: **187**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0124 — Game Design Pattern: Trickerion: Legends of Illusion (BGG #163068) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-05T03:58:26.378Z` | **Source**: `CART-0124` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-BD2A-FA56-C3F9`) | **Chain Anchor**: `0e787d6df088452c`
+- **Target**: `Trickerion: Legends of Illusion` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 677 rules threads (4746 posts) for Trickerion: Legends of Illusion (Designers: Richard Ámann). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 163068` · `bgg_rank: 124` · `avg_rating: 7.97` · `total_rules_threads: 677` · `total_rules_posts: 4746` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0123 — Game Design Pattern: Wyrmspan (BGG #410201) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-04T22:53:39.706Z` | **Source**: `CART-0123` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `El Grande` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 224 rules threads (1285 posts) for El Grande (Designers: Wolfgang Kramer). Primary rules-friction pattern: Turn-Timing & Action-Window Sequencing + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Veto (and othere rules) explained by Wolfgang Kramer" (20👍, 11 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 93` · `bgg_rank: 100` · `avg_rating: 7.77` · `total_rules_threads: 224` · `total_rules_posts: 1285` · `friction_categories: ["Turn-Timing & Action-Window Sequencing","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Veto (and othere rules) explained by Wolfgang Kramer`
-
----
-
-### 📌 BULLETIN-0099 — Game Design Pattern: Azul (BGG #230802) — Card/Tile Exception Precedence vs. Core Rules
-- **Timestamp**: `2026-11-24T11:48:12.681Z` | **Source**: `CART-0099` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-BC63-988E-4038`) | **Chain Anchor**: `97dd841cce83b534`
-- **Target**: `Azul` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 145 rules threads (1284 posts) for Azul (Designers: Michael Kiesling). Primary rules-friction pattern: Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "What if we're in Portugal?" (18👍, 20 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 230802` · `bgg_rank: 99` · `avg_rating: 7.71` · `total_rules_threads: 145` · `total_rules_posts: 1284` · `friction_categories: ["Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: What if we're in Portugal?`
