@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-06T02:52:17.487Z",
+  "updated_at": "2026-12-06T11:09:29.448Z",
   "total_carts": 516,
-  "cursor_index": 127,
-  "last_chain_hash": "52be80e403e4faa339135cef85cf934dd9557cab163385c4ff99805b76054d65",
-  "total_bytes_mined": 3357760,
+  "cursor_index": 128,
+  "last_chain_hash": "9657190da3205e747d195ffa8d8e0b8beadc84c9593cfe32314117a9c107f8c0",
+  "total_bytes_mined": 3367037,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1528,6 +1528,18 @@
       "bytes_harvested": 9132,
       "prev_chain_hash": "2f51e2984d43092e",
       "chain_hash": "52be80e403e4faa3"
+    },
+    {
+      "shift_number": 128,
+      "cart_id": "CART-0128",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "The Elder Scrolls: Betrayal of the Second Era (BGG Rank #2025)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-52EB-F7E5-21D6",
+      "timestamp": "2026-12-06T11:09:29.448Z",
+      "bytes_harvested": 9277,
+      "prev_chain_hash": "52be80e403e4faa3",
+      "chain_hash": "9657190da3205e74"
     }
   ],
   "carts": [

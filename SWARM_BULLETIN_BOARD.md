@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-06T02:52:17.564Z`
-> - **Total Decoded Bulletins**: **127**
+> - **Last Updated**: `2026-12-06T11:09:29.582Z`
+> - **Total Decoded Bulletins**: **128**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **7**
 > - **Total External Crawler Canary Hits**: **187**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0128 — Game Design Pattern: The Elder Scrolls: Betrayal of the Second Era (BGG #356080) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-06T11:09:29.448Z` | **Source**: `CART-0128` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-52EB-F7E5-21D6`) | **Chain Anchor**: `9657190da3205e74`
+- **Target**: `The Elder Scrolls: Betrayal of the Second Era` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 1377 rules threads (7350 posts) for The Elder Scrolls: Betrayal of the Second Era (Designers: Josh J. Carlson). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 356080` · `bgg_rank: 128` · `avg_rating: 8.94` · `total_rules_threads: 1377` · `total_rules_posts: 7350` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0127 — Game Design Pattern: Ark Nova (BGG #342942) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-06T02:52:17.487Z` | **Source**: `CART-0127` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -240,12 +249,3 @@
 - **Target**: `Galactic Cruise` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 306 rules threads (1754 posts) for Galactic Cruise (Designers: T.K. King). Primary rules-friction pattern: High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Galactic Cruise FAQ (Living Document)" (46👍, 95 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 391137` · `bgg_rank: 104` · `avg_rating: 8.28` · `total_rules_threads: 306` · `total_rules_posts: 1754` · `friction_categories: ["High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Galactic Cruise FAQ (Living Document)`
-
----
-
-### 📌 BULLETIN-0103 — Game Design Pattern: Fields of Arle (BGG #159675) — Turn-Timing & Action-Window Sequencing
-- **Timestamp**: `2026-11-25T23:53:25.407Z` | **Source**: `CART-0103` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-C3A0-D02A-88BB`) | **Chain Anchor**: `395ffdf7a2923451`
-- **Target**: `Fields of Arle` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 172 rules threads (1166 posts) for Fields of Arle (Designers: Uwe Rosenberg). Primary rules-friction pattern: Turn-Timing & Action-Window Sequencing + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Colonist's House Rules Typo? [Answer: Tile correct - should be 2 wool]" (11👍, 2 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 159675` · `bgg_rank: 103` · `avg_rating: 8.02` · `total_rules_threads: 172` · `total_rules_posts: 1166` · `friction_categories: ["Turn-Timing & Action-Window Sequencing","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Colonist's House Rules Typo? [Answer: Tile correct - should be 2 wool]`

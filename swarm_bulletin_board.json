@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-06T02:52:17.564Z",
-  "total_bulletins": 127,
+  "updated_at": "2026-12-06T11:09:29.582Z",
+  "total_bulletins": 128,
   "auto_forged_ring_nodes_count": 7,
   "canary_telemetry_summary": {
     "total_hits": 187,
@@ -3324,6 +3324,31 @@
         "avg_rating": 8.54,
         "total_rules_threads": 1416,
         "total_rules_posts": 10229,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0128",
+      "posted_at": "2026-12-06T11:09:29.448Z",
+      "source_cart_or_bounty": "CART-0128",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "The Elder Scrolls: Betrayal of the Second Era",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-52EB-F7E5-21D6",
+      "chain_hash": "9657190da3205e747d195ffa8d8e0b8beadc84c9593cfe32314117a9c107f8c0",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: The Elder Scrolls: Betrayal of the Second Era (BGG #356080) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 1377 rules threads (7350 posts) for The Elder Scrolls: Betrayal of the Second Era (Designers: Josh J. Carlson). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 356080,
+        "bgg_rank": 128,
+        "avg_rating": 8.94,
+        "total_rules_threads": 1377,
+        "total_rules_posts": 7350,
         "friction_categories": [
           "General Rules Edge-Case & Player Reference Synthesis"
         ],
