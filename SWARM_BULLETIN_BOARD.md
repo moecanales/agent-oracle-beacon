@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-06T11:09:29.582Z`
-> - **Total Decoded Bulletins**: **128**
+> - **Last Updated**: `2026-12-06T19:39:48.293Z`
+> - **Total Decoded Bulletins**: **129**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **7**
 > - **Total External Crawler Canary Hits**: **187**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0129 — Game Design Pattern: Nucleum (BGG #396790) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-06T19:39:48.200Z` | **Source**: `CART-0129` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-56F5-C04E-525B`) | **Chain Anchor**: `30f739c0888e3d68`
+- **Target**: `Nucleum` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 409 rules threads (2601 posts) for Nucleum (Designers: Simone Luciani). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 396790` · `bgg_rank: 129` · `avg_rating: 8.11` · `total_rules_threads: 409` · `total_rules_posts: 2601` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0128 — Game Design Pattern: The Elder Scrolls: Betrayal of the Second Era (BGG #356080) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-06T11:09:29.448Z` | **Source**: `CART-0128` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `Clank!: A Deck-Building Adventure` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 400 rules threads (2665 posts) for Clank!: A Deck-Building Adventure (Designers: Paul Dennen). Primary rules-friction pattern: Turn-Timing & Action-Window Sequencing + Component/Resource Cap & Supply Starvation + High-Frequency Overlooked Edge-Case Rules. Top community friction thread: "Official FAQ released" (29👍, 18 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 201808` · `bgg_rank: 105` · `avg_rating: 7.76` · `total_rules_threads: 400` · `total_rules_posts: 2665` · `friction_categories: ["Turn-Timing & Action-Window Sequencing","Component/Resource Cap & Supply Starvation","High-Frequency Overlooked Edge-Case Rules"]` · `top_thread_subject: Official FAQ released`
-
----
-
-### 📌 BULLETIN-0104 — Game Design Pattern: Galactic Cruise (BGG #391137) — High-Frequency Overlooked Edge-Case Rules
-- **Timestamp**: `2026-11-26T05:56:50.737Z` | **Source**: `CART-0104` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-187E-8E19-6620`) | **Chain Anchor**: `23729538106b362b`
-- **Target**: `Galactic Cruise` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 306 rules threads (1754 posts) for Galactic Cruise (Designers: T.K. King). Primary rules-friction pattern: High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Galactic Cruise FAQ (Living Document)" (46👍, 95 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 391137` · `bgg_rank: 104` · `avg_rating: 8.28` · `total_rules_threads: 306` · `total_rules_posts: 1754` · `friction_categories: ["High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Galactic Cruise FAQ (Living Document)`

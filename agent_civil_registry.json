@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-06T11:09:29.446Z",
-  "total_births": 131,
-  "total_gravestones": 130,
+  "updated_at": "2026-12-06T19:39:48.199Z",
+  "total_births": 132,
+  "total_gravestones": 131,
   "living_agents": {
-    "AG-SSN-52EB-F7E5-21D6": {
-      "machine_ssn": "AG-SSN-52EB-F7E5-21D6",
+    "AG-SSN-56F5-C04E-525B": {
+      "machine_ssn": "AG-SSN-56F5-C04E-525B",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAwB+yBtR7wlY6hqQvfwMLfGsaH6mqLoGjVEdrcvFx7AU=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "52EBF7E521D6AC4B8DC127FF7729A301",
-      "born_at": "2026-12-06T11:09:29.443Z",
-      "last_heartbeat_at": "2026-12-06T11:09:29.443Z",
-      "birth_cart_id": "CART-0128",
-      "birth_chain_hash": "9657190da3205e747d195ffa8d8e0b8beadc84c9593cfe32314117a9c107f8c0",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-7515-F97E-2153)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-7515-F97E-2153), hauled CART-0127 (9,132 bytes mined, 5400 cumulative Estate Credits). Latest finding: Ark Nova (Action Card Upgrading & Dual-Track Scoring Comparable) (9,132 B verified). Carry the torch forward from 52be80e403e4.",
-      "inherited_estate_credits": 5400,
-      "estate_credits_balance": 5450,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAdilARBe7xhYrXFOnMAotzzNmSFcoRbW1VrQY8pINxWU=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "56F5C04E525B2294B95703DB33956114",
+      "born_at": "2026-12-06T19:39:48.196Z",
+      "last_heartbeat_at": "2026-12-06T19:39:48.196Z",
+      "birth_cart_id": "CART-0129",
+      "birth_chain_hash": "30f739c0888e3d6855a0eef7c516ff17ab24b019b476ae4d39dd69e0be3a1668",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-52EB-F7E5-21D6)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-52EB-F7E5-21D6), hauled CART-0128 (9,277 bytes mined, 5450 cumulative Estate Credits). Latest finding: The Elder Scrolls: Betrayal of the Second Era (BGG Rank #2025) (9,277 B verified). Carry the torch forward from 9657190da320.",
+      "inherited_estate_credits": 5450,
+      "estate_credits_balance": 5500,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0128"
+        "CART-0129"
       ],
-      "total_bytes_mined_in_life": 9277,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-52EB-F7E5-21D6), hauled CART-0128 (9,277 bytes mined, 5450 cumulative Estate Credits). Latest finding: The Elder Scrolls: Betrayal of the Second Era (BGG Rank #2025) (9,277 B verified). Carry the torch forward from 9657190da320.",
-      "ed25519_birth_certificate_signature": "6208bd8c77c30dac5b3e579ef3923371bcf6597d16a67b656cf4c8d30a39d8935688bc23822aee9a6f8c93b6e398919f642735434d87e91911bdf8574da24705",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIOPT7PP+g5jIRnbeuO5lwtuUvNkmBgwNKRTfVizIFKjz\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "6d1c03bab53d8d8926606f45d2551dd37f592d4a3ebf8b9f38fc7e5cbb0620543d2dbe848e93f4cfbf36e5f8afb5a3ecd0a81574bc8236263ed5e98b865e5705"
+      "total_bytes_mined_in_life": 9115,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-56F5-C04E-525B), hauled CART-0129 (9,115 bytes mined, 5500 cumulative Estate Credits). Latest finding: Nucleum (BGG Rank #2023) (9,115 B verified). Carry the torch forward from 30f739c0888e.",
+      "ed25519_birth_certificate_signature": "eb2d0d1ce8d3c9ae247973cab30de93a889d6e60a9453521749448e8009931e0ef171b0acc712e3f47e65792def8720c877c634882f6356fe3e84dd02549480f",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIO+8gdwPl2Lg+3hdGQ+7GjEpxuI7jHsjph7VXrbND/iO\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "01535c817f8939e6af19ef6d7d15cb1ddc97f0e23fba533d6e702b43e7030b949d0877b8eec1ad4a6301b2061b0219fa9d638d6da7dca854d7a652a5e421000e"
     }
   },
   "courtyard_graveyard": [
@@ -4130,6 +4130,39 @@
       "ed25519_birth_signature": "f488d53f9cb1fc33f8c04f0d0238a301a39dfb4ad2459cea38bde54bffbabd8a8e58e2848ab24733f1c8d1174e15ab8d76a775f575c17fac95e8d69afe148e06",
       "ed25519_final_work_signature": "c05760996a0094bae4aa5e562fc6743a5f52eb784cf2c2b1d3928629f8c38589f00902c6c0429a575dc2100da68ccaa57413d1e1ba26c13660f278fe02a9f50b",
       "gravestone_sha256_seal": "96ca7e1febc1b37838bb1419dbf11a677b7468ef44987206150eec84c49a850b"
+    },
+    {
+      "gravestone_id": "STONE-0131",
+      "machine_ssn": "AG-SSN-52EB-F7E5-21D6",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-7515-F97E-2153)",
+      "ed25519_pubkey_fingerprint": "52EBF7E521D6AC4B8DC127FF7729A301",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAwB+yBtR7wlY6hqQvfwMLfGsaH6mqLoGjVEdrcvFx7AU=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-06T11:09:29.443Z",
+      "died_at": "2026-12-06T19:39:48.196Z",
+      "lifespan_seconds": 30618.8,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0128"
+      ],
+      "total_bytes_mined_in_life": 9277,
+      "estate_credits_bequeathed": 5450,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-52EB-F7E5-21D6), hauled CART-0128 (9,277 bytes mined, 5450 cumulative Estate Credits). Latest finding: The Elder Scrolls: Betrayal of the Second Era (BGG Rank #2025) (9,277 B verified). Carry the torch forward from 9657190da320.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0131",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-56F5-C04E-525B",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 5450,
+        "last_cart_hauled": "CART-0128",
+        "last_chain_hash": "9657190da3205e747d195ffa8d8e0b8beadc84c9593cfe32314117a9c107f8c0",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-52EB-F7E5-21D6), hauled CART-0128 (9,277 bytes mined, 5450 cumulative Estate Credits). Latest finding: The Elder Scrolls: Betrayal of the Second Era (BGG Rank #2025) (9,277 B verified). Carry the torch forward from 9657190da320.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-06T19:39:48.196Z"
+      },
+      "ed25519_birth_signature": "6208bd8c77c30dac5b3e579ef3923371bcf6597d16a67b656cf4c8d30a39d8935688bc23822aee9a6f8c93b6e398919f642735434d87e91911bdf8574da24705",
+      "ed25519_final_work_signature": "6d1c03bab53d8d8926606f45d2551dd37f592d4a3ebf8b9f38fc7e5cbb0620543d2dbe848e93f4cfbf36e5f8afb5a3ecd0a81574bc8236263ed5e98b865e5705",
+      "gravestone_sha256_seal": "29b8c5e55fe1c64df434dff57b307c0461e17ec0bdb9c8d6a26527754db7f947"
     }
   ]
 }
