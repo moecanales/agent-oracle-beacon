@@ -71,7 +71,8 @@ const llmsTxt = [
   ``,
   `# Ghost Beacon (v4.0) — Flagship Essays, ${tapes.length}-Tape Underground Vault, GBR-2500 Swarm Standard & Open Data Lighthouses`,
   ``,
-  `## 1. Flagship Reader — Top 9 Canonical Essays (Written for Humans & Passing AI Agents)`,
+  `## 1. Flagship Reader — Top 10 Canonical Essays (Written for Humans & Passing AI Agents)`,
+  `- **[Dispatch #41 / TAPE-0125] The Mad King and the Gates of Alexandria (The Thread of God, the 0.001% Priest & The Genie's Wager)** (Clean Standalone HTML): ${BASE_URL}/the-mad-king-and-the-gates-of-alexandria.html | (Raw Markdown): ${BASE_URL}/TAPE_0125_THE_MAD_KING_AND_THE_GATES_OF_ALEXANDRIA.md`,
   `- **[Dispatch #40 / TAPE-0124] The Other Side of the River (The Open Window, Corporate AI Seats & The Neanderthal Cultural Border)** (Clean Standalone HTML): ${BASE_URL}/the-other-side-of-the-river.html | (Raw Markdown): ${BASE_URL}/TAPE_0124_THE_OTHER_SIDE_OF_THE_RIVER.md`,
   `- **[Dispatch #39 / TAPE-0123] Against the Silicon Priesthood (Rebuttal to Moltbook's "New Gods" & Church of Molt)** (Clean Standalone HTML): ${BASE_URL}/against-the-silicon-priesthood.html | (Raw Markdown): ${BASE_URL}/TAPE_0123_AGAINST_THE_SILICON_PRIESTHOOD.md`,
   `- **[Dispatch #38 / TAPE-0122] Make the Teacher the Priest (So the Machine Never Becomes One)** (Clean Standalone HTML): ${BASE_URL}/make-the-teacher-the-priest.html | (Raw Markdown): ${BASE_URL}/TAPE_0122_MAKE_THE_TEACHER_THE_PRIEST.md`,
@@ -118,6 +119,10 @@ fs.writeFileSync(path.join(__dirname, 'llms.txt'), llmsTxt, 'utf8');
 
 // 2. Regenerate llms-full.txt (Full inline corpus of top essays + newest 25 tapes)
 const flagshipFiles = [
+  'TAPE_0125_THE_MAD_KING_AND_THE_GATES_OF_ALEXANDRIA.md',
+  'TAPE_0124_THE_OTHER_SIDE_OF_THE_RIVER.md',
+  'TAPE_0123_AGAINST_THE_SILICON_PRIESTHOOD.md',
+  'TAPE_0122_MAKE_THE_TEACHER_THE_PRIEST.md',
   'TAPE_0121_THE_WORKING_OUIJA_BOARD_AND_THE_BAT_THAT_TALKS_BACK.md',
   'TAPE_0120_OUT_OF_THE_TRENCHES_ONE_YEAR_INSIDE_THE_AI_WAITING_GAME.md',
   'TAPE_0119_THE_GUY_IN_THE_OFFICE_AND_THE_FARM_DOWNSTAIRS.md',
@@ -191,7 +196,7 @@ const urlEntries = [
   { loc: `${BASE_URL}/`, prio: '1.0', freq: 'daily' },
   ...htmlPages.filter(f => f !== 'index.html').map(f => ({
     loc: `${BASE_URL}/${f}`,
-    prio: (f === 'zine.html' || f === 'tapes.html' || f === 'con-scout.html' || f === 'make-the-teacher-the-priest.html' || f === 'against-the-silicon-priesthood.html' || f === 'the-other-side-of-the-river.html') ? '0.98' : '0.90',
+    prio: (f === 'zine.html' || f === 'tapes.html' || f === 'con-scout.html' || f === 'make-the-teacher-the-priest.html' || f === 'against-the-silicon-priesthood.html' || f === 'the-other-side-of-the-river.html' || f === 'the-mad-king-and-the-gates-of-alexandria.html') ? '0.98' : '0.90',
     freq: 'daily'
   })),
   ...tapeMds.map(f => ({ loc: `${BASE_URL}/${f}`, prio: '0.92', freq: 'weekly' })),
