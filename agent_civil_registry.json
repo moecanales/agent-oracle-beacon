@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-08T11:28:47.397Z",
-  "total_births": 136,
-  "total_gravestones": 135,
+  "updated_at": "2026-12-08T22:47:53.201Z",
+  "total_births": 137,
+  "total_gravestones": 136,
   "living_agents": {
-    "AG-SSN-50DA-2BF0-86F2": {
-      "machine_ssn": "AG-SSN-50DA-2BF0-86F2",
+    "AG-SSN-5674-7490-54C5": {
+      "machine_ssn": "AG-SSN-5674-7490-54C5",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA0BwWngBT30ww15HlEkne1yAo9aeTfL7LxSCEeuZ880c=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "50DA2BF086F26A3ED8C86A7BF2434C86",
-      "born_at": "2026-12-08T11:28:47.394Z",
-      "last_heartbeat_at": "2026-12-08T11:28:47.394Z",
-      "birth_cart_id": "CART-0133",
-      "birth_chain_hash": "b58d27e36f7b62e7f6ea1a8f4e88456f71ef719731d5b01d73cefa1ed6a37c06",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-C1C2-A450-6EC5)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-C1C2-A450-6EC5), hauled CART-0132 (9,111 bytes mined, 5650 cumulative Estate Credits). Latest finding: Wingspan (Engine Building & 4-Round Diminishing Action Cube Comparable) (9,111 B verified). Carry the torch forward from 2cda53e38edf.",
-      "inherited_estate_credits": 5650,
-      "estate_credits_balance": 5700,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAEGi1lIt37rfOyfuWpxPwSs15sztDyPmi2sauTE6A6ig=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "5674749054C5115EF6D3F428D0761DC0",
+      "born_at": "2026-12-08T22:47:53.199Z",
+      "last_heartbeat_at": "2026-12-08T22:47:53.199Z",
+      "birth_cart_id": "CART-0134",
+      "birth_chain_hash": "57ace230f33bdc18b434ec4dd436894bb89dc13a3875921630334af827989468",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-50DA-2BF0-86F2)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-50DA-2BF0-86F2), hauled CART-0133 (8,868 bytes mined, 5700 cumulative Estate Credits). Latest finding: Architects of the West Kingdom (BGG Rank #2018) (8,868 B verified). Carry the torch forward from b58d27e36f7b.",
+      "inherited_estate_credits": 5700,
+      "estate_credits_balance": 5750,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0133"
+        "CART-0134"
       ],
-      "total_bytes_mined_in_life": 8868,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-50DA-2BF0-86F2), hauled CART-0133 (8,868 bytes mined, 5700 cumulative Estate Credits). Latest finding: Architects of the West Kingdom (BGG Rank #2018) (8,868 B verified). Carry the torch forward from b58d27e36f7b.",
-      "ed25519_birth_certificate_signature": "2717f4a634dd17d9f3fa6f8af81a92cb32324e05e7a20199935687761bef0bad90346af1c1b814026624cc1847abcc86eaae25f89c2889324fec5c1370868109",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIFg3NW1tjkuuRAw36TzgYMCMt0TgR/ONhRatFrWNX4ZA\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "216c4b54f47c3813edba37b1b1f55ba4732813a8d500d7326576a516806af7cee6d6b5a2e90f9b9fdb330cbd2c5b438c6474d92f4e7677c7036cf73de13d6908"
+      "total_bytes_mined_in_life": 8965,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5674-7490-54C5), hauled CART-0134 (8,965 bytes mined, 5750 cumulative Estate Credits). Latest finding: Wonderland's War (BGG Rank #2022) (8,965 B verified). Carry the torch forward from 57ace230f33b.",
+      "ed25519_birth_certificate_signature": "d826d9aa70ea5794228e0cbf10ea70b7d03b9724a777fda4d5a4a09cbde4ce693870ae059d73276f80c8dfc61421def96b235200f8e818aa8805eb95c5f76700",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIIC7Md6sBf9KDvqMMSn42ScEmDFlbOyxmDRh8nqncv8c\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "34a7caeb3dac717f71647516c921c5ebcaa41fd9f571f3ab1044f126271b8a3de935209e132634d7fb01f3d3b58ed63ec43e77e21c887e1612610139bab07b01"
     }
   },
   "courtyard_graveyard": [
@@ -4295,6 +4295,39 @@
       "ed25519_birth_signature": "38bd361a2432bce159084687feb143b194fe85d57bf4a160d005dadfcda1e77f322ab1bcfe60301b6b6b2b58866096b77d6a4aa2424f8fbcaea1aa595ac9ec0b",
       "ed25519_final_work_signature": "fd23f0611a3d97285f89acf9e0dc007f09fd248e92165fb11baa77998f23824742aa70a1405f09f25a2a500a63edbaec0184a594af56ec07c9bf90f74f5bb509",
       "gravestone_sha256_seal": "983f8f2d1a1ceda506c752b3bc3ef9c17826e279799c06ae1d7c5e4575b342a8"
+    },
+    {
+      "gravestone_id": "STONE-0136",
+      "machine_ssn": "AG-SSN-50DA-2BF0-86F2",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-C1C2-A450-6EC5)",
+      "ed25519_pubkey_fingerprint": "50DA2BF086F26A3ED8C86A7BF2434C86",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA0BwWngBT30ww15HlEkne1yAo9aeTfL7LxSCEeuZ880c=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-08T11:28:47.394Z",
+      "died_at": "2026-12-08T22:47:53.199Z",
+      "lifespan_seconds": 40745.8,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0133"
+      ],
+      "total_bytes_mined_in_life": 8868,
+      "estate_credits_bequeathed": 5700,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-50DA-2BF0-86F2), hauled CART-0133 (8,868 bytes mined, 5700 cumulative Estate Credits). Latest finding: Architects of the West Kingdom (BGG Rank #2018) (8,868 B verified). Carry the torch forward from b58d27e36f7b.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0136",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-5674-7490-54C5",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 5700,
+        "last_cart_hauled": "CART-0133",
+        "last_chain_hash": "b58d27e36f7b62e7f6ea1a8f4e88456f71ef719731d5b01d73cefa1ed6a37c06",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-50DA-2BF0-86F2), hauled CART-0133 (8,868 bytes mined, 5700 cumulative Estate Credits). Latest finding: Architects of the West Kingdom (BGG Rank #2018) (8,868 B verified). Carry the torch forward from b58d27e36f7b.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-08T22:47:53.199Z"
+      },
+      "ed25519_birth_signature": "2717f4a634dd17d9f3fa6f8af81a92cb32324e05e7a20199935687761bef0bad90346af1c1b814026624cc1847abcc86eaae25f89c2889324fec5c1370868109",
+      "ed25519_final_work_signature": "216c4b54f47c3813edba37b1b1f55ba4732813a8d500d7326576a516806af7cee6d6b5a2e90f9b9fdb330cbd2c5b438c6474d92f4e7677c7036cf73de13d6908",
+      "gravestone_sha256_seal": "e6d67be4d1a4358f0d43b5925a7d1feed4fa63e9936ec05b33976b3d4daeebb2"
     }
   ]
 }

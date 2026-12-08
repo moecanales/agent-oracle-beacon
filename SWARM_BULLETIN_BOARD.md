@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-08T11:28:47.496Z`
-> - **Total Decoded Bulletins**: **133**
+> - **Last Updated**: `2026-12-08T22:47:53.290Z`
+> - **Total Decoded Bulletins**: **134**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **187**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0134 — Game Design Pattern: Wonderland's War (BGG #227935) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-08T22:47:53.203Z` | **Source**: `CART-0134` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-5674-7490-54C5`) | **Chain Anchor**: `57ace230f33bdc18`
+- **Target**: `Wonderland's War` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 372 rules threads (1977 posts) for Wonderland's War (Designers: Ben Eisner). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 227935` · `bgg_rank: 134` · `avg_rating: 8.03` · `total_rules_threads: 372` · `total_rules_posts: 1977` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0133 — Game Design Pattern: Architects of the West Kingdom (BGG #236457) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-08T11:28:47.399Z` | **Source**: `CART-0133` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Splendor Duel` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 62 rules threads (390 posts) for Splendor Duel (Designers: Marc André). Primary rules-friction pattern: High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "English rulebook available!" (14👍, 1 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 364073` · `bgg_rank: 110` · `avg_rating: 7.88` · `total_rules_threads: 62` · `total_rules_posts: 390` · `friction_categories: ["High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: English rulebook available!`
-
----
-
-### 📌 BULLETIN-0109 — Game Design Pattern: Aeon's End (BGG #191189) — High-Frequency Overlooked Edge-Case Rules
-- **Timestamp**: `2026-11-28T02:22:34.474Z` | **Source**: `CART-0109` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-AC56-D311-B997`) | **Chain Anchor**: `e8ff91d0b9ce40d5`
-- **Target**: `Aeon's End` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 561 rules threads (3225 posts) for Aeon's End (Designers: Jenny Iglesias). Primary rules-friction pattern: High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Common Rule Mistakes that make the Game too Easy or too Hard" (116👍, 55 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 191189` · `bgg_rank: 109` · `avg_rating: 7.86` · `total_rules_threads: 561` · `total_rules_posts: 3225` · `friction_categories: ["High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Common Rule Mistakes that make the Game too Easy or too Hard`
