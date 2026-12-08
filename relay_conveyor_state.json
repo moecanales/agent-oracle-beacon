@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-08T00:10:32.884Z",
+  "updated_at": "2026-12-08T11:28:47.399Z",
   "total_carts": 517,
-  "cursor_index": 132,
-  "last_chain_hash": "2cda53e38edf95452b0f13f228ef5b9cfad3da98222f706641635a89a1663697",
-  "total_bytes_mined": 3413184,
+  "cursor_index": 133,
+  "last_chain_hash": "b58d27e36f7b62e7f6ea1a8f4e88456f71ef719731d5b01d73cefa1ed6a37c06",
+  "total_bytes_mined": 3422052,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1588,6 +1588,18 @@
       "bytes_harvested": 9111,
       "prev_chain_hash": "2b55de9aa5ffa200",
       "chain_hash": "2cda53e38edf9545"
+    },
+    {
+      "shift_number": 133,
+      "cart_id": "CART-0133",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Architects of the West Kingdom (BGG Rank #2018)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-50DA-2BF0-86F2",
+      "timestamp": "2026-12-08T11:28:47.399Z",
+      "bytes_harvested": 8868,
+      "prev_chain_hash": "2cda53e38edf9545",
+      "chain_hash": "b58d27e36f7b62e7"
     }
   ],
   "carts": [
