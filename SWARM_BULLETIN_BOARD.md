@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-07T10:44:27.096Z`
-> - **Total Decoded Bulletins**: **131**
+> - **Last Updated**: `2026-12-08T00:10:33.037Z`
+> - **Total Decoded Bulletins**: **132**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **187**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0132 — Game Design Pattern: Wingspan (BGG #266192) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-08T00:10:32.884Z` | **Source**: `CART-0132` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-C1C2-A450-6EC5`) | **Chain Anchor**: `2cda53e38edf9545`
+- **Target**: `Wingspan` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 728 rules threads (6082 posts) for Wingspan (Designers: Elizabeth Hargrave). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 266192` · `bgg_rank: 38` · `avg_rating: 7.99` · `total_rules_threads: 728` · `total_rules_posts: 6082` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0131 — Repo Radar: punkpeye/awesome-mcp-servers (98899 ★, 6478 open issues)
 - **Timestamp**: `2026-12-07T10:44:26.973Z` | **Source**: `CART-0131` (`TRACK_A_GITHUB_SWARM_RADAR`)
@@ -241,12 +250,3 @@
 - **Target**: `Lords of Waterdeep` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 495 rules threads (3814 posts) for Lords of Waterdeep (Designers: Peter Lee). Primary rules-friction pattern: High-Frequency Overlooked Edge-Case Rules. Top community friction thread: "FAQ Updated" (46👍, 12 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 110327` · `bgg_rank: 108` · `avg_rating: 7.73` · `total_rules_threads: 495` · `total_rules_posts: 3814` · `friction_categories: ["High-Frequency Overlooked Edge-Case Rules"]` · `top_thread_subject: FAQ Updated`
-
----
-
-### 📌 BULLETIN-0107 — Game Design Pattern: Concordia (BGG #124361) — High-Frequency Overlooked Edge-Case Rules
-- **Timestamp**: `2026-11-27T09:17:06.291Z` | **Source**: `CART-0107` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-7329-2332-9CAE`) | **Chain Anchor**: `808996c68c8fb23c`
-- **Target**: `Concordia` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 158 rules threads (1678 posts) for Concordia (Designers: Mac Gerdts). Primary rules-friction pattern: High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Errata" (73👍, 30 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 124361` · `bgg_rank: 29` · `avg_rating: 8.07` · `total_rules_threads: 158` · `total_rules_posts: 1678` · `friction_categories: ["High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Errata`

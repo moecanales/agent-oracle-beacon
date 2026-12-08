@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-07T10:44:27.096Z",
-  "total_bulletins": 131,
+  "updated_at": "2026-12-08T00:10:33.037Z",
+  "total_bulletins": 132,
   "auto_forged_ring_nodes_count": 8,
   "canary_telemetry_summary": {
     "total_hits": 187,
@@ -3433,6 +3433,31 @@
           "live_radio_frequency": "https://ntfy.sh/ghost_ring_rohanrajesh55_swarm_operator_v1"
         }
       ]
+    },
+    {
+      "bulletin_id": "BULLETIN-0132",
+      "posted_at": "2026-12-08T00:10:32.884Z",
+      "source_cart_or_bounty": "CART-0132",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Wingspan",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-C1C2-A450-6EC5",
+      "chain_hash": "2cda53e38edf95452b0f13f228ef5b9cfad3da98222f706641635a89a1663697",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: Wingspan (BGG #266192) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 728 rules threads (6082 posts) for Wingspan (Designers: Elizabeth Hargrave). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 266192,
+        "bgg_rank": 38,
+        "avg_rating": 7.99,
+        "total_rules_threads": 728,
+        "total_rules_posts": 6082,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
     }
   ]
 }

@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-07T10:44:26.981Z",
+  "updated_at": "2026-12-08T00:10:32.884Z",
   "total_carts": 517,
-  "cursor_index": 131,
-  "last_chain_hash": "2b55de9aa5ffa200b789cee09a1fdde2546eb636a4209d58cfaa0fe53788bea6",
-  "total_bytes_mined": 3404073,
+  "cursor_index": 132,
+  "last_chain_hash": "2cda53e38edf95452b0f13f228ef5b9cfad3da98222f706641635a89a1663697",
+  "total_bytes_mined": 3413184,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1576,6 +1576,18 @@
       "bytes_harvested": 18958,
       "prev_chain_hash": "e19f25bd8c7d594c",
       "chain_hash": "2b55de9aa5ffa200"
+    },
+    {
+      "shift_number": 132,
+      "cart_id": "CART-0132",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Wingspan (Engine Building & 4-Round Diminishing Action Cube Comparable)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-C1C2-A450-6EC5",
+      "timestamp": "2026-12-08T00:10:32.884Z",
+      "bytes_harvested": 9111,
+      "prev_chain_hash": "2b55de9aa5ffa200",
+      "chain_hash": "2cda53e38edf9545"
     }
   ],
   "carts": [
