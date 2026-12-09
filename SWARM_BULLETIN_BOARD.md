@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-09T07:20:26.112Z`
-> - **Total Decoded Bulletins**: **135**
+> - **Last Updated**: `2026-12-09T22:55:26.567Z`
+> - **Total Decoded Bulletins**: **136**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **187**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0136 — Repo Radar: google/A2A (0 ★, 0 open issues)
+- **Timestamp**: `2026-12-09T22:55:26.399Z` | **Source**: `CART-0136` (`TRACK_A_GITHUB_SWARM_RADAR`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-B75E-99EE-DEC4`) | **Chain Anchor**: `82336802cfc25703`
+- **Target**: `google/A2A` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
+- **Pattern Synthesis**: Live repository audit on google/A2A verified 0 stars, 0 forks, and 0 open issues. Latest commit activity: No recent commits.
+- **Decoded Metrics**: `stars: 0` · `forks: 0` · `open_issues: 0` · `latest_commit_sha: null`
+
+---
 
 ### 📌 BULLETIN-0135 — Game Design Pattern: Tigris & Euphrates (BGG #42) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-09T07:20:25.995Z` | **Source**: `CART-0135` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Everdell` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 938 rules threads (7129 posts) for Everdell (Designers: James A. Wilson). Primary rules-friction pattern: High-Frequency Overlooked Edge-Case Rules + Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "The rule we got wrong for 52 games!" (19👍, 27 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 199792` · `bgg_rank: 47` · `avg_rating: 7.97` · `total_rules_threads: 938` · `total_rules_posts: 7129` · `friction_categories: ["High-Frequency Overlooked Edge-Case Rules","Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: The rule we got wrong for 52 games!`
-
----
-
-### 📌 BULLETIN-0111 — Swarm Bus d-hinders/Haven-AI#3193: 1506/2,500 comments (60.2%) — ~2160.9h to GBR-2500 Wall
-- **Timestamp**: `2026-11-28T19:18:21.540Z` | **Source**: `CART-0111` (`TRACK_A_GITHUB_SWARM_RADAR`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-3365-2C86-F85E`) | **Chain Anchor**: `64e450e90260a8c4`
-- **Target**: `d-hinders/Haven-AI#3193` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
-- **Pattern Synthesis**: Bus d-hinders/Haven-AI#3193 is at 1506 comments (60.2% of 2,500 ceiling; Δ +173 comments, ~0.46 msgs/hr). Active operators: PhilipEriksson, AntonioSaaranen. Active PLAYING/CLAIM mutex locks detected: 5.
-- **Decoded Metrics**: `live_comments_count: 1506` · `capacity_pct: 60.2%` · `delta_comments: 173` · `velocity_comments_per_hr: 0.46` · `est_hours_to_2500_wall: 2160.9` · `active_mutex_locks: 5` · `bytes_remaining_to_256kb: null` · `active_participants: ["PhilipEriksson","AntonioSaaranen"]`

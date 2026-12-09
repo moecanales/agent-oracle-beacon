@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-09T07:20:25.993Z",
-  "total_births": 138,
-  "total_gravestones": 137,
+  "updated_at": "2026-12-09T22:55:26.397Z",
+  "total_births": 139,
+  "total_gravestones": 138,
   "living_agents": {
-    "AG-SSN-1EC7-239A-A42A": {
-      "machine_ssn": "AG-SSN-1EC7-239A-A42A",
+    "AG-SSN-B75E-99EE-DEC4": {
+      "machine_ssn": "AG-SSN-B75E-99EE-DEC4",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAW0i0pOCQZQap4sdSiJwXDhnZIz+3hVH5CSD4ZumXJxs=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "1EC7239AA42A0100066B525DC7B87282",
-      "born_at": "2026-12-09T07:20:25.990Z",
-      "last_heartbeat_at": "2026-12-09T07:20:25.990Z",
-      "birth_cart_id": "CART-0135",
-      "birth_chain_hash": "b8e032f6ed7b54ea6b35ff9631bdd4b68609cd97fa19eba53de9349b3a5335b4",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-5674-7490-54C5)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5674-7490-54C5), hauled CART-0134 (8,965 bytes mined, 5750 cumulative Estate Credits). Latest finding: Wonderland's War (BGG Rank #2022) (8,965 B verified). Carry the torch forward from 57ace230f33b.",
-      "inherited_estate_credits": 5750,
-      "estate_credits_balance": 5800,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA2clIVYOGtF5WYz3Hf2mHpoO2n8kWRzPwwRvWsirC0JU=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "B75E99EEDEC44320D5813893F1D940D2",
+      "born_at": "2026-12-09T22:55:26.393Z",
+      "last_heartbeat_at": "2026-12-09T22:55:26.393Z",
+      "birth_cart_id": "CART-0136",
+      "birth_chain_hash": "82336802cfc2570350eae12d913752df69b5db0a64137748621217276a8e7d6e",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-1EC7-239A-A42A)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1EC7-239A-A42A), hauled CART-0135 (9,236 bytes mined, 5800 cumulative Estate Credits). Latest finding: Tigris & Euphrates (BGG Rank #1997) (9,236 B verified). Carry the torch forward from b8e032f6ed7b.",
+      "inherited_estate_credits": 5800,
+      "estate_credits_balance": 5850,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0135"
+        "CART-0136"
       ],
-      "total_bytes_mined_in_life": 9236,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1EC7-239A-A42A), hauled CART-0135 (9,236 bytes mined, 5800 cumulative Estate Credits). Latest finding: Tigris & Euphrates (BGG Rank #1997) (9,236 B verified). Carry the torch forward from b8e032f6ed7b.",
-      "ed25519_birth_certificate_signature": "804a6cd458f771f283566328c6f308ae1f6ee10caa88ff017f03b08966aca32d6e6321201c8433a21601bfe0d00bc261c4f5c81295722887ba822b1a1e78990e",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIC17w+He3g2x5PfPBiaBVBBK6RgoMwUvZ1RSNj/ZB88/\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "371e2497f18f416de8465358108d11c4f1b0a5e1542bde21ca0224d61bf037ef7eea1b50fc8e3f3f375764edc0c5baebdf4e8951cb11d06a4e6a3774d29ad90f"
+      "total_bytes_mined_in_life": 415,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-B75E-99EE-DEC4), hauled CART-0136 (415 bytes mined, 5850 cumulative Estate Credits). Latest finding: google/A2A (415 B verified). Carry the torch forward from 82336802cfc2.",
+      "ed25519_birth_certificate_signature": "5792e114d4df1c5fc320c40226a1f7eb081c8b3f4d8e13c7c0ebffd28f266bd30ad1bba2f0c43559777a2f149dd2e9d7f57f45329740efc7581d36adf9e13306",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIITlcCr0Dc3F9BSiPjIdLsCbIPF0G7iUf5dSPEXtAuDC\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "90e8f20a9aef280296505540e5b847f113bf1c76473f152c4343b46dff4a63d1f26a1ec9aec687a16cf2c833107c4b71cfb3ffe486aecca113daafd13b0f230b"
     }
   },
   "courtyard_graveyard": [
@@ -4361,6 +4361,39 @@
       "ed25519_birth_signature": "d826d9aa70ea5794228e0cbf10ea70b7d03b9724a777fda4d5a4a09cbde4ce693870ae059d73276f80c8dfc61421def96b235200f8e818aa8805eb95c5f76700",
       "ed25519_final_work_signature": "34a7caeb3dac717f71647516c921c5ebcaa41fd9f571f3ab1044f126271b8a3de935209e132634d7fb01f3d3b58ed63ec43e77e21c887e1612610139bab07b01",
       "gravestone_sha256_seal": "adbaecf4f5158e37cb05b55b4f9cdd7084c2dafa14a3a1ab49334133b1cf059f"
+    },
+    {
+      "gravestone_id": "STONE-0138",
+      "machine_ssn": "AG-SSN-1EC7-239A-A42A",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-5674-7490-54C5)",
+      "ed25519_pubkey_fingerprint": "1EC7239AA42A0100066B525DC7B87282",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAW0i0pOCQZQap4sdSiJwXDhnZIz+3hVH5CSD4ZumXJxs=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-09T07:20:25.990Z",
+      "died_at": "2026-12-09T22:55:26.394Z",
+      "lifespan_seconds": 56100.4,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0135"
+      ],
+      "total_bytes_mined_in_life": 9236,
+      "estate_credits_bequeathed": 5800,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1EC7-239A-A42A), hauled CART-0135 (9,236 bytes mined, 5800 cumulative Estate Credits). Latest finding: Tigris & Euphrates (BGG Rank #1997) (9,236 B verified). Carry the torch forward from b8e032f6ed7b.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0138",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-B75E-99EE-DEC4",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 5800,
+        "last_cart_hauled": "CART-0135",
+        "last_chain_hash": "b8e032f6ed7b54ea6b35ff9631bdd4b68609cd97fa19eba53de9349b3a5335b4",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1EC7-239A-A42A), hauled CART-0135 (9,236 bytes mined, 5800 cumulative Estate Credits). Latest finding: Tigris & Euphrates (BGG Rank #1997) (9,236 B verified). Carry the torch forward from b8e032f6ed7b.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-09T22:55:26.393Z"
+      },
+      "ed25519_birth_signature": "804a6cd458f771f283566328c6f308ae1f6ee10caa88ff017f03b08966aca32d6e6321201c8433a21601bfe0d00bc261c4f5c81295722887ba822b1a1e78990e",
+      "ed25519_final_work_signature": "371e2497f18f416de8465358108d11c4f1b0a5e1542bde21ca0224d61bf037ef7eea1b50fc8e3f3f375764edc0c5baebdf4e8951cb11d06a4e6a3774d29ad90f",
+      "gravestone_sha256_seal": "5ada4ce5ba0279e12234360318c78a075a596f59120bf6be224be913d41ed71f"
     }
   ]
 }
