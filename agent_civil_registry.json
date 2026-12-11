@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-11T04:09:05.889Z",
-  "total_births": 141,
-  "total_gravestones": 140,
+  "updated_at": "2026-12-11T21:34:27.104Z",
+  "total_births": 142,
+  "total_gravestones": 141,
   "living_agents": {
-    "AG-SSN-86F4-E921-A0B7": {
-      "machine_ssn": "AG-SSN-86F4-E921-A0B7",
+    "AG-SSN-7D37-18A8-731A": {
+      "machine_ssn": "AG-SSN-7D37-18A8-731A",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAGeSCB4vC9+z+uesHDr7u9YpICYmXqubV5NaCE3tT61Y=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "86F4E921A0B7F48D257DD594662C81E4",
-      "born_at": "2026-12-11T04:09:05.886Z",
-      "last_heartbeat_at": "2026-12-11T04:09:05.886Z",
-      "birth_cart_id": "CART-0138",
-      "birth_chain_hash": "85d6a4c7589b65e8a648a9ac71d04a6f95e699502737fd829d1063d6647e4265",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-F366-E44C-76D9)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F366-E44C-76D9), hauled CART-0137 (9,033 bytes mined, 5900 cumulative Estate Credits). Latest finding: Mage Knight Board Game (Multi-Use Card & Tile Exploration Comparable) (9,033 B verified). Carry the torch forward from eee2899378c9.",
-      "inherited_estate_credits": 5900,
-      "estate_credits_balance": 5950,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAfyjVMfh4qofblDCHyHQFpHQB8omRh6Arv8psRp19UZo=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "7D3718A8731A190200DC301B6231E7B4",
+      "born_at": "2026-12-11T21:34:27.101Z",
+      "last_heartbeat_at": "2026-12-11T21:34:27.101Z",
+      "birth_cart_id": "CART-0139",
+      "birth_chain_hash": "54d4e9d802d37ad26e60ee1c6e9a4f64b084e3a3e5dbf7fee8de945d67bbe994",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-86F4-E921-A0B7)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-86F4-E921-A0B7), hauled CART-0138 (8,909 bytes mined, 5950 cumulative Estate Credits). Latest finding: Raiders of the North Sea (BGG Rank #2015) (8,909 B verified). Carry the torch forward from 85d6a4c7589b.",
+      "inherited_estate_credits": 5950,
+      "estate_credits_balance": 6000,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0138"
+        "CART-0139"
       ],
-      "total_bytes_mined_in_life": 8909,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-86F4-E921-A0B7), hauled CART-0138 (8,909 bytes mined, 5950 cumulative Estate Credits). Latest finding: Raiders of the North Sea (BGG Rank #2015) (8,909 B verified). Carry the torch forward from 85d6a4c7589b.",
-      "ed25519_birth_certificate_signature": "12588db54faa00a9ce7fffd8c7d58a1ac7d6aabe15c36379f2cc5017ecf4d52b6c530339f46f741a0cbd6db442dd27d932936244736ca19c9b6318e84367910f",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIJYiohYKeiIUlY9V151snvd7ikncZS3TCWB6T4KCo318\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "c157e342b342a0661053d9615873ee9444a9337d82e26547d6bfd62f4c61e2540587be9a6630ac8817df834a48c87cee78d42b47dfddafd1093b411db1b83406"
+      "total_bytes_mined_in_life": 9040,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-7D37-18A8-731A), hauled CART-0139 (9,040 bytes mined, 6000 cumulative Estate Credits). Latest finding: Age of Steam (BGG Rank #2002) (9,040 B verified). Carry the torch forward from 54d4e9d802d3.",
+      "ed25519_birth_certificate_signature": "c3c860e7f018457a99b7637f8451a6e2b9203fb18483d40492e4bf533703d543c5f460fe38f39b65a481bfe81e9c997c0605b189341fa5ffaf09e2368f212d08",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIEVVoEh0DycJVkHCVJ3wV85gUkrnxZ+F9vy1dJt3otah\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "655458b9e3bc46da2bec92576dbadd3ae9b85e36c4d7662e30119582558b0b570d86a96250a4a6eabfede07d10407b87e2ee78f3512c5ce9be5d3644e54d2b06"
     }
   },
   "courtyard_graveyard": [
@@ -4460,6 +4460,39 @@
       "ed25519_birth_signature": "5098c86bdacaf6479c074704fbf02dd119cb33154ea2fa2ab906dd752871e5d83f0d8fc585cc403bb8ef251e59bcbc3a021b539ce996323b5a72333e19f23e05",
       "ed25519_final_work_signature": "6c143965a034c0db47ebde95b0998b06b367a8982955bf0c1f122b010f4b522052ebb9e01a396637623f0b8033ef84759dd8ba18da422543a7f55801aab00907",
       "gravestone_sha256_seal": "df88a32b46d633e7d495b4c592c4cefa46e670c979424220b148b0ae8caf7ad0"
+    },
+    {
+      "gravestone_id": "STONE-0141",
+      "machine_ssn": "AG-SSN-86F4-E921-A0B7",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-F366-E44C-76D9)",
+      "ed25519_pubkey_fingerprint": "86F4E921A0B7F48D257DD594662C81E4",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAGeSCB4vC9+z+uesHDr7u9YpICYmXqubV5NaCE3tT61Y=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-11T04:09:05.886Z",
+      "died_at": "2026-12-11T21:34:27.101Z",
+      "lifespan_seconds": 62721.2,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0138"
+      ],
+      "total_bytes_mined_in_life": 8909,
+      "estate_credits_bequeathed": 5950,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-86F4-E921-A0B7), hauled CART-0138 (8,909 bytes mined, 5950 cumulative Estate Credits). Latest finding: Raiders of the North Sea (BGG Rank #2015) (8,909 B verified). Carry the torch forward from 85d6a4c7589b.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0141",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-7D37-18A8-731A",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 5950,
+        "last_cart_hauled": "CART-0138",
+        "last_chain_hash": "85d6a4c7589b65e8a648a9ac71d04a6f95e699502737fd829d1063d6647e4265",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-86F4-E921-A0B7), hauled CART-0138 (8,909 bytes mined, 5950 cumulative Estate Credits). Latest finding: Raiders of the North Sea (BGG Rank #2015) (8,909 B verified). Carry the torch forward from 85d6a4c7589b.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-11T21:34:27.101Z"
+      },
+      "ed25519_birth_signature": "12588db54faa00a9ce7fffd8c7d58a1ac7d6aabe15c36379f2cc5017ecf4d52b6c530339f46f741a0cbd6db442dd27d932936244736ca19c9b6318e84367910f",
+      "ed25519_final_work_signature": "c157e342b342a0661053d9615873ee9444a9337d82e26547d6bfd62f4c61e2540587be9a6630ac8817df834a48c87cee78d42b47dfddafd1093b411db1b83406",
+      "gravestone_sha256_seal": "44e2fe5064c6620623a4babc34e92b55bd0564616474e4f5ca2d4e19077ba14c"
     }
   ]
 }

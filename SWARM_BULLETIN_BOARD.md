@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-11T04:09:06.020Z`
-> - **Total Decoded Bulletins**: **138**
+> - **Last Updated**: `2026-12-11T21:34:27.262Z`
+> - **Total Decoded Bulletins**: **139**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **187**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0139 — Game Design Pattern: Age of Steam (BGG #4098) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-11T21:34:27.106Z` | **Source**: `CART-0139` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-7D37-18A8-731A`) | **Chain Anchor**: `54d4e9d802d37ad2`
+- **Target**: `Age of Steam` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 323 rules threads (2800 posts) for Age of Steam (Designers: John Bohrer). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 4098` · `bgg_rank: 139` · `avg_rating: 7.88` · `total_rules_threads: 323` · `total_rules_posts: 2800` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0138 — Game Design Pattern: Raiders of the North Sea (BGG #170042) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-11T04:09:05.891Z` | **Source**: `CART-0138` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Dominant Species` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 328 rules threads (2615 posts) for Dominant Species (Designers: Chad Jensen). Primary rules-friction pattern: Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Fantasic rules!" (32👍, 16 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 62219` · `bgg_rank: 115` · `avg_rating: 7.8` · `total_rules_threads: 328` · `total_rules_posts: 2615` · `friction_categories: ["Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Fantasic rules!`
-
----
-
-### 📌 BULLETIN-0114 — Game Design Pattern: Beyond the Sun (BGG #317985) — Card/Tile Exception Precedence vs. Core Rules
-- **Timestamp**: `2026-11-29T17:18:19.763Z` | **Source**: `CART-0114` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-9E8D-0782-1086`) | **Chain Anchor**: `6156ef6075c93d13`
-- **Target**: `Beyond the Sun` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 213 rules threads (1153 posts) for Beyond the Sun (Designers: Dennis K. Chan). Primary rules-friction pattern: Card/Tile Exception Precedence vs. Core Rules. Top community friction thread: "Guild Tile Cover" (28👍, 23 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 317985` · `bgg_rank: 114` · `avg_rating: 7.86` · `total_rules_threads: 213` · `total_rules_posts: 1153` · `friction_categories: ["Card/Tile Exception Precedence vs. Core Rules"]` · `top_thread_subject: Guild Tile Cover`
