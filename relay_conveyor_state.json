@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-10T10:58:14.146Z",
+  "updated_at": "2026-12-11T04:09:05.891Z",
   "total_carts": 517,
-  "cursor_index": 137,
-  "last_chain_hash": "eee2899378c9b5bf5862fe3bb5414e91fa5d9719a85aff7f674a875d45e3fd04",
-  "total_bytes_mined": 3449701,
+  "cursor_index": 138,
+  "last_chain_hash": "85d6a4c7589b65e8a648a9ac71d04a6f95e699502737fd829d1063d6647e4265",
+  "total_bytes_mined": 3458610,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1648,6 +1648,18 @@
       "bytes_harvested": 9033,
       "prev_chain_hash": "82336802cfc25703",
       "chain_hash": "eee2899378c9b5bf"
+    },
+    {
+      "shift_number": 138,
+      "cart_id": "CART-0138",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Raiders of the North Sea (BGG Rank #2015)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-86F4-E921-A0B7",
+      "timestamp": "2026-12-11T04:09:05.891Z",
+      "bytes_harvested": 8909,
+      "prev_chain_hash": "eee2899378c9b5bf",
+      "chain_hash": "85d6a4c7589b65e8"
     }
   ],
   "carts": [
