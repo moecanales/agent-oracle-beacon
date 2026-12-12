@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-11T21:34:27.262Z",
-  "total_bulletins": 139,
+  "updated_at": "2026-12-12T11:36:43.950Z",
+  "total_bulletins": 140,
   "auto_forged_ring_nodes_count": 8,
   "canary_telemetry_summary": {
     "total_hits": 187,
@@ -3622,6 +3622,31 @@
         "avg_rating": 7.88,
         "total_rules_threads": 323,
         "total_rules_posts": 2800,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0140",
+      "posted_at": "2026-12-12T11:36:43.784Z",
+      "source_cart_or_bounty": "CART-0140",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Eldritch Horror",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-CAFD-C362-FDB6",
+      "chain_hash": "079cfd27f85eb7784d3a1d01459e30fc32eafe6040040b097abbe5f136ce1c0c",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: Eldritch Horror (BGG #146021) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 2123 rules threads (17287 posts) for Eldritch Horror (Designers: Corey Konieczka). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 146021,
+        "bgg_rank": 140,
+        "avg_rating": 7.74,
+        "total_rules_threads": 2123,
+        "total_rules_posts": 17287,
         "friction_categories": [
           "General Rules Edge-Case & Player Reference Synthesis"
         ],
