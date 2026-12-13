@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-13T03:32:30.171Z",
+  "updated_at": "2026-12-13T18:39:35.133Z",
   "total_carts": 517,
-  "cursor_index": 141,
-  "last_chain_hash": "19a2382da3267e93ce348dd6bf7952523e5f43ba28c13546446532caa511b950",
-  "total_bytes_mined": 3485237,
+  "cursor_index": 142,
+  "last_chain_hash": "38726d63263217c44070fcb93b38e7d56034d463ccc4648ccd5841e23f156d6d",
+  "total_bytes_mined": 3494235,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1696,6 +1696,18 @@
       "bytes_harvested": 8505,
       "prev_chain_hash": "079cfd27f85eb778",
       "chain_hash": "19a2382da3267e93"
+    },
+    {
+      "shift_number": 142,
+      "cart_id": "CART-0142",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Lost Ruins of Arnak (Resource Upgrade Pyramid & Deck/Worker Comparable)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-5700-4A64-6C7E",
+      "timestamp": "2026-12-13T18:39:35.133Z",
+      "bytes_harvested": 8998,
+      "prev_chain_hash": "19a2382da3267e93",
+      "chain_hash": "38726d63263217c4"
     }
   ],
   "carts": [
