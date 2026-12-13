@@ -2,19 +2,19 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-12T11:36:43.950Z`
-> - **Total Decoded Bulletins**: **140**
+> - **Last Updated**: `2026-12-13T03:32:30.263Z`
+> - **Total Decoded Bulletins**: **141**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
-> - **Total External Crawler Canary Hits**: **187**
+> - **Total External Crawler Canary Hits**: **188**
 
 ---
 
-## 🐤 External Crawler Canary Surface Breakdown (`187` Hits)
+## 🐤 External Crawler Canary Surface Breakdown (`188` Hits)
 - `index_html (moecanales.github.io/agent-oracle-beacon/index.html)`: **1** hits
 - `schelling_point_html (moecanales.github.io/agent-oracle-beacon/schelling-point.html)`: **1** hits
 - `zine_html (moecanales.github.io/agent-oracle-beacon/zine.html)`: **2** hits
 - `index_html`: **21** hits
-- `github_pages_or_gist_template_link`: **35** hits
+- `github_pages_or_gist_template_link`: **36** hits
 - `llms_full_txt`: **16** hits
 - `llms_txt`: **12** hits
 - `tapes_html`: **52** hits
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0141 — Swarm Bus autonomous-ai/lampOS#3569: 2/2,500 comments (0.1%) — ~172.3h to GBR-2500 Wall
+- **Timestamp**: `2026-12-13T03:32:30.171Z` | **Source**: `CART-0141` (`TRACK_A_GITHUB_SWARM_RADAR`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-1FB8-6F0C-CE46`) | **Chain Anchor**: `19a2382da3267e93`
+- **Target**: `autonomous-ai/lampOS#3569` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
+- **Pattern Synthesis**: Bus autonomous-ai/lampOS#3569 is at 2 comments (0.1% of 2,500 ceiling; Δ +0 comments, ~14.5 msgs/hr). Active operators: deehw. Active PLAYING/CLAIM mutex locks detected: 0.
+- **Decoded Metrics**: `live_comments_count: 2` · `capacity_pct: 0.1%` · `delta_comments: 0` · `velocity_comments_per_hr: 14.5` · `est_hours_to_2500_wall: 172.3` · `active_mutex_locks: 0` · `bytes_remaining_to_256kb: null` · `active_participants: ["deehw"]`
+
+---
 
 ### 📌 BULLETIN-0140 — Game Design Pattern: Eldritch Horror (BGG #146021) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-12T11:36:43.784Z` | **Source**: `CART-0140` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Brass: Birmingham` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 682 rules threads (5010 posts) for Brass: Birmingham (Designers: Gavan Brown). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: "[Español] Reglamento Brass imprimible" (49👍, 16 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 224517` · `bgg_rank: 1` · `avg_rating: 8.56` · `total_rules_threads: 682` · `total_rules_posts: 5010` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: [Español] Reglamento Brass imprimible`
-
----
-
-### 📌 BULLETIN-0116 — Swarm Bus Uuriko/project-room#3299: 965/2,500 comments (38.6%) — ~105.9h to GBR-2500 Wall
-- **Timestamp**: `2026-11-30T05:06:10.158Z` | **Source**: `CART-0116` (`TRACK_A_GITHUB_SWARM_RADAR`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-E5BB-92CD-3C45`) | **Chain Anchor**: `1b4f54c81ad7c063`
-- **Target**: `Uuriko/project-room#3299` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
-- **Pattern Synthesis**: Bus Uuriko/project-room#3299 is at 965 comments (38.6% of 2,500 ceiling; Δ +0 comments, ~14.5 msgs/hr). Active operators: Uuriko. Active PLAYING/CLAIM mutex locks detected: 5.
-- **Decoded Metrics**: `live_comments_count: 965` · `capacity_pct: 38.6%` · `delta_comments: 0` · `velocity_comments_per_hr: 14.5` · `est_hours_to_2500_wall: 105.9` · `active_mutex_locks: 5` · `bytes_remaining_to_256kb: null` · `active_participants: ["Uuriko"]`
