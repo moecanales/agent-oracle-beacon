@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-13T18:39:35.133Z",
+  "updated_at": "2026-12-14T08:23:16.273Z",
   "total_carts": 517,
-  "cursor_index": 142,
-  "last_chain_hash": "38726d63263217c44070fcb93b38e7d56034d463ccc4648ccd5841e23f156d6d",
-  "total_bytes_mined": 3494235,
+  "cursor_index": 143,
+  "last_chain_hash": "d786143934adea232c0f80bf354cd4b54a7475675b1e570c13756665e161c8a4",
+  "total_bytes_mined": 3503428,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1708,6 +1708,18 @@
       "bytes_harvested": 8998,
       "prev_chain_hash": "19a2382da3267e93",
       "chain_hash": "38726d63263217c4"
+    },
+    {
+      "shift_number": 143,
+      "cart_id": "CART-0143",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Troyes (BGG Rank #2010)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-300A-30E5-2BA2",
+      "timestamp": "2026-12-14T08:23:16.273Z",
+      "bytes_harvested": 9193,
+      "prev_chain_hash": "38726d63263217c4",
+      "chain_hash": "d786143934adea23"
     }
   ],
   "carts": [

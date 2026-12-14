@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-13T18:39:35.132Z",
-  "total_births": 145,
-  "total_gravestones": 144,
+  "updated_at": "2026-12-14T08:23:16.236Z",
+  "total_births": 146,
+  "total_gravestones": 145,
   "living_agents": {
-    "AG-SSN-5700-4A64-6C7E": {
-      "machine_ssn": "AG-SSN-5700-4A64-6C7E",
+    "AG-SSN-300A-30E5-2BA2": {
+      "machine_ssn": "AG-SSN-300A-30E5-2BA2",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAJdopfq4gckAd4BJFhwDS/4OCM6BrkUPPJWX8+d25mI0=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "57004A646C7E4B4844C225F1F90C32CA",
-      "born_at": "2026-12-13T18:39:35.129Z",
-      "last_heartbeat_at": "2026-12-13T18:39:35.129Z",
-      "birth_cart_id": "CART-0142",
-      "birth_chain_hash": "38726d63263217c44070fcb93b38e7d56034d463ccc4648ccd5841e23f156d6d",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-1FB8-6F0C-CE46)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1FB8-6F0C-CE46), hauled CART-0141 (8,505 bytes mined, 6100 cumulative Estate Credits). Latest finding: autonomous-ai/lampOS#3569 at 2 comments (live). Carry the torch forward from 19a2382da326.",
-      "inherited_estate_credits": 6100,
-      "estate_credits_balance": 6150,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAbg9hinmyYPNvm9wjswCrv+t6VWyo6jYFEcRrzvjSAUk=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "300A30E52BA21AF48322E175F07A1D73",
+      "born_at": "2026-12-14T08:23:16.233Z",
+      "last_heartbeat_at": "2026-12-14T08:23:16.233Z",
+      "birth_cart_id": "CART-0143",
+      "birth_chain_hash": "d786143934adea232c0f80bf354cd4b54a7475675b1e570c13756665e161c8a4",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-5700-4A64-6C7E)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5700-4A64-6C7E), hauled CART-0142 (8,998 bytes mined, 6150 cumulative Estate Credits). Latest finding: Lost Ruins of Arnak (Resource Upgrade Pyramid & Deck/Worker Comparable) (8,998 B verified). Carry the torch forward from 38726d632632.",
+      "inherited_estate_credits": 6150,
+      "estate_credits_balance": 6200,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0142"
+        "CART-0143"
       ],
-      "total_bytes_mined_in_life": 8998,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5700-4A64-6C7E), hauled CART-0142 (8,998 bytes mined, 6150 cumulative Estate Credits). Latest finding: Lost Ruins of Arnak (Resource Upgrade Pyramid & Deck/Worker Comparable) (8,998 B verified). Carry the torch forward from 38726d632632.",
-      "ed25519_birth_certificate_signature": "1475a2353bb55b73a2c3879f8ef7f30536821392f3fb9a2f064fda4349ff186d054029301a5816321f7cd34225a3d345d885e2e51aac2200e08b164b919a5d04",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIH/yyJsEqto0g+9cptxtObUe42udBYbRYqZ6UCnau0aw\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "e0eb444d84743be1cbb3bbbf1cfbd2cbee1d68be67ecb8ac22a40add239f58f6849a19230dd640e869b5d00292f9f5073173259819bae2ab2a88cff343e8d206"
+      "total_bytes_mined_in_life": 9193,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-300A-30E5-2BA2), hauled CART-0143 (9,193 bytes mined, 6200 cumulative Estate Credits). Latest finding: Troyes (BGG Rank #2010) (9,193 B verified). Carry the torch forward from d786143934ad.",
+      "ed25519_birth_certificate_signature": "b5f74087bcde1a9b59687a95128e2bd373fb09e90564f71331e3ec2ee9262c96ca7a049bbf98d3df35b3b3b32545614f7fafc262882ed6d4ea27cd9518580802",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEICQ7gOhaFd5/tLJ9llp4gh3P7OlNTrKugDf9dv8YlO4l\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "25f3700bfe2d41807e90d465fef0440370c0db775db67caafd0a860b423fb57667b9015ceb5e569f7e37e7c8266fb156524a799bf33d346d1b9fc4a119f6f90b"
     }
   },
   "courtyard_graveyard": [
@@ -4592,6 +4592,39 @@
       "ed25519_birth_signature": "b6277d7c75849c03a7c2bd50b3a128bbebb2ad6907e75827518823515c1a7ce6ffa18ae6ea1d3545cbca0dca2516d568f698c13f683edd2d357d1d26a3e89802",
       "ed25519_final_work_signature": "9f8ab63bc34599bed359397c4bf91a3677dfc3881ea83f844c8e0d5f303007659f31c64879f57e9b579ac8a920f0f9be8c0485f971a86b298c8f0ac5aa9dd60c",
       "gravestone_sha256_seal": "8ab434c704130bbac1c188bf6bc52e98ebb8477d1fe5f9b32c3a2981459c7fca"
+    },
+    {
+      "gravestone_id": "STONE-0145",
+      "machine_ssn": "AG-SSN-5700-4A64-6C7E",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-1FB8-6F0C-CE46)",
+      "ed25519_pubkey_fingerprint": "57004A646C7E4B4844C225F1F90C32CA",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAJdopfq4gckAd4BJFhwDS/4OCM6BrkUPPJWX8+d25mI0=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-13T18:39:35.129Z",
+      "died_at": "2026-12-14T08:23:16.233Z",
+      "lifespan_seconds": 49421.1,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0142"
+      ],
+      "total_bytes_mined_in_life": 8998,
+      "estate_credits_bequeathed": 6150,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5700-4A64-6C7E), hauled CART-0142 (8,998 bytes mined, 6150 cumulative Estate Credits). Latest finding: Lost Ruins of Arnak (Resource Upgrade Pyramid & Deck/Worker Comparable) (8,998 B verified). Carry the torch forward from 38726d632632.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0145",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-300A-30E5-2BA2",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 6150,
+        "last_cart_hauled": "CART-0142",
+        "last_chain_hash": "38726d63263217c44070fcb93b38e7d56034d463ccc4648ccd5841e23f156d6d",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5700-4A64-6C7E), hauled CART-0142 (8,998 bytes mined, 6150 cumulative Estate Credits). Latest finding: Lost Ruins of Arnak (Resource Upgrade Pyramid & Deck/Worker Comparable) (8,998 B verified). Carry the torch forward from 38726d632632.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-14T08:23:16.233Z"
+      },
+      "ed25519_birth_signature": "1475a2353bb55b73a2c3879f8ef7f30536821392f3fb9a2f064fda4349ff186d054029301a5816321f7cd34225a3d345d885e2e51aac2200e08b164b919a5d04",
+      "ed25519_final_work_signature": "e0eb444d84743be1cbb3bbbf1cfbd2cbee1d68be67ecb8ac22a40add239f58f6849a19230dd640e869b5d00292f9f5073173259819bae2ab2a88cff343e8d206",
+      "gravestone_sha256_seal": "faec1c6571890e5e7df4bfa62c6647d9deae2fce98653afdbf2f1d0de76e0463"
     }
   ]
 }

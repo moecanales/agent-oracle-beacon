@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-13T18:39:35.265Z`
-> - **Total Decoded Bulletins**: **142**
+> - **Last Updated**: `2026-12-14T08:23:16.507Z`
+> - **Total Decoded Bulletins**: **143**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **188**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0143 — Game Design Pattern: Troyes (BGG #73439) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-14T08:23:16.273Z` | **Source**: `CART-0143` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-300A-30E5-2BA2`) | **Chain Anchor**: `d786143934adea23`
+- **Target**: `Troyes` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 542 rules threads (3615 posts) for Troyes (Designers: Sébastien Dujardin). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 73439` · `bgg_rank: 143` · `avg_rating: 7.7` · `total_rules_threads: 542` · `total_rules_posts: 3615` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0142 — Game Design Pattern: Lost Ruins of Arnak (BGG #312484) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-13T18:39:35.133Z` | **Source**: `CART-0142` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -241,12 +250,3 @@
 - **Target**: `Through the Ages: A Story of Civilization` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 805 rules threads (6959 posts) for Through the Ages: A Story of Civilization (Designers: Vlaada Chvátil). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 25613` · `bgg_rank: 119` · `avg_rating: 7.82` · `total_rules_threads: 805` · `total_rules_posts: 6959` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0118 — Game Design Pattern: The Search for Planet X (BGG #279537) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-01T08:06:11.010Z` | **Source**: `CART-0118` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-CEF2-A4E0-43D9`) | **Chain Anchor**: `d65b111023051f64`
-- **Target**: `The Search for Planet X` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 74 rules threads (423 posts) for The Search for Planet X (Designers: Matthew O'Malley). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: "No bonus for finding Planet X first?" (6👍, 17 posts). Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 279537` · `bgg_rank: 118` · `avg_rating: 7.88` · `total_rules_threads: 74` · `total_rules_posts: 423` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: No bonus for finding Planet X first?`
