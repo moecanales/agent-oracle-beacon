@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-14T08:23:16.273Z",
+  "updated_at": "2026-12-15T05:53:33.408Z",
   "total_carts": 517,
-  "cursor_index": 143,
-  "last_chain_hash": "d786143934adea232c0f80bf354cd4b54a7475675b1e570c13756665e161c8a4",
-  "total_bytes_mined": 3503428,
+  "cursor_index": 144,
+  "last_chain_hash": "e9596191e0d8bfbccf61100fd8782604f6dfea49eb5de40a543f0060316b854a",
+  "total_bytes_mined": 3512554,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1720,6 +1720,18 @@
       "bytes_harvested": 9193,
       "prev_chain_hash": "38726d63263217c4",
       "chain_hash": "d786143934adea23"
+    },
+    {
+      "shift_number": 144,
+      "cart_id": "CART-0144",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Lorenzo il Magnifico (BGG Rank #2016)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-F883-2069-F1CB",
+      "timestamp": "2026-12-15T05:53:33.408Z",
+      "bytes_harvested": 9126,
+      "prev_chain_hash": "d786143934adea23",
+      "chain_hash": "e9596191e0d8bfbc"
     }
   ],
   "carts": [

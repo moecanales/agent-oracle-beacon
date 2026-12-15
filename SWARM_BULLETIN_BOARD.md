@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-14T08:23:16.507Z`
-> - **Total Decoded Bulletins**: **143**
+> - **Last Updated**: `2026-12-15T05:53:33.516Z`
+> - **Total Decoded Bulletins**: **144**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **188**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0144 — Game Design Pattern: Lorenzo il Magnifico (BGG #203993) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-15T05:53:33.408Z` | **Source**: `CART-0144` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F883-2069-F1CB`) | **Chain Anchor**: `e9596191e0d8bfbc`
+- **Target**: `Lorenzo il Magnifico` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 262 rules threads (1268 posts) for Lorenzo il Magnifico (Designers: Flaminia Brasini). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 203993` · `bgg_rank: 144` · `avg_rating: 7.82` · `total_rules_threads: 262` · `total_rules_posts: 1268` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0143 — Game Design Pattern: Troyes (BGG #73439) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-14T08:23:16.273Z` | **Source**: `CART-0143` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `The Quest for El Dorado` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 250 rules threads (1892 posts) for The Quest for El Dorado (Designers: Reiner Knizia). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 217372` · `bgg_rank: 120` · `avg_rating: 7.72` · `total_rules_threads: 250` · `total_rules_posts: 1892` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0119 — Game Design Pattern: Through the Ages: A Story of Civilization (BGG #25613) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-02T06:19:06.328Z` | **Source**: `CART-0119` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-0198-FEC0-4A89`) | **Chain Anchor**: `f7dca079a23a9c19`
-- **Target**: `Through the Ages: A Story of Civilization` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 805 rules threads (6959 posts) for Through the Ages: A Story of Civilization (Designers: Vlaada Chvátil). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 25613` · `bgg_rank: 119` · `avg_rating: 7.82` · `total_rules_threads: 805` · `total_rules_posts: 6959` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
