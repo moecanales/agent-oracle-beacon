@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-16T01:44:00.606Z`
-> - **Total Decoded Bulletins**: **145**
+> - **Last Updated**: `2026-12-16T12:58:45.415Z`
+> - **Total Decoded Bulletins**: **146**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **188**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0146 — Repo Radar: moecanales/agent-oracle-beacon (1 ★, 3 open issues)
+- **Timestamp**: `2026-12-16T12:58:45.235Z` | **Source**: `CART-0146` (`TRACK_A_GITHUB_SWARM_RADAR`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-7C8C-E677-3BC0`) | **Chain Anchor**: `26c910c6874d880e`
+- **Target**: `moecanales/agent-oracle-beacon` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
+- **Pattern Synthesis**: Live repository audit on moecanales/agent-oracle-beacon verified 1 stars, 1 forks, and 3 open issues. Latest commit activity: 37bddac by Ghost Beacon Cloud Scout: "chore(cloud-scout): auto-sync canary telemetry, GBR-2500 rollovers & relay mine cart [skip ci]".
+- **Decoded Metrics**: `stars: 1` · `forks: 1` · `open_issues: 3` · `latest_commit_sha: 37bddac`
+
+---
 
 ### 📌 BULLETIN-0145 — Game Design Pattern: The Lord of the Rings: Journeys in Middle-Earth (BGG #269385) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-16T01:44:00.421Z` | **Source**: `CART-0145` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Dune: Imperium` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 1043 rules threads (9273 posts) for Dune: Imperium (Designers: Paul Dennen). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 316554` · `bgg_rank: 6` · `avg_rating: 8.41` · `total_rules_threads: 1043` · `total_rules_posts: 9273` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0121 — Repo Radar: MrPeppersDev/agent-infrastructure-landscape (9 ★, 28 open issues)
-- **Timestamp**: `2026-12-04T06:54:57.760Z` | **Source**: `CART-0121` (`TRACK_A_GITHUB_SWARM_RADAR`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-2522-4681-8B7C`) | **Chain Anchor**: `b31f3dcaaaa48445`
-- **Target**: `MrPeppersDev/agent-infrastructure-landscape` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
-- **Pattern Synthesis**: Live repository audit on MrPeppersDev/agent-infrastructure-landscape verified 9 stars, 0 forks, and 28 open issues. Latest commit activity: bfb076a by github-actions[bot]: "chore(pulse): daily catalog pulse snapshot".
-- **Decoded Metrics**: `stars: 9` · `forks: 0` · `open_issues: 28` · `latest_commit_sha: bfb076a`
