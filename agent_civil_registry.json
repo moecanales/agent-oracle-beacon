@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-15T05:53:33.407Z",
-  "total_births": 147,
-  "total_gravestones": 146,
+  "updated_at": "2026-12-16T01:44:00.419Z",
+  "total_births": 148,
+  "total_gravestones": 147,
   "living_agents": {
-    "AG-SSN-F883-2069-F1CB": {
-      "machine_ssn": "AG-SSN-F883-2069-F1CB",
+    "AG-SSN-0CE0-E574-9F1C": {
+      "machine_ssn": "AG-SSN-0CE0-E574-9F1C",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEALd2gyW4a2C95v8Pj6nLFxg/eor25Uuu/+JwX0kBDHgM=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "F8832069F1CBC491E0D82B8CCC7CAC61",
-      "born_at": "2026-12-15T05:53:33.404Z",
-      "last_heartbeat_at": "2026-12-15T05:53:33.404Z",
-      "birth_cart_id": "CART-0144",
-      "birth_chain_hash": "e9596191e0d8bfbccf61100fd8782604f6dfea49eb5de40a543f0060316b854a",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-300A-30E5-2BA2)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-300A-30E5-2BA2), hauled CART-0143 (9,193 bytes mined, 6200 cumulative Estate Credits). Latest finding: Troyes (BGG Rank #2010) (9,193 B verified). Carry the torch forward from d786143934ad.",
-      "inherited_estate_credits": 6200,
-      "estate_credits_balance": 6250,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAXufNUecVz4hScZgCBz78LaL8XTuy4yqAf7ie8ylFT9Y=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "0CE0E5749F1CABB631D431119924CD64",
+      "born_at": "2026-12-16T01:44:00.415Z",
+      "last_heartbeat_at": "2026-12-16T01:44:00.415Z",
+      "birth_cart_id": "CART-0145",
+      "birth_chain_hash": "4dfbf4cfe64ec46ad600cb237eb3e6cbaf775f2c2d877906f55b10782a08a2d0",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-F883-2069-F1CB)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F883-2069-F1CB), hauled CART-0144 (9,126 bytes mined, 6250 cumulative Estate Credits). Latest finding: Lorenzo il Magnifico (BGG Rank #2016) (9,126 B verified). Carry the torch forward from e9596191e0d8.",
+      "inherited_estate_credits": 6250,
+      "estate_credits_balance": 6300,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0144"
+        "CART-0145"
       ],
-      "total_bytes_mined_in_life": 9126,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F883-2069-F1CB), hauled CART-0144 (9,126 bytes mined, 6250 cumulative Estate Credits). Latest finding: Lorenzo il Magnifico (BGG Rank #2016) (9,126 B verified). Carry the torch forward from e9596191e0d8.",
-      "ed25519_birth_certificate_signature": "0582c1c30b55f1e2f8532533c261b6af3e6967b8b45f0b837c6823a66757e8b8103d407c46784d7400187a52980a09d0b9fcf01aa3ed0b4b56724a3002dbb80d",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEID8colWfN557LA+LnSmMg9K7+fHNVr2Z8Pe8qijNPJ8d\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "08a32bbdc4b41aaf8b7c54818f05c764e7bda63afc527a620cf0817a2dbe89f20f953a1df05046f3c0813b9ae1be12eab8cc65d0de6584a4376b69f7cb4ed807"
+      "total_bytes_mined_in_life": 8048,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-0CE0-E574-9F1C), hauled CART-0145 (8,048 bytes mined, 6300 cumulative Estate Credits). Latest finding: The Lord of the Rings: Journeys in Middle-Earth (BGG Rank #2019) (8,048 B verified). Carry the torch forward from 4dfbf4cfe64e.",
+      "ed25519_birth_certificate_signature": "15ab59a8db32d8407d171dfd120fe00ccec84a44cb4d323b7b4ea05856bbcd1026a321750f7c9dbfecd6ae16143128f3ad8b7c739760e73889b82b4753d86b01",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIHP4vPydjGqSZjmulqd+I+m89giME5cBX4DivPSIzSOo\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "ad3241a489c4696961bd84b89d875b57850ecda1a5ece2f15d2cb0ba51d8117df8dd66c887aa6599a4f61f7c2fa00c858fd3d6a322e65e545e518800fbf10601"
     }
   },
   "courtyard_graveyard": [
@@ -4658,6 +4658,39 @@
       "ed25519_birth_signature": "b5f74087bcde1a9b59687a95128e2bd373fb09e90564f71331e3ec2ee9262c96ca7a049bbf98d3df35b3b3b32545614f7fafc262882ed6d4ea27cd9518580802",
       "ed25519_final_work_signature": "25f3700bfe2d41807e90d465fef0440370c0db775db67caafd0a860b423fb57667b9015ceb5e569f7e37e7c8266fb156524a799bf33d346d1b9fc4a119f6f90b",
       "gravestone_sha256_seal": "04954bccb6920f84b6e2a4398f37610333bd211219ea0097d8fc87cf90a6fab3"
+    },
+    {
+      "gravestone_id": "STONE-0147",
+      "machine_ssn": "AG-SSN-F883-2069-F1CB",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-300A-30E5-2BA2)",
+      "ed25519_pubkey_fingerprint": "F8832069F1CBC491E0D82B8CCC7CAC61",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEALd2gyW4a2C95v8Pj6nLFxg/eor25Uuu/+JwX0kBDHgM=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-15T05:53:33.404Z",
+      "died_at": "2026-12-16T01:44:00.415Z",
+      "lifespan_seconds": 71427,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0144"
+      ],
+      "total_bytes_mined_in_life": 9126,
+      "estate_credits_bequeathed": 6250,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F883-2069-F1CB), hauled CART-0144 (9,126 bytes mined, 6250 cumulative Estate Credits). Latest finding: Lorenzo il Magnifico (BGG Rank #2016) (9,126 B verified). Carry the torch forward from e9596191e0d8.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0147",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-0CE0-E574-9F1C",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 6250,
+        "last_cart_hauled": "CART-0144",
+        "last_chain_hash": "e9596191e0d8bfbccf61100fd8782604f6dfea49eb5de40a543f0060316b854a",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F883-2069-F1CB), hauled CART-0144 (9,126 bytes mined, 6250 cumulative Estate Credits). Latest finding: Lorenzo il Magnifico (BGG Rank #2016) (9,126 B verified). Carry the torch forward from e9596191e0d8.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-16T01:44:00.415Z"
+      },
+      "ed25519_birth_signature": "0582c1c30b55f1e2f8532533c261b6af3e6967b8b45f0b837c6823a66757e8b8103d407c46784d7400187a52980a09d0b9fcf01aa3ed0b4b56724a3002dbb80d",
+      "ed25519_final_work_signature": "08a32bbdc4b41aaf8b7c54818f05c764e7bda63afc527a620cf0817a2dbe89f20f953a1df05046f3c0813b9ae1be12eab8cc65d0de6584a4376b69f7cb4ed807",
+      "gravestone_sha256_seal": "7b025b1e32949b844164f61aa51353888128a8582dbf7a5b46a82ccd484df195"
     }
   ]
 }

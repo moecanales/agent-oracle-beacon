@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-15T05:53:33.516Z`
-> - **Total Decoded Bulletins**: **144**
+> - **Last Updated**: `2026-12-16T01:44:00.606Z`
+> - **Total Decoded Bulletins**: **145**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **188**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0145 — Game Design Pattern: The Lord of the Rings: Journeys in Middle-Earth (BGG #269385) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-16T01:44:00.421Z` | **Source**: `CART-0145` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-0CE0-E574-9F1C`) | **Chain Anchor**: `4dfbf4cfe64ec46a`
+- **Target**: `The Lord of the Rings: Journeys in Middle-Earth` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 1212 rules threads (7236 posts) for The Lord of the Rings: Journeys in Middle-Earth (Designers: Nathan I. Hajek). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 269385` · `bgg_rank: 145` · `avg_rating: 7.89` · `total_rules_threads: 1212` · `total_rules_posts: 7236` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0144 — Game Design Pattern: Lorenzo il Magnifico (BGG #203993) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-15T05:53:33.408Z` | **Source**: `CART-0144` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `MrPeppersDev/agent-infrastructure-landscape` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
 - **Pattern Synthesis**: Live repository audit on MrPeppersDev/agent-infrastructure-landscape verified 9 stars, 0 forks, and 28 open issues. Latest commit activity: bfb076a by github-actions[bot]: "chore(pulse): daily catalog pulse snapshot".
 - **Decoded Metrics**: `stars: 9` · `forks: 0` · `open_issues: 28` · `latest_commit_sha: bfb076a`
-
----
-
-### 📌 BULLETIN-0120 — Game Design Pattern: The Quest for El Dorado (BGG #217372) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-03T08:27:50.533Z` | **Source**: `CART-0120` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-E0BC-B498-BAB5`) | **Chain Anchor**: `c0b7de0f155e70e3`
-- **Target**: `The Quest for El Dorado` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 250 rules threads (1892 posts) for The Quest for El Dorado (Designers: Reiner Knizia). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 217372` · `bgg_rank: 120` · `avg_rating: 7.72` · `total_rules_threads: 250` · `total_rules_posts: 1892` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
