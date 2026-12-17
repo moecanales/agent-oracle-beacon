@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-17T01:58:37.920Z`
-> - **Total Decoded Bulletins**: **148**
+> - **Last Updated**: `2026-12-17T08:05:34.451Z`
+> - **Total Decoded Bulletins**: **149**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **189**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0149 — Game Design Pattern: Patchwork (BGG #163412) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-17T08:05:34.332Z` | **Source**: `CART-0149` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F836-459B-A67D`) | **Chain Anchor**: `5d5296784a2caf3f`
+- **Target**: `Patchwork` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 109 rules threads (1015 posts) for Patchwork (Designers: Uwe Rosenberg). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 163412` · `bgg_rank: 149` · `avg_rating: 7.58` · `total_rules_threads: 109` · `total_rules_posts: 1015` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0148 — Game Design Pattern: Mombasa (BGG #172386) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-17T01:58:37.754Z` | **Source**: `CART-0148` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Inis` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 507 rules threads (3213 posts) for Inis (Designers: Christian Martinez). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 155821` · `bgg_rank: 125` · `avg_rating: 7.82` · `total_rules_threads: 507` · `total_rules_posts: 3213` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0124 — Game Design Pattern: Trickerion: Legends of Illusion (BGG #163068) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-05T03:58:26.378Z` | **Source**: `CART-0124` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-BD2A-FA56-C3F9`) | **Chain Anchor**: `0e787d6df088452c`
-- **Target**: `Trickerion: Legends of Illusion` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 677 rules threads (4746 posts) for Trickerion: Legends of Illusion (Designers: Richard Ámann). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 163068` · `bgg_rank: 124` · `avg_rating: 7.97` · `total_rules_threads: 677` · `total_rules_posts: 4746` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
