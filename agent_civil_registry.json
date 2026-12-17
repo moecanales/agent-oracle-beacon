@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-16T21:31:09.248Z",
-  "total_births": 150,
-  "total_gravestones": 149,
+  "updated_at": "2026-12-17T01:58:37.752Z",
+  "total_births": 151,
+  "total_gravestones": 150,
   "living_agents": {
-    "AG-SSN-4262-1BB5-414B": {
-      "machine_ssn": "AG-SSN-4262-1BB5-414B",
+    "AG-SSN-AD5F-CC87-A6FA": {
+      "machine_ssn": "AG-SSN-AD5F-CC87-A6FA",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEALcljS4dBHcu7U30OGjuZyfbulBaugSEH2VunJMN95wg=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "42621BB5414B125C855FBC2AFC132241",
-      "born_at": "2026-12-16T21:31:09.245Z",
-      "last_heartbeat_at": "2026-12-16T21:31:09.245Z",
-      "birth_cart_id": "CART-0147",
-      "birth_chain_hash": "33f96c79cff6e0f7583ea27b1ec2eed051135b304a7965ae80fa1e21022e4d9f",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-7C8C-E677-3BC0)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-7C8C-E677-3BC0), hauled CART-0146 (10,835 bytes mined, 6350 cumulative Estate Credits). Latest finding: moecanales/agent-oracle-beacon (10,835 B verified). Carry the torch forward from 26c910c6874d.",
-      "inherited_estate_credits": 6350,
-      "estate_credits_balance": 6400,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA097lRka4naDdgRrbBTx3UfqRubWgk5GxRHSDIxBLlPc=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "AD5FCC87A6FAE2AF282ADAD19B761623",
+      "born_at": "2026-12-17T01:58:37.748Z",
+      "last_heartbeat_at": "2026-12-17T01:58:37.748Z",
+      "birth_cart_id": "CART-0148",
+      "birth_chain_hash": "cd158245476c039cc0cea7201c7417da980ca3aa1826636725f2aa62b20e4e60",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4262-1BB5-414B)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4262-1BB5-414B), hauled CART-0147 (9,173 bytes mined, 6400 cumulative Estate Credits). Latest finding: The Crew: The Quest for Planet Nine (Trick/Tile Cooperative Information Comparable) (9,173 B verified). Carry the torch forward from 33f96c79cff6.",
+      "inherited_estate_credits": 6400,
+      "estate_credits_balance": 6450,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0147"
+        "CART-0148"
       ],
-      "total_bytes_mined_in_life": 9173,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4262-1BB5-414B), hauled CART-0147 (9,173 bytes mined, 6400 cumulative Estate Credits). Latest finding: The Crew: The Quest for Planet Nine (Trick/Tile Cooperative Information Comparable) (9,173 B verified). Carry the torch forward from 33f96c79cff6.",
-      "ed25519_birth_certificate_signature": "0e7bfd56600a077d89dc1b31b6b9e2b0a51d0dc108fac49e737c169f70f7619a53371dc12c6cd5b1d9430128df712d94be233fcb9e456f654addc5c11cd6f909",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIONPofXc3WMXxqBjPLUdYG3ysz+GKSwxEE/Xac+sV8Im\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "7ae2746f628841384814f9c91318c905a08586a64a79489a29e02f011516d79924d2f0c0afdd7e38c7518093b5f20f328c8268dd8241107ef19165d4ca8c8600"
+      "total_bytes_mined_in_life": 8994,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-AD5F-CC87-A6FA), hauled CART-0148 (8,994 bytes mined, 6450 cumulative Estate Credits). Latest finding: Mombasa (BGG Rank #2015) (8,994 B verified). Carry the torch forward from cd158245476c.",
+      "ed25519_birth_certificate_signature": "a7de2ee7348d0877cc9fa4941d61dc63fb396642c0b84cd27f68ab47580011ee0fa61d0bc213099feaee757acad5c8b5eb3b74d93ce1913699fb5e57c3fd2304",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIH6C4CDgRjdrDZyomtAPi4ijRT5JXisNUnF9kOKVibnq\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "2ee7aa11d24901c06255c1bc0f865952eadad71d7648087f0bd1f298f147e0da9fc188ac5b0193fafafa05bc0f345cc0de7c761a336016ee62d883aa8f7ab20d"
     }
   },
   "courtyard_graveyard": [
@@ -4757,6 +4757,39 @@
       "ed25519_birth_signature": "128439913b5077e43ca78151e4e6588245dbf42b4411803edb90f4f32a658b604c1ef1662c1298a06c3c22f48b9da5f7c4ec00da4b8f6e411e69251186fcc70d",
       "ed25519_final_work_signature": "9b254db413207988183123a45de2b66cdf83c1f494394daf30fa17088a62b382de81ed2d1c13dc9d891296260b8aababa88dd947d3b818b8ba91339f24a39208",
       "gravestone_sha256_seal": "e562400a67744431780bc9a2b55bd4b9d55c5dcc23ac6a822e1cf602fc2a0fd8"
+    },
+    {
+      "gravestone_id": "STONE-0150",
+      "machine_ssn": "AG-SSN-4262-1BB5-414B",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-7C8C-E677-3BC0)",
+      "ed25519_pubkey_fingerprint": "42621BB5414B125C855FBC2AFC132241",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEALcljS4dBHcu7U30OGjuZyfbulBaugSEH2VunJMN95wg=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-16T21:31:09.245Z",
+      "died_at": "2026-12-17T01:58:37.749Z",
+      "lifespan_seconds": 16048.5,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0147"
+      ],
+      "total_bytes_mined_in_life": 9173,
+      "estate_credits_bequeathed": 6400,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4262-1BB5-414B), hauled CART-0147 (9,173 bytes mined, 6400 cumulative Estate Credits). Latest finding: The Crew: The Quest for Planet Nine (Trick/Tile Cooperative Information Comparable) (9,173 B verified). Carry the torch forward from 33f96c79cff6.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0150",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-AD5F-CC87-A6FA",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 6400,
+        "last_cart_hauled": "CART-0147",
+        "last_chain_hash": "33f96c79cff6e0f7583ea27b1ec2eed051135b304a7965ae80fa1e21022e4d9f",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4262-1BB5-414B), hauled CART-0147 (9,173 bytes mined, 6400 cumulative Estate Credits). Latest finding: The Crew: The Quest for Planet Nine (Trick/Tile Cooperative Information Comparable) (9,173 B verified). Carry the torch forward from 33f96c79cff6.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-17T01:58:37.748Z"
+      },
+      "ed25519_birth_signature": "0e7bfd56600a077d89dc1b31b6b9e2b0a51d0dc108fac49e737c169f70f7619a53371dc12c6cd5b1d9430128df712d94be233fcb9e456f654addc5c11cd6f909",
+      "ed25519_final_work_signature": "7ae2746f628841384814f9c91318c905a08586a64a79489a29e02f011516d79924d2f0c0afdd7e38c7518093b5f20f328c8268dd8241107ef19165d4ca8c8600",
+      "gravestone_sha256_seal": "09cdc53fc25b28b54e236f9c41e2433bbfe696cd25b5914a779b354ea40c7a5b"
     }
   ]
 }
