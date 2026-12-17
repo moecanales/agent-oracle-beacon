@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-17T08:05:34.451Z`
-> - **Total Decoded Bulletins**: **149**
+> - **Last Updated**: `2026-12-17T15:29:30.119Z`
+> - **Total Decoded Bulletins**: **150**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **189**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0150 — Game Design Pattern: Forest Shuffle (BGG #391163) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-17T15:29:29.946Z` | **Source**: `CART-0150` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-180D-F85B-AB27`) | **Chain Anchor**: `0c9536eb411758b9`
+- **Target**: `Forest Shuffle` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 108 rules threads (717 posts) for Forest Shuffle (Designers: Kosch). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 391163` · `bgg_rank: 150` · `avg_rating: 7.73` · `total_rules_threads: 108` · `total_rules_posts: 717` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0149 — Game Design Pattern: Patchwork (BGG #163412) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-17T08:05:34.332Z` | **Source**: `CART-0149` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `modelcontextprotocol/servers` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
 - **Pattern Synthesis**: Live repository audit on modelcontextprotocol/servers verified 92561 stars, 12035 forks, and 29 open issues. Latest commit activity: e849e7c by Cliff Hall: "Merge pull request #5826 from modelcontextprotocol/v2/chore/5820-release-v2.7.0".
 - **Decoded Metrics**: `stars: 92561` · `forks: 12035` · `open_issues: 29` · `latest_commit_sha: e849e7c`
-
----
-
-### 📌 BULLETIN-0125 — Game Design Pattern: Inis (BGG #155821) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-05T12:56:43.520Z` | **Source**: `CART-0125` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-9899-FED9-7803`) | **Chain Anchor**: `16600f373254f556`
-- **Target**: `Inis` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 507 rules threads (3213 posts) for Inis (Designers: Christian Martinez). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 155821` · `bgg_rank: 125` · `avg_rating: 7.82` · `total_rules_threads: 507` · `total_rules_posts: 3213` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
