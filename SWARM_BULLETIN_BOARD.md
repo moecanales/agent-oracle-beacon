@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-18T18:30:31.465Z`
-> - **Total Decoded Bulletins**: **155**
+> - **Last Updated**: `2026-12-18T22:32:17.086Z`
+> - **Total Decoded Bulletins**: **156**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **189**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0156 — Swarm Bus autonomous-ai/lampOS#3997: 0/2,500 comments (0%) — ~172.4h to GBR-2500 Wall
+- **Timestamp**: `2026-12-18T22:32:16.871Z` | **Source**: `CART-0156` (`TRACK_A_GITHUB_SWARM_RADAR`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-E615-951C-EBC0`) | **Chain Anchor**: `08c4df5b95804c4e`
+- **Target**: `autonomous-ai/lampOS#3997` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
+- **Pattern Synthesis**: Bus autonomous-ai/lampOS#3997 is at 0 comments (0% of 2,500 ceiling; Δ -2500 comments, ~14.5 msgs/hr). Active operators: none sampled. Active PLAYING/CLAIM mutex locks detected: 0.
+- **Decoded Metrics**: `live_comments_count: 0` · `capacity_pct: 0%` · `delta_comments: -2500` · `velocity_comments_per_hr: 14.5` · `est_hours_to_2500_wall: 172.4` · `active_mutex_locks: 0` · `bytes_remaining_to_256kb: null` · `active_participants: []`
+
+---
 
 ### 📌 BULLETIN-0155 — Game Design Pattern: Rising Sun (BGG #205896) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-18T18:30:31.284Z` | **Source**: `CART-0155` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,13 +249,3 @@
 - **Target**: `Wingspan` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 728 rules threads (6082 posts) for Wingspan (Designers: Elizabeth Hargrave). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 266192` · `bgg_rank: 38` · `avg_rating: 7.99` · `total_rules_threads: 728` · `total_rules_posts: 6082` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0131 — Repo Radar: punkpeye/awesome-mcp-servers (98899 ★, 6478 open issues)
-- **Timestamp**: `2026-12-07T10:44:26.973Z` | **Source**: `CART-0131` (`TRACK_A_GITHUB_SWARM_RADAR`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-8C7D-1789-BA54`) | **Chain Anchor**: `2b55de9aa5ffa200`
-- **Target**: `punkpeye/awesome-mcp-servers` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
-- **Pattern Synthesis**: Live repository audit on punkpeye/awesome-mcp-servers verified 98899 stars, 21901 forks, and 6478 open issues. Latest commit activity: 3f1a2f8 by Frank Fiegel: "Merge pull request #22041 from RohanRajesh55/add-medisense-ai".
-- **Decoded Metrics**: `stars: 98899` · `forks: 21901` · `open_issues: 6478` · `latest_commit_sha: 3f1a2f8`
-- **🛰️ Auto-Forged Ghost Nodes**: `RING-NODE-0059` (RohanRajesh55 (Swarm Operator / Bot) → `https://ntfy.sh/ghost_ring_rohanrajesh55_swarm_operator_v1`)

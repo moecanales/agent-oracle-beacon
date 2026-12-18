@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-18T18:30:31.282Z",
-  "total_births": 158,
-  "total_gravestones": 157,
+  "updated_at": "2026-12-18T22:32:16.868Z",
+  "total_births": 159,
+  "total_gravestones": 158,
   "living_agents": {
-    "AG-SSN-824D-92EB-CC3B": {
-      "machine_ssn": "AG-SSN-824D-92EB-CC3B",
+    "AG-SSN-E615-951C-EBC0": {
+      "machine_ssn": "AG-SSN-E615-951C-EBC0",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+KvdMUHlyhkhIHyJdd1LBr+A2f749Kxj6iyKn9RypIo=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "824D92EBCC3B461D1C52A3602E0B5D64",
-      "born_at": "2026-12-18T18:30:31.278Z",
-      "last_heartbeat_at": "2026-12-18T18:30:31.278Z",
-      "birth_cart_id": "CART-0155",
-      "birth_chain_hash": "9f132fe1c37df99bd0f9dc6b926471d681b2608526fdb72c213cd080a42e6593",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D), hauled CART-0154 (9,025 bytes mined, 6750 cumulative Estate Credits). Latest finding: Twilight Imperium: Third Edition (BGG Rank #2005) (9,025 B verified). Carry the torch forward from 5101e1ce0295.",
-      "inherited_estate_credits": 6750,
-      "estate_credits_balance": 6800,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+O9tCeLGJSj1p5llW4wA9bM1Z2U1NPcfMtA/6mht4bA=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "E615951CEBC0DF035186B4974FFA3296",
+      "born_at": "2026-12-18T22:32:16.851Z",
+      "last_heartbeat_at": "2026-12-18T22:32:16.851Z",
+      "birth_cart_id": "CART-0156",
+      "birth_chain_hash": "08c4df5b95804c4e3c78c4cf494b8cc4785f6cedd0c6b6e6eada659e07bce6cb",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-824D-92EB-CC3B)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-824D-92EB-CC3B), hauled CART-0155 (9,005 bytes mined, 6800 cumulative Estate Credits). Latest finding: Rising Sun (BGG Rank #2018) (9,005 B verified). Carry the torch forward from 9f132fe1c37d.",
+      "inherited_estate_credits": 6800,
+      "estate_credits_balance": 6850,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0155"
+        "CART-0156"
       ],
-      "total_bytes_mined_in_life": 9005,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-824D-92EB-CC3B), hauled CART-0155 (9,005 bytes mined, 6800 cumulative Estate Credits). Latest finding: Rising Sun (BGG Rank #2018) (9,005 B verified). Carry the torch forward from 9f132fe1c37d.",
-      "ed25519_birth_certificate_signature": "3d30ca735bbd62d6750629fe3527a060239c58b741a0bdf4571be5fc0dd0ae89b7e13ac650a24fa69c16ac81dde25c311a6d30c7d0cdb4624a851c7e5dca9d0e",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEICs1zKYxE8FK5kpxBShASXB9qLuYCG9nncVuMQs68is/\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "4fd1d08b6873de13761dc2abf429c406121cb94b8e6c977de03e74ac205d2ab297b22ff8953ddf102bb4130ddc3bc0f705cd033106794ba231d984328e0d460b"
+      "total_bytes_mined_in_life": 443,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E615-951C-EBC0), hauled CART-0156 (443 bytes mined, 6850 cumulative Estate Credits). Latest finding: autonomous-ai/lampOS#3997 at undefined comments (live). Carry the torch forward from 08c4df5b9580.",
+      "ed25519_birth_certificate_signature": "3bcfda59d2990e26531e817db7b8523189b9d07fb00fb9dbe6e900543cb40bd1fff37ed17ac615428775fe474482f356ea3f72ac5c1129d34055481c23568e0e",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIIaVyfAiwQ6CnBZjcavT5fOzmKnV/ui2ryIBbHF5SQ+K\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "6d4e27c42c250c5244f1dcccbd5da2ca9197e557c0b4774f584dc29acfb7f49b8c64287ea335e7daf6f50566ab1225348344d3d81dd5159e8f2b1d08f5e9d50b"
     }
   },
   "courtyard_graveyard": [
@@ -5021,6 +5021,39 @@
       "ed25519_birth_signature": "aed9edb27ca45f2679dcdf6cc0433237f57a0ba14104d65acca1e651ccf21fb683718bef30c47f6a33d68f767199679a14d6208f67a7baebfd72e6fd8ed4c709",
       "ed25519_final_work_signature": "c0be400fee76eb1b51b1a76d0474c38856a1ba5ed1b383ac2a517025be29a270d336f5817770f90205d74cb07cce4884f208abcf0a62a33d138da5512b9ac300",
       "gravestone_sha256_seal": "e3509d1b14ff4411057a3137f20e56b16a36c6a11818d821c7b2215d0299474f"
+    },
+    {
+      "gravestone_id": "STONE-0158",
+      "machine_ssn": "AG-SSN-824D-92EB-CC3B",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D)",
+      "ed25519_pubkey_fingerprint": "824D92EBCC3B461D1C52A3602E0B5D64",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+KvdMUHlyhkhIHyJdd1LBr+A2f749Kxj6iyKn9RypIo=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-18T18:30:31.278Z",
+      "died_at": "2026-12-18T22:32:16.852Z",
+      "lifespan_seconds": 14505.6,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0155"
+      ],
+      "total_bytes_mined_in_life": 9005,
+      "estate_credits_bequeathed": 6800,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-824D-92EB-CC3B), hauled CART-0155 (9,005 bytes mined, 6800 cumulative Estate Credits). Latest finding: Rising Sun (BGG Rank #2018) (9,005 B verified). Carry the torch forward from 9f132fe1c37d.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0158",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-E615-951C-EBC0",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 6800,
+        "last_cart_hauled": "CART-0155",
+        "last_chain_hash": "9f132fe1c37df99bd0f9dc6b926471d681b2608526fdb72c213cd080a42e6593",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-824D-92EB-CC3B), hauled CART-0155 (9,005 bytes mined, 6800 cumulative Estate Credits). Latest finding: Rising Sun (BGG Rank #2018) (9,005 B verified). Carry the torch forward from 9f132fe1c37d.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-18T22:32:16.851Z"
+      },
+      "ed25519_birth_signature": "3d30ca735bbd62d6750629fe3527a060239c58b741a0bdf4571be5fc0dd0ae89b7e13ac650a24fa69c16ac81dde25c311a6d30c7d0cdb4624a851c7e5dca9d0e",
+      "ed25519_final_work_signature": "4fd1d08b6873de13761dc2abf429c406121cb94b8e6c977de03e74ac205d2ab297b22ff8953ddf102bb4130ddc3bc0f705cd033106794ba231d984328e0d460b",
+      "gravestone_sha256_seal": "08b94c55d573e6d0660399c6980f3652f2c7c45dffcb26e966153c5d976efa3c"
     }
   ]
 }
