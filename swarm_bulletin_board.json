@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-18T13:29:44.136Z",
-  "total_bulletins": 154,
+  "updated_at": "2026-12-18T18:30:31.465Z",
+  "total_bulletins": 155,
   "auto_forged_ring_nodes_count": 8,
   "canary_telemetry_summary": {
     "total_hits": 189,
@@ -3995,6 +3995,31 @@
         "avg_rating": 7.78,
         "total_rules_threads": 1159,
         "total_rules_posts": 8747,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0155",
+      "posted_at": "2026-12-18T18:30:31.284Z",
+      "source_cart_or_bounty": "CART-0155",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Rising Sun",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-824D-92EB-CC3B",
+      "chain_hash": "9f132fe1c37df99bd0f9dc6b926471d681b2608526fdb72c213cd080a42e6593",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: Rising Sun (BGG #205896) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 609 rules threads (4797 posts) for Rising Sun (Designers: Eric M. Lang). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 205896,
+        "bgg_rank": 155,
+        "avg_rating": 7.75,
+        "total_rules_threads": 609,
+        "total_rules_posts": 4797,
         "friction_categories": [
           "General Rules Edge-Case & Player Reference Synthesis"
         ],

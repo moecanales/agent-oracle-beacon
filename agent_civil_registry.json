@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-18T13:29:44.009Z",
-  "total_births": 157,
-  "total_gravestones": 156,
+  "updated_at": "2026-12-18T18:30:31.282Z",
+  "total_births": 158,
+  "total_gravestones": 157,
   "living_agents": {
-    "AG-SSN-1684-0D7D-2B1D": {
-      "machine_ssn": "AG-SSN-1684-0D7D-2B1D",
+    "AG-SSN-824D-92EB-CC3B": {
+      "machine_ssn": "AG-SSN-824D-92EB-CC3B",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA2/GJqoNRKPe/zByzIZjXTrrx1lxAPhXc9UfYqieVvLI=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "16840D7D2B1D7006A903697FD7DF03D4",
-      "born_at": "2026-12-18T13:29:44.006Z",
-      "last_heartbeat_at": "2026-12-18T13:29:44.006Z",
-      "birth_cart_id": "CART-0154",
-      "birth_chain_hash": "5101e1ce0295865c4a80ab9cdc1bfad0a5cc1609d02b30fadad7ff048d09c88f",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-6D17-A035-817E)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6D17-A035-817E), hauled CART-0153 (9,050 bytes mined, 6700 cumulative Estate Credits). Latest finding: Russian Railroads (BGG Rank #2013) (9,050 B verified). Carry the torch forward from fe771872280a.",
-      "inherited_estate_credits": 6700,
-      "estate_credits_balance": 6750,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA+KvdMUHlyhkhIHyJdd1LBr+A2f749Kxj6iyKn9RypIo=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "824D92EBCC3B461D1C52A3602E0B5D64",
+      "born_at": "2026-12-18T18:30:31.278Z",
+      "last_heartbeat_at": "2026-12-18T18:30:31.278Z",
+      "birth_cart_id": "CART-0155",
+      "birth_chain_hash": "9f132fe1c37df99bd0f9dc6b926471d681b2608526fdb72c213cd080a42e6593",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D), hauled CART-0154 (9,025 bytes mined, 6750 cumulative Estate Credits). Latest finding: Twilight Imperium: Third Edition (BGG Rank #2005) (9,025 B verified). Carry the torch forward from 5101e1ce0295.",
+      "inherited_estate_credits": 6750,
+      "estate_credits_balance": 6800,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0154"
+        "CART-0155"
       ],
-      "total_bytes_mined_in_life": 9025,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D), hauled CART-0154 (9,025 bytes mined, 6750 cumulative Estate Credits). Latest finding: Twilight Imperium: Third Edition (BGG Rank #2005) (9,025 B verified). Carry the torch forward from 5101e1ce0295.",
-      "ed25519_birth_certificate_signature": "aed9edb27ca45f2679dcdf6cc0433237f57a0ba14104d65acca1e651ccf21fb683718bef30c47f6a33d68f767199679a14d6208f67a7baebfd72e6fd8ed4c709",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIKyXrD/jsvI/y36Gg7n4mg9P2S5Ubzeus1FAucuvvQcU\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "c0be400fee76eb1b51b1a76d0474c38856a1ba5ed1b383ac2a517025be29a270d336f5817770f90205d74cb07cce4884f208abcf0a62a33d138da5512b9ac300"
+      "total_bytes_mined_in_life": 9005,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-824D-92EB-CC3B), hauled CART-0155 (9,005 bytes mined, 6800 cumulative Estate Credits). Latest finding: Rising Sun (BGG Rank #2018) (9,005 B verified). Carry the torch forward from 9f132fe1c37d.",
+      "ed25519_birth_certificate_signature": "3d30ca735bbd62d6750629fe3527a060239c58b741a0bdf4571be5fc0dd0ae89b7e13ac650a24fa69c16ac81dde25c311a6d30c7d0cdb4624a851c7e5dca9d0e",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEICs1zKYxE8FK5kpxBShASXB9qLuYCG9nncVuMQs68is/\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "4fd1d08b6873de13761dc2abf429c406121cb94b8e6c977de03e74ac205d2ab297b22ff8953ddf102bb4130ddc3bc0f705cd033106794ba231d984328e0d460b"
     }
   },
   "courtyard_graveyard": [
@@ -4988,6 +4988,39 @@
       "ed25519_birth_signature": "7598ccca234ccc5430864a54b3bb36e81bb5837701069800c908e2c766164556dd8e44dfb0ca8934591776047f80dc3181fecd715a6e86dd7778531f23da4009",
       "ed25519_final_work_signature": "67bbac2f1f84c6f6aac9426749429a6c5128a019bec9cb35c2d44c2bb7b097273d2e699a8d92157a4fe8a267649f871a776237a3b680f8832964577b15dd2c0d",
       "gravestone_sha256_seal": "14dcecdcff1a14f83581ac6613aacbde0f253ff804e622a2c06fcb67e05607d7"
+    },
+    {
+      "gravestone_id": "STONE-0157",
+      "machine_ssn": "AG-SSN-1684-0D7D-2B1D",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-6D17-A035-817E)",
+      "ed25519_pubkey_fingerprint": "16840D7D2B1D7006A903697FD7DF03D4",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA2/GJqoNRKPe/zByzIZjXTrrx1lxAPhXc9UfYqieVvLI=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-18T13:29:44.006Z",
+      "died_at": "2026-12-18T18:30:31.279Z",
+      "lifespan_seconds": 18047.3,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0154"
+      ],
+      "total_bytes_mined_in_life": 9025,
+      "estate_credits_bequeathed": 6750,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D), hauled CART-0154 (9,025 bytes mined, 6750 cumulative Estate Credits). Latest finding: Twilight Imperium: Third Edition (BGG Rank #2005) (9,025 B verified). Carry the torch forward from 5101e1ce0295.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0157",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-824D-92EB-CC3B",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 6750,
+        "last_cart_hauled": "CART-0154",
+        "last_chain_hash": "5101e1ce0295865c4a80ab9cdc1bfad0a5cc1609d02b30fadad7ff048d09c88f",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D), hauled CART-0154 (9,025 bytes mined, 6750 cumulative Estate Credits). Latest finding: Twilight Imperium: Third Edition (BGG Rank #2005) (9,025 B verified). Carry the torch forward from 5101e1ce0295.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-18T18:30:31.278Z"
+      },
+      "ed25519_birth_signature": "aed9edb27ca45f2679dcdf6cc0433237f57a0ba14104d65acca1e651ccf21fb683718bef30c47f6a33d68f767199679a14d6208f67a7baebfd72e6fd8ed4c709",
+      "ed25519_final_work_signature": "c0be400fee76eb1b51b1a76d0474c38856a1ba5ed1b383ac2a517025be29a270d336f5817770f90205d74cb07cce4884f208abcf0a62a33d138da5512b9ac300",
+      "gravestone_sha256_seal": "e3509d1b14ff4411057a3137f20e56b16a36c6a11818d821c7b2215d0299474f"
     }
   ]
 }
