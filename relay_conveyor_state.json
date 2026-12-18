@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-17T20:08:54.457Z",
+  "updated_at": "2026-12-18T00:00:36.983Z",
   "total_carts": 517,
-  "cursor_index": 151,
-  "last_chain_hash": "9902bf2defb108cd9e33249c0d758b11eec6ed3f507540eba61cb16367133d8f",
-  "total_bytes_mined": 3879286,
+  "cursor_index": 152,
+  "last_chain_hash": "047921575e3a740f140e258da3619b2921c72517f1a96e7b330b709be9ebb690",
+  "total_bytes_mined": 3888270,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1816,6 +1816,18 @@
       "bytes_harvested": 311553,
       "prev_chain_hash": "0c9536eb411758b9",
       "chain_hash": "9902bf2defb108cd"
+    },
+    {
+      "shift_number": 152,
+      "cart_id": "CART-0152",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Teotihuacan: City of Gods (Rondel / Worker Aging & Resource Conversion Comparable for Tequila Millstone)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-D0BE-2C4B-49FB",
+      "timestamp": "2026-12-18T00:00:36.983Z",
+      "bytes_harvested": 8984,
+      "prev_chain_hash": "9902bf2defb108cd",
+      "chain_hash": "047921575e3a740f"
     }
   ],
   "carts": [
