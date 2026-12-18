@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-18T00:00:36.983Z",
+  "updated_at": "2026-12-18T06:01:21.243Z",
   "total_carts": 517,
-  "cursor_index": 152,
-  "last_chain_hash": "047921575e3a740f140e258da3619b2921c72517f1a96e7b330b709be9ebb690",
-  "total_bytes_mined": 3888270,
+  "cursor_index": 153,
+  "last_chain_hash": "fe771872280a18f762822c375677031ffd33feb206a5dc5fa3c58bcd5bdf4109",
+  "total_bytes_mined": 3897320,
   "shift_log": [
     {
       "shift_number": 1,
@@ -1828,6 +1828,18 @@
       "bytes_harvested": 8984,
       "prev_chain_hash": "9902bf2defb108cd",
       "chain_hash": "047921575e3a740f"
+    },
+    {
+      "shift_number": 153,
+      "cart_id": "CART-0153",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Russian Railroads (BGG Rank #2013)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-6D17-A035-817E",
+      "timestamp": "2026-12-18T06:01:21.243Z",
+      "bytes_harvested": 9050,
+      "prev_chain_hash": "047921575e3a740f",
+      "chain_hash": "fe771872280a18f7"
     }
   ],
   "carts": [

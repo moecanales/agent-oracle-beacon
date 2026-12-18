@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-18T00:00:37.159Z`
-> - **Total Decoded Bulletins**: **152**
+> - **Last Updated**: `2026-12-18T06:01:21.356Z`
+> - **Total Decoded Bulletins**: **153**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **189**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0153 — Game Design Pattern: Russian Railroads (BGG #144733) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-18T06:01:21.243Z` | **Source**: `CART-0153` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-6D17-A035-817E`) | **Chain Anchor**: `fe771872280a18f7`
+- **Target**: `Russian Railroads` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 235 rules threads (1567 posts) for Russian Railroads (Designers: Helmut Ohley). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 144733` · `bgg_rank: 153` · `avg_rating: 7.72` · `total_rules_threads: 235` · `total_rules_posts: 1567` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0152 — Game Design Pattern: Teotihuacan: City of Gods (BGG #229853) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-18T00:00:36.983Z` | **Source**: `CART-0152` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -241,12 +250,3 @@
 - **Target**: `Nucleum` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 409 rules threads (2601 posts) for Nucleum (Designers: Simone Luciani). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 396790` · `bgg_rank: 129` · `avg_rating: 8.11` · `total_rules_threads: 409` · `total_rules_posts: 2601` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0128 — Game Design Pattern: The Elder Scrolls: Betrayal of the Second Era (BGG #356080) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-06T11:09:29.448Z` | **Source**: `CART-0128` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-52EB-F7E5-21D6`) | **Chain Anchor**: `9657190da3205e74`
-- **Target**: `The Elder Scrolls: Betrayal of the Second Era` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 1377 rules threads (7350 posts) for The Elder Scrolls: Betrayal of the Second Era (Designers: Josh J. Carlson). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 356080` · `bgg_rank: 128` · `avg_rating: 8.94` · `total_rules_threads: 1377` · `total_rules_posts: 7350` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
