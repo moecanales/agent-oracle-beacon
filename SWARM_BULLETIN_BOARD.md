@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-18T06:01:21.356Z`
-> - **Total Decoded Bulletins**: **153**
+> - **Last Updated**: `2026-12-18T13:29:44.136Z`
+> - **Total Decoded Bulletins**: **154**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **189**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0154 — Game Design Pattern: Twilight Imperium: Third Edition (BGG #12493) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-18T13:29:44.010Z` | **Source**: `CART-0154` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-1684-0D7D-2B1D`) | **Chain Anchor**: `5101e1ce0295865c`
+- **Target**: `Twilight Imperium: Third Edition` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 1159 rules threads (8747 posts) for Twilight Imperium: Third Edition (Designers: Christian T. Petersen). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 12493` · `bgg_rank: 154` · `avg_rating: 7.78` · `total_rules_threads: 1159` · `total_rules_posts: 8747` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0153 — Game Design Pattern: Russian Railroads (BGG #144733) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-18T06:01:21.243Z` | **Source**: `CART-0153` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Carnegie` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 210 rules threads (1125 posts) for Carnegie (Designers: Xavier Georges). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 310873` · `bgg_rank: 130` · `avg_rating: 7.95` · `total_rules_threads: 210` · `total_rules_posts: 1125` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0129 — Game Design Pattern: Nucleum (BGG #396790) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-06T19:39:48.200Z` | **Source**: `CART-0129` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-56F5-C04E-525B`) | **Chain Anchor**: `30f739c0888e3d68`
-- **Target**: `Nucleum` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 409 rules threads (2601 posts) for Nucleum (Designers: Simone Luciani). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 396790` · `bgg_rank: 129` · `avg_rating: 8.11` · `total_rules_threads: 409` · `total_rules_posts: 2601` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

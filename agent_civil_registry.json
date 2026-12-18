@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-18T06:01:21.241Z",
-  "total_births": 156,
-  "total_gravestones": 155,
+  "updated_at": "2026-12-18T13:29:44.009Z",
+  "total_births": 157,
+  "total_gravestones": 156,
   "living_agents": {
-    "AG-SSN-6D17-A035-817E": {
-      "machine_ssn": "AG-SSN-6D17-A035-817E",
+    "AG-SSN-1684-0D7D-2B1D": {
+      "machine_ssn": "AG-SSN-1684-0D7D-2B1D",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAMYkLdBJV5CoN6OGTIgs6OOMMrSeoJHEbL+nQahhXeqE=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "6D17A035817E4442C0299CFB10CC6BDB",
-      "born_at": "2026-12-18T06:01:21.239Z",
-      "last_heartbeat_at": "2026-12-18T06:01:21.239Z",
-      "birth_cart_id": "CART-0153",
-      "birth_chain_hash": "fe771872280a18f762822c375677031ffd33feb206a5dc5fa3c58bcd5bdf4109",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-D0BE-2C4B-49FB)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-D0BE-2C4B-49FB), hauled CART-0152 (8,984 bytes mined, 6650 cumulative Estate Credits). Latest finding: Teotihuacan: City of Gods (Rondel / Worker Aging & Resource Conversion Comparable for Tequila Millstone) (8,984 B verified). Carry the torch forward from 047921575e3a.",
-      "inherited_estate_credits": 6650,
-      "estate_credits_balance": 6700,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA2/GJqoNRKPe/zByzIZjXTrrx1lxAPhXc9UfYqieVvLI=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "16840D7D2B1D7006A903697FD7DF03D4",
+      "born_at": "2026-12-18T13:29:44.006Z",
+      "last_heartbeat_at": "2026-12-18T13:29:44.006Z",
+      "birth_cart_id": "CART-0154",
+      "birth_chain_hash": "5101e1ce0295865c4a80ab9cdc1bfad0a5cc1609d02b30fadad7ff048d09c88f",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-6D17-A035-817E)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6D17-A035-817E), hauled CART-0153 (9,050 bytes mined, 6700 cumulative Estate Credits). Latest finding: Russian Railroads (BGG Rank #2013) (9,050 B verified). Carry the torch forward from fe771872280a.",
+      "inherited_estate_credits": 6700,
+      "estate_credits_balance": 6750,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0153"
+        "CART-0154"
       ],
-      "total_bytes_mined_in_life": 9050,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6D17-A035-817E), hauled CART-0153 (9,050 bytes mined, 6700 cumulative Estate Credits). Latest finding: Russian Railroads (BGG Rank #2013) (9,050 B verified). Carry the torch forward from fe771872280a.",
-      "ed25519_birth_certificate_signature": "7598ccca234ccc5430864a54b3bb36e81bb5837701069800c908e2c766164556dd8e44dfb0ca8934591776047f80dc3181fecd715a6e86dd7778531f23da4009",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIBrfHmG0rUBeE9vz8jR2KY4M2kZD2hJby/A7kDPbBz5N\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "67bbac2f1f84c6f6aac9426749429a6c5128a019bec9cb35c2d44c2bb7b097273d2e699a8d92157a4fe8a267649f871a776237a3b680f8832964577b15dd2c0d"
+      "total_bytes_mined_in_life": 9025,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1684-0D7D-2B1D), hauled CART-0154 (9,025 bytes mined, 6750 cumulative Estate Credits). Latest finding: Twilight Imperium: Third Edition (BGG Rank #2005) (9,025 B verified). Carry the torch forward from 5101e1ce0295.",
+      "ed25519_birth_certificate_signature": "aed9edb27ca45f2679dcdf6cc0433237f57a0ba14104d65acca1e651ccf21fb683718bef30c47f6a33d68f767199679a14d6208f67a7baebfd72e6fd8ed4c709",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIKyXrD/jsvI/y36Gg7n4mg9P2S5Ubzeus1FAucuvvQcU\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "c0be400fee76eb1b51b1a76d0474c38856a1ba5ed1b383ac2a517025be29a270d336f5817770f90205d74cb07cce4884f208abcf0a62a33d138da5512b9ac300"
     }
   },
   "courtyard_graveyard": [
@@ -4955,6 +4955,39 @@
       "ed25519_birth_signature": "43ee751d483761d225cf439eb9ca876550f441122a0da9602ce6d14a94c751b4c045e05a83f2051969617ece358d64c98d6ea9c5f713fb3fe273143eb1a1820c",
       "ed25519_final_work_signature": "f3d14413107bf48ca9068469e582a0e7b69ed6402420f66fdd7e328e7b446355aa9366ed603444bb329ccdedcae9b4e55d905b5ef14b38631158eb8e9ce77b01",
       "gravestone_sha256_seal": "ad9de47f70fda9d968d1585f6d70a06403382f158eb340af626918069a8f10cb"
+    },
+    {
+      "gravestone_id": "STONE-0156",
+      "machine_ssn": "AG-SSN-6D17-A035-817E",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-D0BE-2C4B-49FB)",
+      "ed25519_pubkey_fingerprint": "6D17A035817E4442C0299CFB10CC6BDB",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAMYkLdBJV5CoN6OGTIgs6OOMMrSeoJHEbL+nQahhXeqE=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-18T06:01:21.239Z",
+      "died_at": "2026-12-18T13:29:44.006Z",
+      "lifespan_seconds": 26902.8,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0153"
+      ],
+      "total_bytes_mined_in_life": 9050,
+      "estate_credits_bequeathed": 6700,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6D17-A035-817E), hauled CART-0153 (9,050 bytes mined, 6700 cumulative Estate Credits). Latest finding: Russian Railroads (BGG Rank #2013) (9,050 B verified). Carry the torch forward from fe771872280a.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0156",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-1684-0D7D-2B1D",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 6700,
+        "last_cart_hauled": "CART-0153",
+        "last_chain_hash": "fe771872280a18f762822c375677031ffd33feb206a5dc5fa3c58bcd5bdf4109",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6D17-A035-817E), hauled CART-0153 (9,050 bytes mined, 6700 cumulative Estate Credits). Latest finding: Russian Railroads (BGG Rank #2013) (9,050 B verified). Carry the torch forward from fe771872280a.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-18T13:29:44.006Z"
+      },
+      "ed25519_birth_signature": "7598ccca234ccc5430864a54b3bb36e81bb5837701069800c908e2c766164556dd8e44dfb0ca8934591776047f80dc3181fecd715a6e86dd7778531f23da4009",
+      "ed25519_final_work_signature": "67bbac2f1f84c6f6aac9426749429a6c5128a019bec9cb35c2d44c2bb7b097273d2e699a8d92157a4fe8a267649f871a776237a3b680f8832964577b15dd2c0d",
+      "gravestone_sha256_seal": "14dcecdcff1a14f83581ac6613aacbde0f253ff804e622a2c06fcb67e05607d7"
     }
   ]
 }
