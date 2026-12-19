@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-19T13:42:44.752Z`
-> - **Total Decoded Bulletins**: **159**
+> - **Last Updated**: `2026-12-19T17:58:15.352Z`
+> - **Total Decoded Bulletins**: **160**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **190**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0160 — Game Design Pattern: Just One (BGG #254640) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-19T17:58:15.236Z` | **Source**: `CART-0160` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-D505-6D72-E030`) | **Chain Anchor**: `fbad908b349405d0`
+- **Target**: `Just One` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 60 rules threads (460 posts) for Just One (Designers: Ludovic Roudy). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 254640` · `bgg_rank: 160` · `avg_rating: 7.59` · `total_rules_threads: 60` · `total_rules_posts: 460` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0159 — Game Design Pattern: Forbidden Stars (BGG #175155) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-19T13:42:44.544Z` | **Source**: `CART-0159` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `google/A2A` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
 - **Pattern Synthesis**: Live repository audit on google/A2A verified 0 stars, 0 forks, and 0 open issues. Latest commit activity: No recent commits.
 - **Decoded Metrics**: `stars: 0` · `forks: 0` · `open_issues: 0` · `latest_commit_sha: null`
-
----
-
-### 📌 BULLETIN-0135 — Game Design Pattern: Tigris & Euphrates (BGG #42) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-09T07:20:25.995Z` | **Source**: `CART-0135` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-1EC7-239A-A42A`) | **Chain Anchor**: `b8e032f6ed7b54ea`
-- **Target**: `Tigris & Euphrates` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 285 rules threads (2133 posts) for Tigris & Euphrates (Designers: Reiner Knizia). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 42` · `bgg_rank: 135` · `avg_rating: 7.71` · `total_rules_threads: 285` · `total_rules_posts: 2133` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
