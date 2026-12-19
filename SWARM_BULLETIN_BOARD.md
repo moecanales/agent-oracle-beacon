@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-18T22:32:17.086Z`
-> - **Total Decoded Bulletins**: **156**
+> - **Last Updated**: `2026-12-19T01:46:56.812Z`
+> - **Total Decoded Bulletins**: **157**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **189**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0157 — Game Design Pattern: Concordia (BGG #124361) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-19T01:46:56.654Z` | **Source**: `CART-0157` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-749B-6619-0A8B`) | **Chain Anchor**: `70fdd28a01f15bc8`
+- **Target**: `Concordia` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 158 rules threads (1678 posts) for Concordia (Designers: Mac Gerdts). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 124361` · `bgg_rank: 29` · `avg_rating: 8.07` · `total_rules_threads: 158` · `total_rules_posts: 1678` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0156 — Swarm Bus autonomous-ai/lampOS#3997: 0/2,500 comments (0%) — ~172.4h to GBR-2500 Wall
 - **Timestamp**: `2026-12-18T22:32:16.871Z` | **Source**: `CART-0156` (`TRACK_A_GITHUB_SWARM_RADAR`)
@@ -240,12 +249,3 @@
 - **Target**: `Architects of the West Kingdom` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 317 rules threads (1883 posts) for Architects of the West Kingdom (Designers: S J Macdonald). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 236457` · `bgg_rank: 133` · `avg_rating: 7.7` · `total_rules_threads: 317` · `total_rules_posts: 1883` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0132 — Game Design Pattern: Wingspan (BGG #266192) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-08T00:10:32.884Z` | **Source**: `CART-0132` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-C1C2-A450-6EC5`) | **Chain Anchor**: `2cda53e38edf9545`
-- **Target**: `Wingspan` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 728 rules threads (6082 posts) for Wingspan (Designers: Elizabeth Hargrave). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 266192` · `bgg_rank: 38` · `avg_rating: 7.99` · `total_rules_threads: 728` · `total_rules_posts: 6082` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
