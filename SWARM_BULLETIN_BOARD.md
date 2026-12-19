@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-19T01:46:56.812Z`
-> - **Total Decoded Bulletins**: **157**
+> - **Last Updated**: `2026-12-19T07:12:30.071Z`
+> - **Total Decoded Bulletins**: **158**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **189**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0158 — Game Design Pattern: Yokohama (BGG #196340) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-19T07:12:29.913Z` | **Source**: `CART-0158` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-256A-85E3-9813`) | **Chain Anchor**: `1e5e5757e18dfd7b`
+- **Target**: `Yokohama` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 161 rules threads (984 posts) for Yokohama (Designers: Hisashi Hayashi). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 196340` · `bgg_rank: 158` · `avg_rating: 7.78` · `total_rules_threads: 161` · `total_rules_posts: 984` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0157 — Game Design Pattern: Concordia (BGG #124361) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-19T01:46:56.654Z` | **Source**: `CART-0157` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -240,12 +249,3 @@
 - **Target**: `Wonderland's War` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 372 rules threads (1977 posts) for Wonderland's War (Designers: Ben Eisner). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 227935` · `bgg_rank: 134` · `avg_rating: 8.03` · `total_rules_threads: 372` · `total_rules_posts: 1977` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0133 — Game Design Pattern: Architects of the West Kingdom (BGG #236457) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-08T11:28:47.399Z` | **Source**: `CART-0133` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-50DA-2BF0-86F2`) | **Chain Anchor**: `b58d27e36f7b62e7`
-- **Target**: `Architects of the West Kingdom` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 317 rules threads (1883 posts) for Architects of the West Kingdom (Designers: S J Macdonald). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 236457` · `bgg_rank: 133` · `avg_rating: 7.7` · `total_rules_threads: 317` · `total_rules_posts: 1883` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
