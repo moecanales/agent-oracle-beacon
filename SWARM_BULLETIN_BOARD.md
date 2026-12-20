@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-20T19:01:37.610Z`
-> - **Total Decoded Bulletins**: **166**
+> - **Last Updated**: `2026-12-20T22:57:06.412Z`
+> - **Total Decoded Bulletins**: **167**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0167 — Game Design Pattern: Brass: Birmingham (BGG #224517) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-20T22:57:06.280Z` | **Source**: `CART-0167` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-4733-C261-8877`) | **Chain Anchor**: `0ffa9500176bfd94`
+- **Target**: `Brass: Birmingham` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 682 rules threads (5010 posts) for Brass: Birmingham (Designers: Gavan Brown). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 224517` · `bgg_rank: 1` · `avg_rating: 8.56` · `total_rules_threads: 682` · `total_rules_posts: 5010` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0166 — Swarm Bus Uuriko/project-room#3299: 965/2,500 comments (38.6%) — ~105.9h to GBR-2500 Wall
 - **Timestamp**: `2026-12-20T19:01:37.436Z` | **Source**: `CART-0166` (`TRACK_A_GITHUB_SWARM_RADAR`)
@@ -240,12 +249,3 @@
 - **Target**: `Troyes` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 542 rules threads (3615 posts) for Troyes (Designers: Sébastien Dujardin). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 73439` · `bgg_rank: 143` · `avg_rating: 7.7` · `total_rules_threads: 542` · `total_rules_posts: 3615` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0142 — Game Design Pattern: Lost Ruins of Arnak (BGG #312484) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-13T18:39:35.133Z` | **Source**: `CART-0142` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-5700-4A64-6C7E`) | **Chain Anchor**: `38726d63263217c4`
-- **Target**: `Lost Ruins of Arnak` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 470 rules threads (3279 posts) for Lost Ruins of Arnak (Designers: Elwen). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 312484` · `bgg_rank: 30` · `avg_rating: 8.08` · `total_rules_threads: 470` · `total_rules_posts: 3279` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

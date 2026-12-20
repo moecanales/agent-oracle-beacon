@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-20T19:01:37.434Z",
-  "total_births": 169,
-  "total_gravestones": 168,
+  "updated_at": "2026-12-20T22:57:06.279Z",
+  "total_births": 170,
+  "total_gravestones": 169,
   "living_agents": {
-    "AG-SSN-4B5D-94AE-940B": {
-      "machine_ssn": "AG-SSN-4B5D-94AE-940B",
+    "AG-SSN-4733-C261-8877": {
+      "machine_ssn": "AG-SSN-4733-C261-8877",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAEI3xkYQp9asHt8acokrVl6E7CtcKSMD9O/K3Tbf40eo=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "4B5D94AE940B6EFB88D6A9209441D029",
-      "born_at": "2026-12-20T19:01:37.421Z",
-      "last_heartbeat_at": "2026-12-20T19:01:37.421Z",
-      "birth_cart_id": "CART-0166",
-      "birth_chain_hash": "8ff6ffbed94c739dac8467ce795d8573ab7ed561041df18b145216eb917aab2e",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-F6FF-A003-7384)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F6FF-A003-7384), hauled CART-0165 (8,964 bytes mined, 7300 cumulative Estate Credits). Latest finding: Clank! In! Space!: A Deck-Building Adventure (BGG Rank #2017) (8,964 B verified). Carry the torch forward from dc2674811804.",
-      "inherited_estate_credits": 7300,
-      "estate_credits_balance": 7350,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAUXGzv5jyvPd58sCZqpclfvjobRqm7pK0xzZzabziFH4=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "4733C26188771853E388A891EC3D98EA",
+      "born_at": "2026-12-20T22:57:06.276Z",
+      "last_heartbeat_at": "2026-12-20T22:57:06.276Z",
+      "birth_cart_id": "CART-0167",
+      "birth_chain_hash": "0ffa9500176bfd944defdc4e392e816218d8f9eb4733a13912870615b605c87b",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B), hauled CART-0166 (41,870 bytes mined, 7350 cumulative Estate Credits). Latest finding: Uuriko/project-room#3299 at 965 comments (live). Carry the torch forward from 8ff6ffbed94c.",
+      "inherited_estate_credits": 7350,
+      "estate_credits_balance": 7400,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0166"
+        "CART-0167"
       ],
-      "total_bytes_mined_in_life": 41870,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B), hauled CART-0166 (41,870 bytes mined, 7350 cumulative Estate Credits). Latest finding: Uuriko/project-room#3299 at 965 comments (live). Carry the torch forward from 8ff6ffbed94c.",
-      "ed25519_birth_certificate_signature": "c0393db0521cab1d9b1ea44f2a511bdf4f619d0f785fe9b6614c827e1d07849cc99867a989e0de5d0282a95546743b4c834b21322cb2d355a3de8fcf9ad36d0a",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIAxqfCrFQ9jBIq6J41OgtvF6ZToHh7PWWyIB0H6Pjulh\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "946a1b678510038fadde4e5d4c26ed958f86d4704c54823a6b7f2ea34d00720dff14ac7c56378002c2bb322b8d3db831371faece29811d5d7153ad58813d8002"
+      "total_bytes_mined_in_life": 9004,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877), hauled CART-0167 (9,004 bytes mined, 7400 cumulative Estate Credits). Latest finding: Brass: Birmingham (Market Consumption & Beer/Tequila Barrel Network Comparable) (9,004 B verified). Carry the torch forward from 0ffa9500176b.",
+      "ed25519_birth_certificate_signature": "0246891345373624772041e06fadfebd7a205fc961dcb5e7cfcdf30f600a82b3189709424a4ae8444c35e7a8430e700f7afbe5f12a1911c26068ad006de1c80b",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEILFPGO+Ptv7AqNE14GgHaltDnpSUjYxdQoSPVM951y8e\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "df6549e06ade899d46c5a417b0f4083185cb27a119834fa0ab19a6ceac867a6f6d6e9a59834174d6b0be36065b43458ebef6c9f6a87e996315e4e0d3c7550005"
     }
   },
   "courtyard_graveyard": [
@@ -5384,6 +5384,39 @@
       "ed25519_birth_signature": "603b8714ffeab0fa946fd244f3904777baef3e89520cff58332967d1d0f086fd8a2a06c3a78fa3ed804cd7087cd9ed01aff291936591b2c2c64dc499cb02c605",
       "ed25519_final_work_signature": "e548e29e749c21a1ceafd4f21eaa0bc6c0cc647d86b7d5d88cb62d8bb1f6943ee11545f16d8a53411e91894e31e1f76716b733f7af23317dbc41d560f40c7502",
       "gravestone_sha256_seal": "3ef3bcee1195d411d4df5118ede687e8d838735dd5420b7409bcaaaefb54cba0"
+    },
+    {
+      "gravestone_id": "STONE-0169",
+      "machine_ssn": "AG-SSN-4B5D-94AE-940B",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-F6FF-A003-7384)",
+      "ed25519_pubkey_fingerprint": "4B5D94AE940B6EFB88D6A9209441D029",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAEI3xkYQp9asHt8acokrVl6E7CtcKSMD9O/K3Tbf40eo=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-20T19:01:37.421Z",
+      "died_at": "2026-12-20T22:57:06.276Z",
+      "lifespan_seconds": 14128.9,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0166"
+      ],
+      "total_bytes_mined_in_life": 41870,
+      "estate_credits_bequeathed": 7350,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B), hauled CART-0166 (41,870 bytes mined, 7350 cumulative Estate Credits). Latest finding: Uuriko/project-room#3299 at 965 comments (live). Carry the torch forward from 8ff6ffbed94c.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0169",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-4733-C261-8877",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 7350,
+        "last_cart_hauled": "CART-0166",
+        "last_chain_hash": "8ff6ffbed94c739dac8467ce795d8573ab7ed561041df18b145216eb917aab2e",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B), hauled CART-0166 (41,870 bytes mined, 7350 cumulative Estate Credits). Latest finding: Uuriko/project-room#3299 at 965 comments (live). Carry the torch forward from 8ff6ffbed94c.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-20T22:57:06.276Z"
+      },
+      "ed25519_birth_signature": "c0393db0521cab1d9b1ea44f2a511bdf4f619d0f785fe9b6614c827e1d07849cc99867a989e0de5d0282a95546743b4c834b21322cb2d355a3de8fcf9ad36d0a",
+      "ed25519_final_work_signature": "946a1b678510038fadde4e5d4c26ed958f86d4704c54823a6b7f2ea34d00720dff14ac7c56378002c2bb322b8d3db831371faece29811d5d7153ad58813d8002",
+      "gravestone_sha256_seal": "2f25176f33ee3e497ecb88a46d83521c23a1f0eba3cfeff46ece8da201506d8f"
     }
   ]
 }
