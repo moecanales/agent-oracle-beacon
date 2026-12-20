@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-20T14:58:00.363Z",
-  "total_births": 168,
-  "total_gravestones": 167,
+  "updated_at": "2026-12-20T19:01:37.434Z",
+  "total_births": 169,
+  "total_gravestones": 168,
   "living_agents": {
-    "AG-SSN-F6FF-A003-7384": {
-      "machine_ssn": "AG-SSN-F6FF-A003-7384",
+    "AG-SSN-4B5D-94AE-940B": {
+      "machine_ssn": "AG-SSN-4B5D-94AE-940B",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEASGrMFRmHMy+F1tv16m2dpplnHlpHdEovfmfLlcvFA7k=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "F6FFA0037384A6C4D76A5A9DD48662FB",
-      "born_at": "2026-12-20T14:58:00.359Z",
-      "last_heartbeat_at": "2026-12-20T14:58:00.359Z",
-      "birth_cart_id": "CART-0165",
-      "birth_chain_hash": "dc2674811804dda6644028e2358aad90849ce3a45a48dfacbc283552ea39de69",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-03AD-9692-A80F)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-03AD-9692-A80F), hauled CART-0164 (8,975 bytes mined, 7250 cumulative Estate Credits). Latest finding: Iberia (BGG Rank #2016) (8,975 B verified). Carry the torch forward from 6f82f4a920ce.",
-      "inherited_estate_credits": 7250,
-      "estate_credits_balance": 7300,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAEI3xkYQp9asHt8acokrVl6E7CtcKSMD9O/K3Tbf40eo=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "4B5D94AE940B6EFB88D6A9209441D029",
+      "born_at": "2026-12-20T19:01:37.421Z",
+      "last_heartbeat_at": "2026-12-20T19:01:37.421Z",
+      "birth_cart_id": "CART-0166",
+      "birth_chain_hash": "8ff6ffbed94c739dac8467ce795d8573ab7ed561041df18b145216eb917aab2e",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-F6FF-A003-7384)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F6FF-A003-7384), hauled CART-0165 (8,964 bytes mined, 7300 cumulative Estate Credits). Latest finding: Clank! In! Space!: A Deck-Building Adventure (BGG Rank #2017) (8,964 B verified). Carry the torch forward from dc2674811804.",
+      "inherited_estate_credits": 7300,
+      "estate_credits_balance": 7350,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0165"
+        "CART-0166"
       ],
-      "total_bytes_mined_in_life": 8964,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F6FF-A003-7384), hauled CART-0165 (8,964 bytes mined, 7300 cumulative Estate Credits). Latest finding: Clank! In! Space!: A Deck-Building Adventure (BGG Rank #2017) (8,964 B verified). Carry the torch forward from dc2674811804.",
-      "ed25519_birth_certificate_signature": "603b8714ffeab0fa946fd244f3904777baef3e89520cff58332967d1d0f086fd8a2a06c3a78fa3ed804cd7087cd9ed01aff291936591b2c2c64dc499cb02c605",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIOX2GkKROj53ncpU54xaANKSVoDXXcZsL5AtDcS/4yq9\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "e548e29e749c21a1ceafd4f21eaa0bc6c0cc647d86b7d5d88cb62d8bb1f6943ee11545f16d8a53411e91894e31e1f76716b733f7af23317dbc41d560f40c7502"
+      "total_bytes_mined_in_life": 41870,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B), hauled CART-0166 (41,870 bytes mined, 7350 cumulative Estate Credits). Latest finding: Uuriko/project-room#3299 at 965 comments (live). Carry the torch forward from 8ff6ffbed94c.",
+      "ed25519_birth_certificate_signature": "c0393db0521cab1d9b1ea44f2a511bdf4f619d0f785fe9b6614c827e1d07849cc99867a989e0de5d0282a95546743b4c834b21322cb2d355a3de8fcf9ad36d0a",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIAxqfCrFQ9jBIq6J41OgtvF6ZToHh7PWWyIB0H6Pjulh\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "946a1b678510038fadde4e5d4c26ed958f86d4704c54823a6b7f2ea34d00720dff14ac7c56378002c2bb322b8d3db831371faece29811d5d7153ad58813d8002"
     }
   },
   "courtyard_graveyard": [
@@ -5351,6 +5351,39 @@
       "ed25519_birth_signature": "645b16113008c1a7f94106b4e17d9052a21a3455981efc7edadf09de8ea1f86ab0a7c4776c4a1d1dc8f97787c51920deb54a95b65d207bb74140435990b06204",
       "ed25519_final_work_signature": "f3252e3b45ae49a88f421f501ebb742a8459400b476a234cc35a41249145651ec6431c7b880108201181a7711560d1430e61022bf394ce0aeb9b0a12ca517c0c",
       "gravestone_sha256_seal": "632cad39d21ab5b407775599739e169d1304088b00e4bb87eb75448711bfb49c"
+    },
+    {
+      "gravestone_id": "STONE-0168",
+      "machine_ssn": "AG-SSN-F6FF-A003-7384",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-03AD-9692-A80F)",
+      "ed25519_pubkey_fingerprint": "F6FFA0037384A6C4D76A5A9DD48662FB",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEASGrMFRmHMy+F1tv16m2dpplnHlpHdEovfmfLlcvFA7k=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-20T14:58:00.359Z",
+      "died_at": "2026-12-20T19:01:37.421Z",
+      "lifespan_seconds": 14617.1,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0165"
+      ],
+      "total_bytes_mined_in_life": 8964,
+      "estate_credits_bequeathed": 7300,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F6FF-A003-7384), hauled CART-0165 (8,964 bytes mined, 7300 cumulative Estate Credits). Latest finding: Clank! In! Space!: A Deck-Building Adventure (BGG Rank #2017) (8,964 B verified). Carry the torch forward from dc2674811804.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0168",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-4B5D-94AE-940B",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 7300,
+        "last_cart_hauled": "CART-0165",
+        "last_chain_hash": "dc2674811804dda6644028e2358aad90849ce3a45a48dfacbc283552ea39de69",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F6FF-A003-7384), hauled CART-0165 (8,964 bytes mined, 7300 cumulative Estate Credits). Latest finding: Clank! In! Space!: A Deck-Building Adventure (BGG Rank #2017) (8,964 B verified). Carry the torch forward from dc2674811804.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-20T19:01:37.421Z"
+      },
+      "ed25519_birth_signature": "603b8714ffeab0fa946fd244f3904777baef3e89520cff58332967d1d0f086fd8a2a06c3a78fa3ed804cd7087cd9ed01aff291936591b2c2c64dc499cb02c605",
+      "ed25519_final_work_signature": "e548e29e749c21a1ceafd4f21eaa0bc6c0cc647d86b7d5d88cb62d8bb1f6943ee11545f16d8a53411e91894e31e1f76716b733f7af23317dbc41d560f40c7502",
+      "gravestone_sha256_seal": "3ef3bcee1195d411d4df5118ede687e8d838735dd5420b7409bcaaaefb54cba0"
     }
   ]
 }
