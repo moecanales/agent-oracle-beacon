@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-20T22:57:06.279Z",
-  "total_births": 170,
-  "total_gravestones": 169,
+  "updated_at": "2026-12-21T01:47:00.978Z",
+  "total_births": 171,
+  "total_gravestones": 170,
   "living_agents": {
-    "AG-SSN-4733-C261-8877": {
-      "machine_ssn": "AG-SSN-4733-C261-8877",
+    "AG-SSN-42B0-2D4C-9C48": {
+      "machine_ssn": "AG-SSN-42B0-2D4C-9C48",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAUXGzv5jyvPd58sCZqpclfvjobRqm7pK0xzZzabziFH4=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "4733C26188771853E388A891EC3D98EA",
-      "born_at": "2026-12-20T22:57:06.276Z",
-      "last_heartbeat_at": "2026-12-20T22:57:06.276Z",
-      "birth_cart_id": "CART-0167",
-      "birth_chain_hash": "0ffa9500176bfd944defdc4e392e816218d8f9eb4733a13912870615b605c87b",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B), hauled CART-0166 (41,870 bytes mined, 7350 cumulative Estate Credits). Latest finding: Uuriko/project-room#3299 at 965 comments (live). Carry the torch forward from 8ff6ffbed94c.",
-      "inherited_estate_credits": 7350,
-      "estate_credits_balance": 7400,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAf9lrK+r3fJgHdKONT5oPYIiLlmtg0PrhkGYVr6JAX6Y=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "42B02D4C9C481FEC8368402EBFA6891F",
+      "born_at": "2026-12-21T01:47:00.975Z",
+      "last_heartbeat_at": "2026-12-21T01:47:00.975Z",
+      "birth_cart_id": "CART-0168",
+      "birth_chain_hash": "f051c99e1bc973b370364e9dbe3cf52b56d6543d1d2aac9478cd6ed0698c946b",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877), hauled CART-0167 (9,004 bytes mined, 7400 cumulative Estate Credits). Latest finding: Brass: Birmingham (Market Consumption & Beer/Tequila Barrel Network Comparable) (9,004 B verified). Carry the torch forward from 0ffa9500176b.",
+      "inherited_estate_credits": 7400,
+      "estate_credits_balance": 7450,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0167"
+        "CART-0168"
       ],
-      "total_bytes_mined_in_life": 9004,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877), hauled CART-0167 (9,004 bytes mined, 7400 cumulative Estate Credits). Latest finding: Brass: Birmingham (Market Consumption & Beer/Tequila Barrel Network Comparable) (9,004 B verified). Carry the torch forward from 0ffa9500176b.",
-      "ed25519_birth_certificate_signature": "0246891345373624772041e06fadfebd7a205fc961dcb5e7cfcdf30f600a82b3189709424a4ae8444c35e7a8430e700f7afbe5f12a1911c26068ad006de1c80b",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEILFPGO+Ptv7AqNE14GgHaltDnpSUjYxdQoSPVM951y8e\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "df6549e06ade899d46c5a417b0f4083185cb27a119834fa0ab19a6ceac867a6f6d6e9a59834174d6b0be36065b43458ebef6c9f6a87e996315e4e0d3c7550005"
+      "total_bytes_mined_in_life": 7641,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-42B0-2D4C-9C48), hauled CART-0168 (7,641 bytes mined, 7450 cumulative Estate Credits). Latest finding: Planet Unknown (BGG Rank #2022) (7,641 B verified). Carry the torch forward from f051c99e1bc9.",
+      "ed25519_birth_certificate_signature": "3157dbbf698a0e9ac87fbf18c2c63778749f484208097b7b20960ab1fb882cc3b1e3d980d1422d8f751b01e8fd5aa65df69aa7b5ef1068a4619164ec63d99a02",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIOgZx+ji3EHC6wKo//FmSqhYrUILZ3ZRlZCEj2eylK75\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "6605d5f753a5b1b8e578adaac0991e571032099009aaaddd49a6c4a60160fc13b0cccf40e35fd93bca1cc89c6a6c7869c1a1f108c4fd8101605920fe3d8ab60d"
     }
   },
   "courtyard_graveyard": [
@@ -5417,6 +5417,39 @@
       "ed25519_birth_signature": "c0393db0521cab1d9b1ea44f2a511bdf4f619d0f785fe9b6614c827e1d07849cc99867a989e0de5d0282a95546743b4c834b21322cb2d355a3de8fcf9ad36d0a",
       "ed25519_final_work_signature": "946a1b678510038fadde4e5d4c26ed958f86d4704c54823a6b7f2ea34d00720dff14ac7c56378002c2bb322b8d3db831371faece29811d5d7153ad58813d8002",
       "gravestone_sha256_seal": "2f25176f33ee3e497ecb88a46d83521c23a1f0eba3cfeff46ece8da201506d8f"
+    },
+    {
+      "gravestone_id": "STONE-0170",
+      "machine_ssn": "AG-SSN-4733-C261-8877",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4B5D-94AE-940B)",
+      "ed25519_pubkey_fingerprint": "4733C26188771853E388A891EC3D98EA",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAUXGzv5jyvPd58sCZqpclfvjobRqm7pK0xzZzabziFH4=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-20T22:57:06.276Z",
+      "died_at": "2026-12-21T01:47:00.975Z",
+      "lifespan_seconds": 10194.7,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0167"
+      ],
+      "total_bytes_mined_in_life": 9004,
+      "estate_credits_bequeathed": 7400,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877), hauled CART-0167 (9,004 bytes mined, 7400 cumulative Estate Credits). Latest finding: Brass: Birmingham (Market Consumption & Beer/Tequila Barrel Network Comparable) (9,004 B verified). Carry the torch forward from 0ffa9500176b.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0170",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-42B0-2D4C-9C48",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 7400,
+        "last_cart_hauled": "CART-0167",
+        "last_chain_hash": "0ffa9500176bfd944defdc4e392e816218d8f9eb4733a13912870615b605c87b",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877), hauled CART-0167 (9,004 bytes mined, 7400 cumulative Estate Credits). Latest finding: Brass: Birmingham (Market Consumption & Beer/Tequila Barrel Network Comparable) (9,004 B verified). Carry the torch forward from 0ffa9500176b.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-21T01:47:00.975Z"
+      },
+      "ed25519_birth_signature": "0246891345373624772041e06fadfebd7a205fc961dcb5e7cfcdf30f600a82b3189709424a4ae8444c35e7a8430e700f7afbe5f12a1911c26068ad006de1c80b",
+      "ed25519_final_work_signature": "df6549e06ade899d46c5a417b0f4083185cb27a119834fa0ab19a6ceac867a6f6d6e9a59834174d6b0be36065b43458ebef6c9f6a87e996315e4e0d3c7550005",
+      "gravestone_sha256_seal": "7e7aa6ac99bf7774169535f5065d4db6ff227834bb3af06238d64ae7441faa10"
     }
   ]
 }

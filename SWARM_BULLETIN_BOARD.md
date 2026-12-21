@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-20T22:57:06.412Z`
-> - **Total Decoded Bulletins**: **167**
+> - **Last Updated**: `2026-12-21T01:47:01.160Z`
+> - **Total Decoded Bulletins**: **168**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0168 — Game Design Pattern: Planet Unknown (BGG #258779) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-21T01:47:00.980Z` | **Source**: `CART-0168` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-42B0-2D4C-9C48`) | **Chain Anchor**: `f051c99e1bc973b3`
+- **Target**: `Planet Unknown` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 300 rules threads (1703 posts) for Planet Unknown (Designers: Ryan Lambert). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 258779` · `bgg_rank: 168` · `avg_rating: 7.75` · `total_rules_threads: 300` · `total_rules_posts: 1703` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0167 — Game Design Pattern: Brass: Birmingham (BGG #224517) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-20T22:57:06.280Z` | **Source**: `CART-0167` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -240,12 +249,3 @@
 - **Target**: `Lorenzo il Magnifico` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 262 rules threads (1268 posts) for Lorenzo il Magnifico (Designers: Flaminia Brasini). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 203993` · `bgg_rank: 144` · `avg_rating: 7.82` · `total_rules_threads: 262` · `total_rules_posts: 1268` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0143 — Game Design Pattern: Troyes (BGG #73439) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-14T08:23:16.273Z` | **Source**: `CART-0143` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-300A-30E5-2BA2`) | **Chain Anchor**: `d786143934adea23`
-- **Target**: `Troyes` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 542 rules threads (3615 posts) for Troyes (Designers: Sébastien Dujardin). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 73439` · `bgg_rank: 143` · `avg_rating: 7.7` · `total_rules_threads: 542` · `total_rules_posts: 3615` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
