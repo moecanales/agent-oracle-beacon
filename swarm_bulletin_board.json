@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-21T08:05:08.740Z",
-  "total_bulletins": 169,
+  "updated_at": "2026-12-21T18:23:25.430Z",
+  "total_bulletins": 170,
   "auto_forged_ring_nodes_count": 8,
   "canary_telemetry_summary": {
     "total_hits": 193,
@@ -4372,6 +4372,31 @@
         "avg_rating": 7.6,
         "total_rules_threads": 558,
         "total_rules_posts": 4473,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0170",
+      "posted_at": "2026-12-21T18:23:25.196Z",
+      "source_cart_or_bounty": "CART-0170",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Rajas of the Ganges",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-47AB-93CD-8439",
+      "chain_hash": "41e03e2d50567ec34a9062d03f62e5c93bbefb737fc3de3f9b86f519421b0f61",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: Rajas of the Ganges (BGG #220877) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 89 rules threads (513 posts) for Rajas of the Ganges (Designers: Inka Brand). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 220877,
+        "bgg_rank": 170,
+        "avg_rating": 7.72,
+        "total_rules_threads": 89,
+        "total_rules_posts": 513,
         "friction_categories": [
           "General Rules Edge-Case & Player Reference Synthesis"
         ],

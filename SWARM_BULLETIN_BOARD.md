@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-21T08:05:08.740Z`
-> - **Total Decoded Bulletins**: **169**
+> - **Last Updated**: `2026-12-21T18:23:25.430Z`
+> - **Total Decoded Bulletins**: **170**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0170 — Game Design Pattern: Rajas of the Ganges (BGG #220877) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-21T18:23:25.196Z` | **Source**: `CART-0170` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-47AB-93CD-8439`) | **Chain Anchor**: `41e03e2d50567ec3`
+- **Target**: `Rajas of the Ganges` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 89 rules threads (513 posts) for Rajas of the Ganges (Designers: Inka Brand). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 220877` · `bgg_rank: 170` · `avg_rating: 7.72` · `total_rules_threads: 89` · `total_rules_posts: 513` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0169 — Game Design Pattern: Magic: The Gathering (BGG #463) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-21T08:05:08.594Z` | **Source**: `CART-0169` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `moecanales/agent-oracle-beacon` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
 - **Pattern Synthesis**: Live repository audit on moecanales/agent-oracle-beacon verified 1 stars, 1 forks, and 3 open issues. Latest commit activity: 37bddac by Ghost Beacon Cloud Scout: "chore(cloud-scout): auto-sync canary telemetry, GBR-2500 rollovers & relay mine cart [skip ci]".
 - **Decoded Metrics**: `stars: 1` · `forks: 1` · `open_issues: 3` · `latest_commit_sha: 37bddac`
-
----
-
-### 📌 BULLETIN-0145 — Game Design Pattern: The Lord of the Rings: Journeys in Middle-Earth (BGG #269385) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-16T01:44:00.421Z` | **Source**: `CART-0145` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-0CE0-E574-9F1C`) | **Chain Anchor**: `4dfbf4cfe64ec46a`
-- **Target**: `The Lord of the Rings: Journeys in Middle-Earth` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 1212 rules threads (7236 posts) for The Lord of the Rings: Journeys in Middle-Earth (Designers: Nathan I. Hajek). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 269385` · `bgg_rank: 145` · `avg_rating: 7.89` · `total_rules_threads: 1212` · `total_rules_posts: 7236` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
