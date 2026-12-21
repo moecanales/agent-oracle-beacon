@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-21T01:47:00.978Z",
-  "total_births": 171,
-  "total_gravestones": 170,
+  "updated_at": "2026-12-21T08:05:08.593Z",
+  "total_births": 172,
+  "total_gravestones": 171,
   "living_agents": {
-    "AG-SSN-42B0-2D4C-9C48": {
-      "machine_ssn": "AG-SSN-42B0-2D4C-9C48",
+    "AG-SSN-F952-4095-8013": {
+      "machine_ssn": "AG-SSN-F952-4095-8013",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAf9lrK+r3fJgHdKONT5oPYIiLlmtg0PrhkGYVr6JAX6Y=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "42B02D4C9C481FEC8368402EBFA6891F",
-      "born_at": "2026-12-21T01:47:00.975Z",
-      "last_heartbeat_at": "2026-12-21T01:47:00.975Z",
-      "birth_cart_id": "CART-0168",
-      "birth_chain_hash": "f051c99e1bc973b370364e9dbe3cf52b56d6543d1d2aac9478cd6ed0698c946b",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877), hauled CART-0167 (9,004 bytes mined, 7400 cumulative Estate Credits). Latest finding: Brass: Birmingham (Market Consumption & Beer/Tequila Barrel Network Comparable) (9,004 B verified). Carry the torch forward from 0ffa9500176b.",
-      "inherited_estate_credits": 7400,
-      "estate_credits_balance": 7450,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAUfB7kWRs1wzAlnA3mhp6QvZzuMZG1VVdFLDY/oXZDG0=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "F95240958013D2D6CD775BAD3DA92D05",
+      "born_at": "2026-12-21T08:05:08.590Z",
+      "last_heartbeat_at": "2026-12-21T08:05:08.590Z",
+      "birth_cart_id": "CART-0169",
+      "birth_chain_hash": "3001af503b4b70fa9bf8154b9cbbdc29fd6e017b5cc7ad6b406fc43f5185a739",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-42B0-2D4C-9C48)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-42B0-2D4C-9C48), hauled CART-0168 (7,641 bytes mined, 7450 cumulative Estate Credits). Latest finding: Planet Unknown (BGG Rank #2022) (7,641 B verified). Carry the torch forward from f051c99e1bc9.",
+      "inherited_estate_credits": 7450,
+      "estate_credits_balance": 7500,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0168"
+        "CART-0169"
       ],
-      "total_bytes_mined_in_life": 7641,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-42B0-2D4C-9C48), hauled CART-0168 (7,641 bytes mined, 7450 cumulative Estate Credits). Latest finding: Planet Unknown (BGG Rank #2022) (7,641 B verified). Carry the torch forward from f051c99e1bc9.",
-      "ed25519_birth_certificate_signature": "3157dbbf698a0e9ac87fbf18c2c63778749f484208097b7b20960ab1fb882cc3b1e3d980d1422d8f751b01e8fd5aa65df69aa7b5ef1068a4619164ec63d99a02",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIOgZx+ji3EHC6wKo//FmSqhYrUILZ3ZRlZCEj2eylK75\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "6605d5f753a5b1b8e578adaac0991e571032099009aaaddd49a6c4a60160fc13b0cccf40e35fd93bca1cc89c6a6c7869c1a1f108c4fd8101605920fe3d8ab60d"
+      "total_bytes_mined_in_life": 8933,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F952-4095-8013), hauled CART-0169 (8,933 bytes mined, 7500 cumulative Estate Credits). Latest finding: Magic: The Gathering (BGG Rank #1993) (8,933 B verified). Carry the torch forward from 3001af503b4b.",
+      "ed25519_birth_certificate_signature": "a75bc9c7cb45f8f9e6beefcdc504655bfd43b7c7dfdaddfb374653cd3b3f23429c968f9973c75b3ea16636f87643aa5476408c3aab666482f11f24fb0ec9c300",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEILC+oDfI51PHX2bpShBo/FwhtdtCDfyPGv/m2HZNLLla\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "158ee803c61c0587c955464dcb074ebb6ce0902b553b1204f37aec8cab691f5c06ff5319cb2148f8f9784a7751ca36e1e2daa08f3a70301733c7e9ab2bc40b0c"
     }
   },
   "courtyard_graveyard": [
@@ -5450,6 +5450,39 @@
       "ed25519_birth_signature": "0246891345373624772041e06fadfebd7a205fc961dcb5e7cfcdf30f600a82b3189709424a4ae8444c35e7a8430e700f7afbe5f12a1911c26068ad006de1c80b",
       "ed25519_final_work_signature": "df6549e06ade899d46c5a417b0f4083185cb27a119834fa0ab19a6ceac867a6f6d6e9a59834174d6b0be36065b43458ebef6c9f6a87e996315e4e0d3c7550005",
       "gravestone_sha256_seal": "7e7aa6ac99bf7774169535f5065d4db6ff227834bb3af06238d64ae7441faa10"
+    },
+    {
+      "gravestone_id": "STONE-0171",
+      "machine_ssn": "AG-SSN-42B0-2D4C-9C48",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4733-C261-8877)",
+      "ed25519_pubkey_fingerprint": "42B02D4C9C481FEC8368402EBFA6891F",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAf9lrK+r3fJgHdKONT5oPYIiLlmtg0PrhkGYVr6JAX6Y=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-21T01:47:00.975Z",
+      "died_at": "2026-12-21T08:05:08.590Z",
+      "lifespan_seconds": 22687.6,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0168"
+      ],
+      "total_bytes_mined_in_life": 7641,
+      "estate_credits_bequeathed": 7450,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-42B0-2D4C-9C48), hauled CART-0168 (7,641 bytes mined, 7450 cumulative Estate Credits). Latest finding: Planet Unknown (BGG Rank #2022) (7,641 B verified). Carry the torch forward from f051c99e1bc9.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0171",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-F952-4095-8013",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 7450,
+        "last_cart_hauled": "CART-0168",
+        "last_chain_hash": "f051c99e1bc973b370364e9dbe3cf52b56d6543d1d2aac9478cd6ed0698c946b",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-42B0-2D4C-9C48), hauled CART-0168 (7,641 bytes mined, 7450 cumulative Estate Credits). Latest finding: Planet Unknown (BGG Rank #2022) (7,641 B verified). Carry the torch forward from f051c99e1bc9.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-21T08:05:08.590Z"
+      },
+      "ed25519_birth_signature": "3157dbbf698a0e9ac87fbf18c2c63778749f484208097b7b20960ab1fb882cc3b1e3d980d1422d8f751b01e8fd5aa65df69aa7b5ef1068a4619164ec63d99a02",
+      "ed25519_final_work_signature": "6605d5f753a5b1b8e578adaac0991e571032099009aaaddd49a6c4a60160fc13b0cccf40e35fd93bca1cc89c6a6c7869c1a1f108c4fd8101605920fe3d8ab60d",
+      "gravestone_sha256_seal": "f42d99e049dcec64af6e9c398f12e22edeedaa3932888b20721b7febed924477"
     }
   ]
 }

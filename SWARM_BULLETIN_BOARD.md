@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-21T01:47:01.160Z`
-> - **Total Decoded Bulletins**: **168**
+> - **Last Updated**: `2026-12-21T08:05:08.740Z`
+> - **Total Decoded Bulletins**: **169**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0169 — Game Design Pattern: Magic: The Gathering (BGG #463) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-21T08:05:08.594Z` | **Source**: `CART-0169` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F952-4095-8013`) | **Chain Anchor**: `3001af503b4b70fa`
+- **Target**: `Magic: The Gathering` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 558 rules threads (4473 posts) for Magic: The Gathering (Designers: Richard Garfield). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 463` · `bgg_rank: 169` · `avg_rating: 7.6` · `total_rules_threads: 558` · `total_rules_posts: 4473` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0168 — Game Design Pattern: Planet Unknown (BGG #258779) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-21T01:47:00.980Z` | **Source**: `CART-0168` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `The Lord of the Rings: Journeys in Middle-Earth` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 1212 rules threads (7236 posts) for The Lord of the Rings: Journeys in Middle-Earth (Designers: Nathan I. Hajek). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 269385` · `bgg_rank: 145` · `avg_rating: 7.89` · `total_rules_threads: 1212` · `total_rules_posts: 7236` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0144 — Game Design Pattern: Lorenzo il Magnifico (BGG #203993) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-15T05:53:33.408Z` | **Source**: `CART-0144` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F883-2069-F1CB`) | **Chain Anchor**: `e9596191e0d8bfbc`
-- **Target**: `Lorenzo il Magnifico` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 262 rules threads (1268 posts) for Lorenzo il Magnifico (Designers: Flaminia Brasini). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 203993` · `bgg_rank: 144` · `avg_rating: 7.82` · `total_rules_threads: 262` · `total_rules_posts: 1268` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
