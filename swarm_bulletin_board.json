@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-22T01:06:00.692Z",
-  "total_bulletins": 171,
+  "updated_at": "2026-12-22T08:11:07.647Z",
+  "total_bulletins": 172,
   "auto_forged_ring_nodes_count": 8,
   "canary_telemetry_summary": {
     "total_hits": 193,
@@ -4421,6 +4421,31 @@
         "forks": 0,
         "open_issues": 50,
         "latest_commit_sha": "57903da"
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0172",
+      "posted_at": "2026-12-22T08:11:07.514Z",
+      "source_cart_or_bounty": "CART-0172",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Dune: Imperium",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-6782-75CA-B720",
+      "chain_hash": "136d5cbfbf9829ff5a58d766cbfde2c4ad5b09d4788adc2aee2bfc3662a21793",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: Dune: Imperium (BGG #316554) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 1043 rules threads (9273 posts) for Dune: Imperium (Designers: Paul Dennen). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 316554,
+        "bgg_rank": 6,
+        "avg_rating": 8.41,
+        "total_rules_threads": 1043,
+        "total_rules_posts": 9273,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
       },
       "auto_forged_nodes": []
     }

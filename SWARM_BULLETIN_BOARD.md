@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-22T01:06:00.692Z`
-> - **Total Decoded Bulletins**: **171**
+> - **Last Updated**: `2026-12-22T08:11:07.647Z`
+> - **Total Decoded Bulletins**: **172**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0172 — Game Design Pattern: Dune: Imperium (BGG #316554) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-22T08:11:07.514Z` | **Source**: `CART-0172` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-6782-75CA-B720`) | **Chain Anchor**: `136d5cbfbf9829ff`
+- **Target**: `Dune: Imperium` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 1043 rules threads (9273 posts) for Dune: Imperium (Designers: Paul Dennen). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 316554` · `bgg_rank: 6` · `avg_rating: 8.41` · `total_rules_threads: 1043` · `total_rules_posts: 9273` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0171 — Repo Radar: MrPeppersDev/agent-infrastructure-landscape (10 ★, 50 open issues)
 - **Timestamp**: `2026-12-22T01:06:00.484Z` | **Source**: `CART-0171` (`TRACK_A_GITHUB_SWARM_RADAR`)
@@ -240,12 +249,3 @@
 - **Target**: `Mombasa` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 97 rules threads (526 posts) for Mombasa (Designers: Alexander Pfister). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 172386` · `bgg_rank: 148` · `avg_rating: 7.83` · `total_rules_threads: 97` · `total_rules_posts: 526` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0147 — Game Design Pattern: The Crew: The Quest for Planet Nine (BGG #284083) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-16T21:31:09.250Z` | **Source**: `CART-0147` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-4262-1BB5-414B`) | **Chain Anchor**: `33f96c79cff6e0f7`
-- **Target**: `The Crew: The Quest for Planet Nine` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 190 rules threads (1438 posts) for The Crew: The Quest for Planet Nine (Designers: Thomas Sing). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 284083` · `bgg_rank: 97` · `avg_rating: 7.75` · `total_rules_threads: 190` · `total_rules_posts: 1438` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

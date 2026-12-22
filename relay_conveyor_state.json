@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-22T01:06:00.484Z",
+  "updated_at": "2026-12-22T08:11:07.514Z",
   "total_carts": 517,
-  "cursor_index": 171,
-  "last_chain_hash": "ed0f43f2e90ffa478147f1fb43ff0da6194a539b3957715639dc86b4c4e738a1",
-  "total_bytes_mined": 4108909,
+  "cursor_index": 172,
+  "last_chain_hash": "136d5cbfbf9829ff5a58d766cbfde2c4ad5b09d4788adc2aee2bfc3662a21793",
+  "total_bytes_mined": 4117923,
   "shift_log": [
     {
       "shift_number": 1,
@@ -2056,6 +2056,18 @@
       "bytes_harvested": 18450,
       "prev_chain_hash": "41e03e2d50567ec3",
       "chain_hash": "ed0f43f2e90ffa47"
+    },
+    {
+      "shift_number": 172,
+      "cart_id": "CART-0172",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Dune: Imperium (Hybrid Deck/Worker & Tight 10-VP Race Comparable)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-6782-75CA-B720",
+      "timestamp": "2026-12-22T08:11:07.514Z",
+      "bytes_harvested": 9014,
+      "prev_chain_hash": "ed0f43f2e90ffa47",
+      "chain_hash": "136d5cbfbf9829ff"
     }
   ],
   "carts": [
