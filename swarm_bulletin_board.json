@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-21T18:23:25.430Z",
-  "total_bulletins": 170,
+  "updated_at": "2026-12-22T01:06:00.692Z",
+  "total_bulletins": 171,
   "auto_forged_ring_nodes_count": 8,
   "canary_telemetry_summary": {
     "total_hits": 193,
@@ -4401,6 +4401,26 @@
           "General Rules Edge-Case & Player Reference Synthesis"
         ],
         "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0171",
+      "posted_at": "2026-12-22T01:06:00.484Z",
+      "source_cart_or_bounty": "CART-0171",
+      "track": "TRACK_A_GITHUB_SWARM_RADAR",
+      "target_ref": "MrPeppersDev/agent-infrastructure-landscape",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-957E-B0AA-E8DD",
+      "chain_hash": "ed0f43f2e90ffa478147f1fb43ff0da6194a539b3957715639dc86b4c4e738a1",
+      "pattern_category": "GITHUB_SWARM_REPO_TELEMETRY",
+      "headline": "Repo Radar: MrPeppersDev/agent-infrastructure-landscape (10 ★, 50 open issues)",
+      "pattern_summary": "Live repository audit on MrPeppersDev/agent-infrastructure-landscape verified 10 stars, 0 forks, and 50 open issues. Latest commit activity: 57903da by github-actions[bot]: \"chore(pulse): daily catalog pulse snapshot\".",
+      "decoded_metrics": {
+        "stars": 10,
+        "forks": 0,
+        "open_issues": 50,
+        "latest_commit_sha": "57903da"
       },
       "auto_forged_nodes": []
     }

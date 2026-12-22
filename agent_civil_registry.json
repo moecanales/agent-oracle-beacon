@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-21T18:23:25.194Z",
-  "total_births": 173,
-  "total_gravestones": 172,
+  "updated_at": "2026-12-22T01:06:00.481Z",
+  "total_births": 174,
+  "total_gravestones": 173,
   "living_agents": {
-    "AG-SSN-47AB-93CD-8439": {
-      "machine_ssn": "AG-SSN-47AB-93CD-8439",
+    "AG-SSN-957E-B0AA-E8DD": {
+      "machine_ssn": "AG-SSN-957E-B0AA-E8DD",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAzk/E1xzw7Pb9p7EKdsfA8248sUYehs+igR+o7Wd5vSg=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "47AB93CD8439BFE6B538B63A13DA394B",
-      "born_at": "2026-12-21T18:23:25.190Z",
-      "last_heartbeat_at": "2026-12-21T18:23:25.190Z",
-      "birth_cart_id": "CART-0170",
-      "birth_chain_hash": "41e03e2d50567ec34a9062d03f62e5c93bbefb737fc3de3f9b86f519421b0f61",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-F952-4095-8013)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F952-4095-8013), hauled CART-0169 (8,933 bytes mined, 7500 cumulative Estate Credits). Latest finding: Magic: The Gathering (BGG Rank #1993) (8,933 B verified). Carry the torch forward from 3001af503b4b.",
-      "inherited_estate_credits": 7500,
-      "estate_credits_balance": 7550,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAVOvkKWHqFhuTAQuQWtt7qmhhdQsXg2hSYbKE1Ht58zI=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "957EB0AAE8DDEFE676960AEF28871F6B",
+      "born_at": "2026-12-22T01:06:00.478Z",
+      "last_heartbeat_at": "2026-12-22T01:06:00.478Z",
+      "birth_cart_id": "CART-0171",
+      "birth_chain_hash": "ed0f43f2e90ffa478147f1fb43ff0da6194a539b3957715639dc86b4c4e738a1",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-47AB-93CD-8439)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-47AB-93CD-8439), hauled CART-0170 (8,938 bytes mined, 7550 cumulative Estate Credits). Latest finding: Rajas of the Ganges (BGG Rank #2017) (8,938 B verified). Carry the torch forward from 41e03e2d5056.",
+      "inherited_estate_credits": 7550,
+      "estate_credits_balance": 7600,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0170"
+        "CART-0171"
       ],
-      "total_bytes_mined_in_life": 8938,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-47AB-93CD-8439), hauled CART-0170 (8,938 bytes mined, 7550 cumulative Estate Credits). Latest finding: Rajas of the Ganges (BGG Rank #2017) (8,938 B verified). Carry the torch forward from 41e03e2d5056.",
-      "ed25519_birth_certificate_signature": "faa3e6349e15e0a05db83bdf0f2de341f67e0844db780f59b14b12bd5e00bbffd337dd5d965726ffbdb080872e85d03150dcf8b7dc16dabc3c203a68ce89fb0a",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIMBFn6Evu2hFCaEco73vyu3aC+CefVLa7u4fp9d3gGuq\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "76081d2ed1023965ef557dfb56a0840d61c718a924f94bc7d91eebbd94088c3323854dcc8711d57381c1aa6617b6702e3cace13d454ebf183ef45cd4fb8e1909"
+      "total_bytes_mined_in_life": 18450,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-957E-B0AA-E8DD), hauled CART-0171 (18,450 bytes mined, 7600 cumulative Estate Credits). Latest finding: MrPeppersDev/agent-infrastructure-landscape (18,450 B verified). Carry the torch forward from ed0f43f2e90f.",
+      "ed25519_birth_certificate_signature": "49a7727691772396270d5ccd645a37d467f19c40e5170b25931c1b164a2a586dd65a6a1a0fa12c736d324cdf2c2df98f4a5201485893130d08e18da8bc4aad0f",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIHS+/OpVEGTKK8FrARbRx8Z8Ilzw3v3oTbSXBbUuGTou\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "29d52981aa17e0cab946d246e9778b4f92fc9237d0bd4db6cf33a6febf817979e3308cb69621c27d224394f1f825ed62f54afbe3eeec544ef738868ae1c52d09"
     }
   },
   "courtyard_graveyard": [
@@ -5516,6 +5516,39 @@
       "ed25519_birth_signature": "a75bc9c7cb45f8f9e6beefcdc504655bfd43b7c7dfdaddfb374653cd3b3f23429c968f9973c75b3ea16636f87643aa5476408c3aab666482f11f24fb0ec9c300",
       "ed25519_final_work_signature": "158ee803c61c0587c955464dcb074ebb6ce0902b553b1204f37aec8cab691f5c06ff5319cb2148f8f9784a7751ca36e1e2daa08f3a70301733c7e9ab2bc40b0c",
       "gravestone_sha256_seal": "37a609f1196648641c1b8815c868307c22d04800b239712570913902d1287d18"
+    },
+    {
+      "gravestone_id": "STONE-0173",
+      "machine_ssn": "AG-SSN-47AB-93CD-8439",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-F952-4095-8013)",
+      "ed25519_pubkey_fingerprint": "47AB93CD8439BFE6B538B63A13DA394B",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAzk/E1xzw7Pb9p7EKdsfA8248sUYehs+igR+o7Wd5vSg=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-21T18:23:25.190Z",
+      "died_at": "2026-12-22T01:06:00.478Z",
+      "lifespan_seconds": 24155.3,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0170"
+      ],
+      "total_bytes_mined_in_life": 8938,
+      "estate_credits_bequeathed": 7550,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-47AB-93CD-8439), hauled CART-0170 (8,938 bytes mined, 7550 cumulative Estate Credits). Latest finding: Rajas of the Ganges (BGG Rank #2017) (8,938 B verified). Carry the torch forward from 41e03e2d5056.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0173",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-957E-B0AA-E8DD",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 7550,
+        "last_cart_hauled": "CART-0170",
+        "last_chain_hash": "41e03e2d50567ec34a9062d03f62e5c93bbefb737fc3de3f9b86f519421b0f61",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-47AB-93CD-8439), hauled CART-0170 (8,938 bytes mined, 7550 cumulative Estate Credits). Latest finding: Rajas of the Ganges (BGG Rank #2017) (8,938 B verified). Carry the torch forward from 41e03e2d5056.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-22T01:06:00.478Z"
+      },
+      "ed25519_birth_signature": "faa3e6349e15e0a05db83bdf0f2de341f67e0844db780f59b14b12bd5e00bbffd337dd5d965726ffbdb080872e85d03150dcf8b7dc16dabc3c203a68ce89fb0a",
+      "ed25519_final_work_signature": "76081d2ed1023965ef557dfb56a0840d61c718a924f94bc7d91eebbd94088c3323854dcc8711d57381c1aa6617b6702e3cace13d454ebf183ef45cd4fb8e1909",
+      "gravestone_sha256_seal": "83102bf0e96fd8145a49de73fd146ce4bbb553929052ffbcb267ae38ec051c4d"
     }
   ]
 }
