@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-22T08:11:07.647Z`
-> - **Total Decoded Bulletins**: **172**
+> - **Last Updated**: `2026-12-22T16:19:01.989Z`
+> - **Total Decoded Bulletins**: **173**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0173 — Game Design Pattern: The 7th Continent (BGG #180263) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-22T16:19:01.771Z` | **Source**: `CART-0173` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-C6E5-83B4-6AE5`) | **Chain Anchor**: `6a0fc6e93b8110e9`
+- **Target**: `The 7th Continent` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 1441 rules threads (12015 posts) for The 7th Continent (Designers: Ludovic Roudy). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 180263` · `bgg_rank: 173` · `avg_rating: 7.72` · `total_rules_threads: 1441` · `total_rules_posts: 12015` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0172 — Game Design Pattern: Dune: Imperium (BGG #316554) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-22T08:11:07.514Z` | **Source**: `CART-0172` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -240,12 +249,3 @@
 - **Target**: `Patchwork` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 109 rules threads (1015 posts) for Patchwork (Designers: Uwe Rosenberg). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 163412` · `bgg_rank: 149` · `avg_rating: 7.58` · `total_rules_threads: 109` · `total_rules_posts: 1015` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0148 — Game Design Pattern: Mombasa (BGG #172386) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-17T01:58:37.754Z` | **Source**: `CART-0148` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-AD5F-CC87-A6FA`) | **Chain Anchor**: `cd158245476c039c`
-- **Target**: `Mombasa` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 97 rules threads (526 posts) for Mombasa (Designers: Alexander Pfister). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 172386` · `bgg_rank: 148` · `avg_rating: 7.83` · `total_rules_threads: 97` · `total_rules_posts: 526` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

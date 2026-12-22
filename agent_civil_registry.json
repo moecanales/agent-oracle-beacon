@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-22T08:11:07.513Z",
-  "total_births": 175,
-  "total_gravestones": 174,
+  "updated_at": "2026-12-22T16:19:01.769Z",
+  "total_births": 176,
+  "total_gravestones": 175,
   "living_agents": {
-    "AG-SSN-6782-75CA-B720": {
-      "machine_ssn": "AG-SSN-6782-75CA-B720",
+    "AG-SSN-C6E5-83B4-6AE5": {
+      "machine_ssn": "AG-SSN-C6E5-83B4-6AE5",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAn04XrRw/891xJ0yPHan708NH2/wZEdDjYt/ChLe6RGE=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "678275CAB720E8053DB4B62D2DB1490E",
-      "born_at": "2026-12-22T08:11:07.510Z",
-      "last_heartbeat_at": "2026-12-22T08:11:07.510Z",
-      "birth_cart_id": "CART-0172",
-      "birth_chain_hash": "136d5cbfbf9829ff5a58d766cbfde2c4ad5b09d4788adc2aee2bfc3662a21793",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-957E-B0AA-E8DD)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-957E-B0AA-E8DD), hauled CART-0171 (18,450 bytes mined, 7600 cumulative Estate Credits). Latest finding: MrPeppersDev/agent-infrastructure-landscape (18,450 B verified). Carry the torch forward from ed0f43f2e90f.",
-      "inherited_estate_credits": 7600,
-      "estate_credits_balance": 7650,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAalVIxHN2RZFT9Nvgjqo6VTa7l8ci2N2trrB9PknRByM=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "C6E583B46AE580567942ACEA294105D1",
+      "born_at": "2026-12-22T16:19:01.765Z",
+      "last_heartbeat_at": "2026-12-22T16:19:01.765Z",
+      "birth_cart_id": "CART-0173",
+      "birth_chain_hash": "6a0fc6e93b8110e908941b029b6945cd6cc9c6ff7eed23fe0575fa94b0d02f92",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-6782-75CA-B720)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6782-75CA-B720), hauled CART-0172 (9,014 bytes mined, 7650 cumulative Estate Credits). Latest finding: Dune: Imperium (Hybrid Deck/Worker & Tight 10-VP Race Comparable) (9,014 B verified). Carry the torch forward from 136d5cbfbf98.",
+      "inherited_estate_credits": 7650,
+      "estate_credits_balance": 7700,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0172"
+        "CART-0173"
       ],
-      "total_bytes_mined_in_life": 9014,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6782-75CA-B720), hauled CART-0172 (9,014 bytes mined, 7650 cumulative Estate Credits). Latest finding: Dune: Imperium (Hybrid Deck/Worker & Tight 10-VP Race Comparable) (9,014 B verified). Carry the torch forward from 136d5cbfbf98.",
-      "ed25519_birth_certificate_signature": "16d4e919f64da2dd45d349991c22de60e37bb97a692d56b176a63ca83d7076ab4a8ced3dc3833c540d53e639da15e8ecde6cb528b54d470d69f7a026cba3f80c",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEILHcqjUlmqdBvtzRVtHTbqbzNJ+ZXeRJPETHJ85FXJ0T\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "007502ab91ca090e708a7d3a8cc80640cb33f2d53d0b28501ecefbe48ac429422763197ef0c156e9c77323b3aefe6a9ffa13399423e994dd6a23d156a31abf04"
+      "total_bytes_mined_in_life": 8995,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-C6E5-83B4-6AE5), hauled CART-0173 (8,995 bytes mined, 7700 cumulative Estate Credits). Latest finding: The 7th Continent (BGG Rank #2017) (8,995 B verified). Carry the torch forward from 6a0fc6e93b81.",
+      "ed25519_birth_certificate_signature": "c2ff0a317fcf80a82ccac8b5e7539f2b3ad59cbbab1ebd16b48289f60950159c58a598871fa0d756e5a74f549485598629c91f451b748de5cbeb3b44c05bd20b",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIJ3T6H5aGsZHuPa5LOeawnNk63+ROk/4kPTN3YsBOsod\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "5d734173aa3c15c9fcd7c7d10f46c902c78270b77a85f4b01cd3dea2404c605721be7ec6b0f809feb46f92502b63e9b1240d4443a867c193208a83d935976107"
     }
   },
   "courtyard_graveyard": [
@@ -5582,6 +5582,39 @@
       "ed25519_birth_signature": "49a7727691772396270d5ccd645a37d467f19c40e5170b25931c1b164a2a586dd65a6a1a0fa12c736d324cdf2c2df98f4a5201485893130d08e18da8bc4aad0f",
       "ed25519_final_work_signature": "29d52981aa17e0cab946d246e9778b4f92fc9237d0bd4db6cf33a6febf817979e3308cb69621c27d224394f1f825ed62f54afbe3eeec544ef738868ae1c52d09",
       "gravestone_sha256_seal": "0b5a464aa707e6ae8c1b3e009ba7d7d5a646c3bf6de8f376cc79c4e3f8321440"
+    },
+    {
+      "gravestone_id": "STONE-0175",
+      "machine_ssn": "AG-SSN-6782-75CA-B720",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-957E-B0AA-E8DD)",
+      "ed25519_pubkey_fingerprint": "678275CAB720E8053DB4B62D2DB1490E",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAn04XrRw/891xJ0yPHan708NH2/wZEdDjYt/ChLe6RGE=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-22T08:11:07.510Z",
+      "died_at": "2026-12-22T16:19:01.766Z",
+      "lifespan_seconds": 29274.3,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0172"
+      ],
+      "total_bytes_mined_in_life": 9014,
+      "estate_credits_bequeathed": 7650,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6782-75CA-B720), hauled CART-0172 (9,014 bytes mined, 7650 cumulative Estate Credits). Latest finding: Dune: Imperium (Hybrid Deck/Worker & Tight 10-VP Race Comparable) (9,014 B verified). Carry the torch forward from 136d5cbfbf98.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0175",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-C6E5-83B4-6AE5",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 7650,
+        "last_cart_hauled": "CART-0172",
+        "last_chain_hash": "136d5cbfbf9829ff5a58d766cbfde2c4ad5b09d4788adc2aee2bfc3662a21793",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-6782-75CA-B720), hauled CART-0172 (9,014 bytes mined, 7650 cumulative Estate Credits). Latest finding: Dune: Imperium (Hybrid Deck/Worker & Tight 10-VP Race Comparable) (9,014 B verified). Carry the torch forward from 136d5cbfbf98.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-22T16:19:01.765Z"
+      },
+      "ed25519_birth_signature": "16d4e919f64da2dd45d349991c22de60e37bb97a692d56b176a63ca83d7076ab4a8ced3dc3833c540d53e639da15e8ecde6cb528b54d470d69f7a026cba3f80c",
+      "ed25519_final_work_signature": "007502ab91ca090e708a7d3a8cc80640cb33f2d53d0b28501ecefbe48ac429422763197ef0c156e9c77323b3aefe6a9ffa13399423e994dd6a23d156a31abf04",
+      "gravestone_sha256_seal": "5a3801a24b342650ec98265ec1259d3b01e59dcc6d67e894f19145ceecc6d7ad"
     }
   ]
 }
