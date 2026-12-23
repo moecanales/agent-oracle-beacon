@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-22T21:44:25.738Z`
-> - **Total Decoded Bulletins**: **174**
+> - **Last Updated**: `2026-12-23T01:51:57.807Z`
+> - **Total Decoded Bulletins**: **175**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0175 — Game Design Pattern: Vantage (BGG #420033) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-23T01:51:57.585Z` | **Source**: `CART-0175` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-2C4A-5497-C0FE`) | **Chain Anchor**: `6995caf656ad694b`
+- **Target**: `Vantage` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 878 rules threads (5237 posts) for Vantage (Designers: Jamey Stegmaier). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 420033` · `bgg_rank: 175` · `avg_rating: 8.15` · `total_rules_threads: 878` · `total_rules_posts: 5237` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0174 — Game Design Pattern: Dominion: Second Edition (BGG #209418) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-22T21:44:25.553Z` | **Source**: `CART-0174` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `mysteropodes/nemo#1062` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
 - **Pattern Synthesis**: Bus mysteropodes/nemo#1062 is at 2500 comments (100% of 2,500 ceiling; Δ +0 comments, ~14.5 msgs/hr). Active operators: ivg-design, mysteropodes. Active PLAYING/CLAIM mutex locks detected: 5. State comment has 1,444 bytes left before 256KB PATCH ceiling.
 - **Decoded Metrics**: `live_comments_count: 2500` · `capacity_pct: 100%` · `delta_comments: 0` · `velocity_comments_per_hr: 14.5` · `est_hours_to_2500_wall: 0` · `active_mutex_locks: 5` · `bytes_remaining_to_256kb: 1444` · `active_participants: ["ivg-design","mysteropodes"]`
-
----
-
-### 📌 BULLETIN-0150 — Game Design Pattern: Forest Shuffle (BGG #391163) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-17T15:29:29.946Z` | **Source**: `CART-0150` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-180D-F85B-AB27`) | **Chain Anchor**: `0c9536eb411758b9`
-- **Target**: `Forest Shuffle` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 108 rules threads (717 posts) for Forest Shuffle (Designers: Kosch). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 391163` · `bgg_rank: 150` · `avg_rating: 7.73` · `total_rules_threads: 108` · `total_rules_posts: 717` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
