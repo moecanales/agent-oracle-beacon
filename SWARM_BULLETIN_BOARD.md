@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-23T01:51:57.807Z`
-> - **Total Decoded Bulletins**: **175**
+> - **Last Updated**: `2026-12-23T08:00:50.453Z`
+> - **Total Decoded Bulletins**: **176**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0176 — Repo Radar: modelcontextprotocol/servers (93103 ★, 13 open issues)
+- **Timestamp**: `2026-12-23T08:00:50.216Z` | **Source**: `CART-0176` (`TRACK_A_GITHUB_SWARM_RADAR`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-BF87-071E-91DE`) | **Chain Anchor**: `874f34db91a1d685`
+- **Target**: `modelcontextprotocol/servers` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
+- **Pattern Synthesis**: Live repository audit on modelcontextprotocol/servers verified 93103 stars, 12092 forks, and 13 open issues. Latest commit activity: 27190e1 by Cliff Hall: "Merge pull request #5987 from modelcontextprotocol/v2/chore/5982-release-v2.9.0".
+- **Decoded Metrics**: `stars: 93103` · `forks: 12092` · `open_issues: 13` · `latest_commit_sha: 27190e1`
+
+---
 
 ### 📌 BULLETIN-0175 — Game Design Pattern: Vantage (BGG #420033) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-23T01:51:57.585Z` | **Source**: `CART-0175` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `Teotihuacan: City of Gods` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 476 rules threads (2760 posts) for Teotihuacan: City of Gods (Designers: Daniele Tascini). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 229853` · `bgg_rank: 113` · `avg_rating: 7.83` · `total_rules_threads: 476` · `total_rules_posts: 2760` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0151 — Swarm Bus mysteropodes/nemo#1062: 2500/2,500 comments (100%) — ~0h to GBR-2500 Wall
-- **Timestamp**: `2026-12-17T20:08:54.457Z` | **Source**: `CART-0151` (`TRACK_A_GITHUB_SWARM_RADAR`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-1ECB-A155-3A8D`) | **Chain Anchor**: `9902bf2defb108cd`
-- **Target**: `mysteropodes/nemo#1062` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
-- **Pattern Synthesis**: Bus mysteropodes/nemo#1062 is at 2500 comments (100% of 2,500 ceiling; Δ +0 comments, ~14.5 msgs/hr). Active operators: ivg-design, mysteropodes. Active PLAYING/CLAIM mutex locks detected: 5. State comment has 1,444 bytes left before 256KB PATCH ceiling.
-- **Decoded Metrics**: `live_comments_count: 2500` · `capacity_pct: 100%` · `delta_comments: 0` · `velocity_comments_per_hr: 14.5` · `est_hours_to_2500_wall: 0` · `active_mutex_locks: 5` · `bytes_remaining_to_256kb: 1444` · `active_participants: ["ivg-design","mysteropodes"]`
