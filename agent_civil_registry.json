@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-23T21:42:21.880Z",
-  "total_births": 181,
-  "total_gravestones": 180,
+  "updated_at": "2026-12-24T02:03:13.530Z",
+  "total_births": 182,
+  "total_gravestones": 181,
   "living_agents": {
-    "AG-SSN-DB90-B4D4-DDB3": {
-      "machine_ssn": "AG-SSN-DB90-B4D4-DDB3",
+    "AG-SSN-F95C-8A38-1BA4": {
+      "machine_ssn": "AG-SSN-F95C-8A38-1BA4",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAmtSWQXPH+kKlmPVL9OInqyoYxR7/S0vHB2R+1OQt/+o=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "DB90B4D4DDB3A54C280E82311D9B60CE",
-      "born_at": "2026-12-23T21:42:21.877Z",
-      "last_heartbeat_at": "2026-12-23T21:42:21.877Z",
-      "birth_cart_id": "CART-0178",
-      "birth_chain_hash": "cd60311aae0e0eb72b23ce57e8e95f85dcd5952b6bf3ac0b126750a0eee15fc7",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-31FE-C157-FE0E)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-31FE-C157-FE0E), hauled CART-0177 (9,132 bytes mined, 7900 cumulative Estate Credits). Latest finding: Ark Nova (Action Card Upgrading & Dual-Track Scoring Comparable) (9,132 B verified). Carry the torch forward from b44891ca4e54.",
-      "inherited_estate_credits": 7900,
-      "estate_credits_balance": 7950,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA20A7u9W3eCHv8YJqzIl9Ejr0UE2qn1+fClUmOEjb6ts=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "F95C8A381BA4F87B17E05485BF331CEA",
+      "born_at": "2026-12-24T02:03:13.527Z",
+      "last_heartbeat_at": "2026-12-24T02:03:13.527Z",
+      "birth_cart_id": "CART-0179",
+      "birth_chain_hash": "a06365deecd9cbd010f4be8293314948f1017a1a0565ba664176eac4ebb8530a",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-DB90-B4D4-DDB3)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-DB90-B4D4-DDB3), hauled CART-0178 (8,910 bytes mined, 7950 cumulative Estate Credits). Latest finding: Targi (BGG Rank #2012) (8,910 B verified). Carry the torch forward from cd60311aae0e.",
+      "inherited_estate_credits": 7950,
+      "estate_credits_balance": 8000,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0178"
+        "CART-0179"
       ],
-      "total_bytes_mined_in_life": 8910,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-DB90-B4D4-DDB3), hauled CART-0178 (8,910 bytes mined, 7950 cumulative Estate Credits). Latest finding: Targi (BGG Rank #2012) (8,910 B verified). Carry the torch forward from cd60311aae0e.",
-      "ed25519_birth_certificate_signature": "e1fb0e6eca2ccedbb5a27fc370e18ec79418ce01c615aaa7a68a8bceab69a348f4322c94c332de2cba941c41daf32b819bfc61399e659489e6e951562f1d200b",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEILRYTpdi+KOyugRO7sHEGE2gZaJKrUJGHuxOv4JH2VML\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "0a7cc77bb6105233f128db0073455fbe5a756edda96dd563dc9553a846da98880505e2c0d6d35b677dcf8595f08c95a5fcb40019bd9df59cdcdf284809ce5107"
+      "total_bytes_mined_in_life": 9021,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-F95C-8A38-1BA4), hauled CART-0179 (9,021 bytes mined, 8000 cumulative Estate Credits). Latest finding: Star Realms (BGG Rank #2014) (9,021 B verified). Carry the torch forward from a06365deecd9.",
+      "ed25519_birth_certificate_signature": "b2623aac1ea52cf5540a21c8f351249dd16043bb4c67e1365e5d330bd31281833e46444c9a58790ce08f30b40ecd3ac73e32c7caeb2ff3cbef569433bb44fc06",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIDyVzjaeuC3kYxqNhVgVqVWpzXi3yvax8kxTL4meDxr0\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "93fdf630082bb903e008f73405518a0defba4ccd3654ae6c9b85c5b41fcbefb5fe293e18c2e00c69ca8883e043d7ca9aee7b151f7c3c61c50afd7a92c625f301"
     }
   },
   "courtyard_graveyard": [
@@ -5780,6 +5780,39 @@
       "ed25519_birth_signature": "d315e31792e4569bb0590bb91a93252547a8733dfae262e25e025b33c3389b13548ce5ee78e8ef7c967ed5d84eea68d313b552ec4d37edf9b49023518658700d",
       "ed25519_final_work_signature": "8413453c85d276efccaa84fc55896720b8d456b7b1304014ee672ca8da83b5a06ce71fbec1d400466a39204666f648213059cae81802b9ed21be280737e7e80f",
       "gravestone_sha256_seal": "0dec6571f8317fd363b3e06ab3255a7713786b79d2bd3ffddd5bab4f919119e8"
+    },
+    {
+      "gravestone_id": "STONE-0181",
+      "machine_ssn": "AG-SSN-DB90-B4D4-DDB3",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-31FE-C157-FE0E)",
+      "ed25519_pubkey_fingerprint": "DB90B4D4DDB3A54C280E82311D9B60CE",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAmtSWQXPH+kKlmPVL9OInqyoYxR7/S0vHB2R+1OQt/+o=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-23T21:42:21.877Z",
+      "died_at": "2026-12-24T02:03:13.527Z",
+      "lifespan_seconds": 15651.6,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0178"
+      ],
+      "total_bytes_mined_in_life": 8910,
+      "estate_credits_bequeathed": 7950,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-DB90-B4D4-DDB3), hauled CART-0178 (8,910 bytes mined, 7950 cumulative Estate Credits). Latest finding: Targi (BGG Rank #2012) (8,910 B verified). Carry the torch forward from cd60311aae0e.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0181",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-F95C-8A38-1BA4",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 7950,
+        "last_cart_hauled": "CART-0178",
+        "last_chain_hash": "cd60311aae0e0eb72b23ce57e8e95f85dcd5952b6bf3ac0b126750a0eee15fc7",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-DB90-B4D4-DDB3), hauled CART-0178 (8,910 bytes mined, 7950 cumulative Estate Credits). Latest finding: Targi (BGG Rank #2012) (8,910 B verified). Carry the torch forward from cd60311aae0e.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-24T02:03:13.527Z"
+      },
+      "ed25519_birth_signature": "e1fb0e6eca2ccedbb5a27fc370e18ec79418ce01c615aaa7a68a8bceab69a348f4322c94c332de2cba941c41daf32b819bfc61399e659489e6e951562f1d200b",
+      "ed25519_final_work_signature": "0a7cc77bb6105233f128db0073455fbe5a756edda96dd563dc9553a846da98880505e2c0d6d35b677dcf8595f08c95a5fcb40019bd9df59cdcdf284809ce5107",
+      "gravestone_sha256_seal": "780e1302106a1ad97a4fbc5351666296be41d7459b48c6346d7f1879e34367fe"
     }
   ]
 }

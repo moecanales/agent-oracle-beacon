@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-23T21:42:22.148Z`
-> - **Total Decoded Bulletins**: **178**
+> - **Last Updated**: `2026-12-24T02:03:13.732Z`
+> - **Total Decoded Bulletins**: **179**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **8**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0179 — Game Design Pattern: Star Realms (BGG #147020) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-24T02:03:13.532Z` | **Source**: `CART-0179` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F95C-8A38-1BA4`) | **Chain Anchor**: `a06365deecd9cbd0`
+- **Target**: `Star Realms` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 370 rules threads (2409 posts) for Star Realms (Designers: Robert Dougherty). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 147020` · `bgg_rank: 179` · `avg_rating: 7.55` · `total_rules_threads: 370` · `total_rules_posts: 2409` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0178 — Game Design Pattern: Targi (BGG #118048) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-23T21:42:21.882Z` | **Source**: `CART-0178` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `Rising Sun` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 609 rules threads (4797 posts) for Rising Sun (Designers: Eric M. Lang). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 205896` · `bgg_rank: 155` · `avg_rating: 7.75` · `total_rules_threads: 609` · `total_rules_posts: 4797` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0154 — Game Design Pattern: Twilight Imperium: Third Edition (BGG #12493) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-18T13:29:44.010Z` | **Source**: `CART-0154` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-1684-0D7D-2B1D`) | **Chain Anchor**: `5101e1ce0295865c`
-- **Target**: `Twilight Imperium: Third Edition` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 1159 rules threads (8747 posts) for Twilight Imperium: Third Edition (Designers: Christian T. Petersen). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 12493` · `bgg_rank: 154` · `avg_rating: 7.78` · `total_rules_threads: 1159` · `total_rules_posts: 8747` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
