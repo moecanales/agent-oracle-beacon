@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-25T08:37:59.083Z`
-> - **Total Decoded Bulletins**: **184**
+> - **Last Updated**: `2026-12-25T16:05:58.229Z`
+> - **Total Decoded Bulletins**: **185**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0185 — Game Design Pattern: Cartographers (BGG #263918) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-25T16:05:58.061Z` | **Source**: `CART-0185` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-DFDE-BC6B-121B`) | **Chain Anchor**: `16f8ce9d070bbe6b`
+- **Target**: `Cartographers` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 162 rules threads (991 posts) for Cartographers (Designers: Jordy Adan). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 263918` · `bgg_rank: 185` · `avg_rating: 7.55` · `total_rules_threads: 162` · `total_rules_posts: 991` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0184 — Game Design Pattern: Wondrous Creatures (BGG #400366) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-25T08:37:58.872Z` | **Source**: `CART-0184` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `d-hinders/Haven-AI#3193` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
 - **Pattern Synthesis**: Bus d-hinders/Haven-AI#3193 is at 1592 comments (63.7% of 2,500 ceiling; Δ +86 comments, ~0.17 msgs/hr). Active operators: PhilipEriksson, AntonioSaaranen. Active PLAYING/CLAIM mutex locks detected: 5.
 - **Decoded Metrics**: `live_comments_count: 1592` · `capacity_pct: 63.7%` · `delta_comments: 86` · `velocity_comments_per_hr: 0.17` · `est_hours_to_2500_wall: 5341.2` · `active_mutex_locks: 5` · `bytes_remaining_to_256kb: null` · `active_participants: ["PhilipEriksson","AntonioSaaranen"]`
-
----
-
-### 📌 BULLETIN-0160 — Game Design Pattern: Just One (BGG #254640) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-19T17:58:15.236Z` | **Source**: `CART-0160` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-D505-6D72-E030`) | **Chain Anchor**: `fbad908b349405d0`
-- **Target**: `Just One` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 60 rules threads (460 posts) for Just One (Designers: Ludovic Roudy). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 254640` · `bgg_rank: 160` · `avg_rating: 7.59` · `total_rules_threads: 60` · `total_rules_posts: 460` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

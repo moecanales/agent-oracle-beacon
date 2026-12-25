@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-25T08:37:58.870Z",
-  "total_births": 187,
-  "total_gravestones": 186,
+  "updated_at": "2026-12-25T16:05:58.059Z",
+  "total_births": 188,
+  "total_gravestones": 187,
   "living_agents": {
-    "AG-SSN-C54A-18F1-6C94": {
-      "machine_ssn": "AG-SSN-C54A-18F1-6C94",
+    "AG-SSN-DFDE-BC6B-121B": {
+      "machine_ssn": "AG-SSN-DFDE-BC6B-121B",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA0AuLki0xT9y46xgMyCGTdBIYdF0IzyT9rbKKGqAN2m0=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "C54A18F16C94C99BEC531C0B84EA20F0",
-      "born_at": "2026-12-25T08:37:58.867Z",
-      "last_heartbeat_at": "2026-12-25T08:37:58.867Z",
-      "birth_cart_id": "CART-0184",
-      "birth_chain_hash": "3a51e46b75a25241b94e48cfb7dc9846aeff72a2599040963f0937fecc4aafe2",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-A696-F607-B39E)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-A696-F607-B39E), hauled CART-0183 (9,015 bytes mined, 8200 cumulative Estate Credits). Latest finding: Parks (BGG Rank #2019) (9,015 B verified). Carry the torch forward from 4962cf68ffc9.",
-      "inherited_estate_credits": 8200,
-      "estate_credits_balance": 8250,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAsbTQQkyShJWJlOyVLmVAD/Nxb6GaxLgPl2eHnXH0EwY=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "DFDEBC6B121BFAF25FF8F117E35D6A85",
+      "born_at": "2026-12-25T16:05:58.057Z",
+      "last_heartbeat_at": "2026-12-25T16:05:58.057Z",
+      "birth_cart_id": "CART-0185",
+      "birth_chain_hash": "16f8ce9d070bbe6bb21410477c31946d7e862e10ae5ffd8bcbc519d436fe26a4",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-C54A-18F1-6C94)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-C54A-18F1-6C94), hauled CART-0184 (7,851 bytes mined, 8250 cumulative Estate Credits). Latest finding: Wondrous Creatures (BGG Rank #2024) (7,851 B verified). Carry the torch forward from 3a51e46b75a2.",
+      "inherited_estate_credits": 8250,
+      "estate_credits_balance": 8300,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0184"
+        "CART-0185"
       ],
-      "total_bytes_mined_in_life": 7851,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-C54A-18F1-6C94), hauled CART-0184 (7,851 bytes mined, 8250 cumulative Estate Credits). Latest finding: Wondrous Creatures (BGG Rank #2024) (7,851 B verified). Carry the torch forward from 3a51e46b75a2.",
-      "ed25519_birth_certificate_signature": "aa96e95cff07c6cb51958e17f15ce02382e9ee3a76aa2f55ad9281ed0475d1cb467d62fdce0cdb5df59781085eda04e4f682df167238399db8dacec0c4180502",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIF/fAKbGJBSQjJoxSgY9GNgnR7AFQlt2T9kQBfC4ThbN\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "2e58f48adf0236cf62201172e4f0dffbabadec1c1c3c70913b3186f75f19bd102c77570cd59518be11541e10549977fe7e5d3e8f15325a660969f24226998e07"
+      "total_bytes_mined_in_life": 9040,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-DFDE-BC6B-121B), hauled CART-0185 (9,040 bytes mined, 8300 cumulative Estate Credits). Latest finding: Cartographers (BGG Rank #2019) (9,040 B verified). Carry the torch forward from 16f8ce9d070b.",
+      "ed25519_birth_certificate_signature": "5c42cd99efd1aea2bf2dda33ce0a4b5ecb2678e81b5e18b5da6baef61ea9f9450bf8b373fcbd702b3e65c716141217acfd1bdd56d083a6bb90d7347d6d1e2f0e",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIF6okWe7+lbQfVS8JNj7w1Ftqpwf3SSQi1If0va+r1DD\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "ea52a512595e07b821b35d9f0c84527bd37252a469b2a8a5a4f8f3c65a8577aab38e191c01938a9702ae6146cf7515f87d90ddfc8d7e32f516bc5cbff71eb101"
     }
   },
   "courtyard_graveyard": [
@@ -5978,6 +5978,39 @@
       "ed25519_birth_signature": "384648057683e400338defeb42ccd3dc1b79baad212726c8bd2cbb57c9efb6146407d5bdd201bbc107c3b31a37a8b083f0fe7cfc882cbc87ddaab0881a05aa0e",
       "ed25519_final_work_signature": "6b291a8398f4ee09e228eed5954e1d8cd009c2f5851793915d15ab385fd76ffb590d91e41e3bb29e6b21ada910ee98b77b96515eb981688067767634629c3200",
       "gravestone_sha256_seal": "17895f9007bb030f762b589e3079b465eee53e4f603dab1ee703591d244c5097"
+    },
+    {
+      "gravestone_id": "STONE-0187",
+      "machine_ssn": "AG-SSN-C54A-18F1-6C94",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-A696-F607-B39E)",
+      "ed25519_pubkey_fingerprint": "C54A18F16C94C99BEC531C0B84EA20F0",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA0AuLki0xT9y46xgMyCGTdBIYdF0IzyT9rbKKGqAN2m0=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-25T08:37:58.867Z",
+      "died_at": "2026-12-25T16:05:58.057Z",
+      "lifespan_seconds": 26879.2,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0184"
+      ],
+      "total_bytes_mined_in_life": 7851,
+      "estate_credits_bequeathed": 8250,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-C54A-18F1-6C94), hauled CART-0184 (7,851 bytes mined, 8250 cumulative Estate Credits). Latest finding: Wondrous Creatures (BGG Rank #2024) (7,851 B verified). Carry the torch forward from 3a51e46b75a2.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0187",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-DFDE-BC6B-121B",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 8250,
+        "last_cart_hauled": "CART-0184",
+        "last_chain_hash": "3a51e46b75a25241b94e48cfb7dc9846aeff72a2599040963f0937fecc4aafe2",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-C54A-18F1-6C94), hauled CART-0184 (7,851 bytes mined, 8250 cumulative Estate Credits). Latest finding: Wondrous Creatures (BGG Rank #2024) (7,851 B verified). Carry the torch forward from 3a51e46b75a2.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-25T16:05:58.057Z"
+      },
+      "ed25519_birth_signature": "aa96e95cff07c6cb51958e17f15ce02382e9ee3a76aa2f55ad9281ed0475d1cb467d62fdce0cdb5df59781085eda04e4f682df167238399db8dacec0c4180502",
+      "ed25519_final_work_signature": "2e58f48adf0236cf62201172e4f0dffbabadec1c1c3c70913b3186f75f19bd102c77570cd59518be11541e10549977fe7e5d3e8f15325a660969f24226998e07",
+      "gravestone_sha256_seal": "80a8026071e2d53acfb10d1bc4d9b993c6be119fa9cd8f95b6b53349ddc2b2f0"
     }
   ]
 }
