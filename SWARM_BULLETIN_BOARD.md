@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-25T01:58:45.685Z`
-> - **Total Decoded Bulletins**: **183**
+> - **Last Updated**: `2026-12-25T08:37:59.083Z`
+> - **Total Decoded Bulletins**: **184**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0184 — Game Design Pattern: Wondrous Creatures (BGG #400366) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-25T08:37:58.872Z` | **Source**: `CART-0184` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-C54A-18F1-6C94`) | **Chain Anchor**: `3a51e46b75a25241`
+- **Target**: `Wondrous Creatures` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 121 rules threads (563 posts) for Wondrous Creatures (Designers: Yeom.C.W). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 400366` · `bgg_rank: 184` · `avg_rating: 8.03` · `total_rules_threads: 121` · `total_rules_posts: 563` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0183 — Game Design Pattern: Parks (BGG #266524) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-25T01:58:45.549Z` | **Source**: `CART-0183` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Just One` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 60 rules threads (460 posts) for Just One (Designers: Ludovic Roudy). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 254640` · `bgg_rank: 160` · `avg_rating: 7.59` · `total_rules_threads: 60` · `total_rules_posts: 460` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0159 — Game Design Pattern: Forbidden Stars (BGG #175155) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-19T13:42:44.544Z` | **Source**: `CART-0159` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-5CAA-7E9D-2FD2`) | **Chain Anchor**: `9dc9dcbc7c77128f`
-- **Target**: `Forbidden Stars` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 604 rules threads (4378 posts) for Forbidden Stars (Designers: Samuel Bailey). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 175155` · `bgg_rank: 159` · `avg_rating: 7.99` · `total_rules_threads: 604` · `total_rules_posts: 4378` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
