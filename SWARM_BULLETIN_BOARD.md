@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-24T21:44:38.771Z`
-> - **Total Decoded Bulletins**: **182**
+> - **Last Updated**: `2026-12-25T01:58:45.685Z`
+> - **Total Decoded Bulletins**: **183**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **193**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0183 — Game Design Pattern: Parks (BGG #266524) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-25T01:58:45.549Z` | **Source**: `CART-0183` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-A696-F607-B39E`) | **Chain Anchor**: `4962cf68ffc9bc9d`
+- **Target**: `Parks` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 300 rules threads (1508 posts) for Parks (Designers: Henry Audubon). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 266524` · `bgg_rank: 183` · `avg_rating: 7.61` · `total_rules_threads: 300` · `total_rules_posts: 1508` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0182 — Game Design Pattern: Wingspan (BGG #266192) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-24T21:44:38.604Z` | **Source**: `CART-0182` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -241,12 +250,3 @@
 - **Target**: `Forbidden Stars` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 604 rules threads (4378 posts) for Forbidden Stars (Designers: Samuel Bailey). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 175155` · `bgg_rank: 159` · `avg_rating: 7.99` · `total_rules_threads: 604` · `total_rules_posts: 4378` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0158 — Game Design Pattern: Yokohama (BGG #196340) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-19T07:12:29.913Z` | **Source**: `CART-0158` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-256A-85E3-9813`) | **Chain Anchor**: `1e5e5757e18dfd7b`
-- **Target**: `Yokohama` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 161 rules threads (984 posts) for Yokohama (Designers: Hisashi Hayashi). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 196340` · `bgg_rank: 158` · `avg_rating: 7.78` · `total_rules_threads: 161` · `total_rules_posts: 984` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
