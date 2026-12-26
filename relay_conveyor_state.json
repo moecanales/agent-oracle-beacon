@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-25T21:45:00.078Z",
+  "updated_at": "2026-12-26T01:55:08.722Z",
   "total_carts": 518,
-  "cursor_index": 186,
-  "last_chain_hash": "29c105fe2553205c632e82b30ae8fb55c9ed80099f795d877bd7a9a88f350e6c",
-  "total_bytes_mined": 4255423,
+  "cursor_index": 187,
+  "last_chain_hash": "ea303c0223451fc68b2edbc07fcd5bbf4c63d6d15a38824ae7a3c4659c8cfd77",
+  "total_bytes_mined": 4264456,
   "shift_log": [
     {
       "shift_number": 1,
@@ -2236,6 +2236,18 @@
       "bytes_harvested": 415,
       "prev_chain_hash": "16f8ce9d070bbe6b",
       "chain_hash": "29c105fe2553205c"
+    },
+    {
+      "shift_number": 187,
+      "cart_id": "CART-0187",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Mage Knight Board Game (Multi-Use Card & Tile Exploration Comparable)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-4D32-F730-C42D",
+      "timestamp": "2026-12-26T01:55:08.722Z",
+      "bytes_harvested": 9033,
+      "prev_chain_hash": "29c105fe2553205c",
+      "chain_hash": "ea303c0223451fc6"
     }
   ],
   "carts": [
