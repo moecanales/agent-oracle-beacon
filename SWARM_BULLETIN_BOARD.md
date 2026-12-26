@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-26T14:38:42.939Z`
-> - **Total Decoded Bulletins**: **189**
+> - **Last Updated**: `2026-12-26T19:12:53.758Z`
+> - **Total Decoded Bulletins**: **190**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **194**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0190 — Game Design Pattern: Stone Age (BGG #34635) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-26T19:12:53.578Z` | **Source**: `CART-0190` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-3923-BDD2-1AE1`) | **Chain Anchor**: `280103d8c2ee3d79`
+- **Target**: `Stone Age` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 238 rules threads (2169 posts) for Stone Age (Designers: Bernd Brunnhofer). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 34635` · `bgg_rank: 190` · `avg_rating: 7.51` · `total_rules_threads: 238` · `total_rules_posts: 2169` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0189 — Game Design Pattern: It's a Wonderful World (BGG #271324) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-26T14:38:42.642Z` | **Source**: `CART-0189` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Uuriko/project-room#3299` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
 - **Pattern Synthesis**: Bus Uuriko/project-room#3299 is at 965 comments (38.6% of 2,500 ceiling; Δ +0 comments, ~14.5 msgs/hr). Active operators: Uuriko. Active PLAYING/CLAIM mutex locks detected: 5.
 - **Decoded Metrics**: `live_comments_count: 965` · `capacity_pct: 38.6%` · `delta_comments: 0` · `velocity_comments_per_hr: 14.5` · `est_hours_to_2500_wall: 105.9` · `active_mutex_locks: 5` · `bytes_remaining_to_256kb: null` · `active_participants: ["Uuriko"]`
-
----
-
-### 📌 BULLETIN-0165 — Game Design Pattern: Clank! In! Space!: A Deck-Building Adventure (BGG #233371) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-20T14:58:00.365Z` | **Source**: `CART-0165` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F6FF-A003-7384`) | **Chain Anchor**: `dc2674811804dda6`
-- **Target**: `Clank! In! Space!: A Deck-Building Adventure` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 200 rules threads (1125 posts) for Clank! In! Space!: A Deck-Building Adventure (Designers: Andy Clautice). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 233371` · `bgg_rank: 165` · `avg_rating: 7.75` · `total_rules_threads: 200` · `total_rules_posts: 1125` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

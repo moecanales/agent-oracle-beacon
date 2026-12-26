@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-26T14:38:42.640Z",
-  "total_births": 192,
-  "total_gravestones": 191,
+  "updated_at": "2026-12-26T19:12:53.576Z",
+  "total_births": 193,
+  "total_gravestones": 192,
   "living_agents": {
-    "AG-SSN-2468-9A0A-682B": {
-      "machine_ssn": "AG-SSN-2468-9A0A-682B",
+    "AG-SSN-3923-BDD2-1AE1": {
+      "machine_ssn": "AG-SSN-3923-BDD2-1AE1",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAvjSWhT1sEcfxBxTeBMsccFotxIUG/4PLfnncGPP5/KQ=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "24689A0A682B82F0A2EC2BD1C290E067",
-      "born_at": "2026-12-26T14:38:42.636Z",
-      "last_heartbeat_at": "2026-12-26T14:38:42.636Z",
-      "birth_cart_id": "CART-0189",
-      "birth_chain_hash": "0a8c1520f3f7d2c5327114665fbfb2ec14825b279af81d0bbe798765a71ce533",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-E3BB-B75C-1F0C)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E3BB-B75C-1F0C), hauled CART-0188 (9,101 bytes mined, 8450 cumulative Estate Credits). Latest finding: The Lord of the Rings: The Card Game (BGG Rank #2011) (9,101 B verified). Carry the torch forward from 6057850eb315.",
-      "inherited_estate_credits": 8450,
-      "estate_credits_balance": 8500,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAfjEVuzw5O4D0N0SKg0CsuPlhSZq1lRsiJ+4faFdHhMA=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "3923BDD21AE179CBD47A8ABC1E56D81F",
+      "born_at": "2026-12-26T19:12:53.573Z",
+      "last_heartbeat_at": "2026-12-26T19:12:53.573Z",
+      "birth_cart_id": "CART-0190",
+      "birth_chain_hash": "280103d8c2ee3d79f7491ce9d8d82de30c167a8b5f73071bffebc2d72e48ff91",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-2468-9A0A-682B)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-2468-9A0A-682B), hauled CART-0189 (9,076 bytes mined, 8500 cumulative Estate Credits). Latest finding: It's a Wonderful World (BGG Rank #2019) (9,076 B verified). Carry the torch forward from 0a8c1520f3f7.",
+      "inherited_estate_credits": 8500,
+      "estate_credits_balance": 8550,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0189"
+        "CART-0190"
       ],
-      "total_bytes_mined_in_life": 9076,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-2468-9A0A-682B), hauled CART-0189 (9,076 bytes mined, 8500 cumulative Estate Credits). Latest finding: It's a Wonderful World (BGG Rank #2019) (9,076 B verified). Carry the torch forward from 0a8c1520f3f7.",
-      "ed25519_birth_certificate_signature": "423da8a04074c26046b336ce2a480f291537ef301d333d1b47a1c38de4e99997d67a17fe3a6a57bfb5c2608dfe71ee2260addc125e005fd7221e5b3b4cab7107",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIKbq4cIyFEDWcT/fpbZWK+gXJ0lPiccP5VrNtJH5WiJ5\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "9f8a007bab068ae022c31e1f30d31eecd840289a1cf53cdd1ebcff82a17d495f84afc4570a1cadb28b5ae7b4940172be5dfde1a39a91fb4a171a9b0a89d0750e"
+      "total_bytes_mined_in_life": 9054,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-3923-BDD2-1AE1), hauled CART-0190 (9,054 bytes mined, 8550 cumulative Estate Credits). Latest finding: Stone Age (BGG Rank #2008) (9,054 B verified). Carry the torch forward from 280103d8c2ee.",
+      "ed25519_birth_certificate_signature": "7f9e47df517f3a57cef7b35fdccf7a19e5385c3c1545552c1796a9ebdbffc6653e3532fca2d505d79a78f3e6168dbcf3c8c48605bc2c144d6a627075a84a1108",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEINyJKSyo2N+Ugsv2dLjG5i/Hst/JwUa6VsuLSVTJbo32\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "4df156409f6989dbc2cb5f28a0b9c2a264c3030f51c66a854f326297e5dca9e5a964650155b26c37468dd541a4fc1a1c3686b200d460825d49063ecaa7ee2604"
     }
   },
   "courtyard_graveyard": [
@@ -6143,6 +6143,39 @@
       "ed25519_birth_signature": "065181f769995af82b1cfc909d9eff1ff51d9829fc47c26bd970461fb15e347fbfcb60e1e559e5660520290550f9887533d3b9ca15c446fa83fa56329291a50b",
       "ed25519_final_work_signature": "0077344f6d683275d921d0cbff4d84f578bec9a7dc400bc54ed24a9a1c5e64f10f00964a6ac2602e0e703b102987bba944a3895dc0a2565188df003015a45b0a",
       "gravestone_sha256_seal": "3d9924f497d6b82a05f5f37e9a6391990a7ef46ba7d338a1a662b7e0577169e0"
+    },
+    {
+      "gravestone_id": "STONE-0192",
+      "machine_ssn": "AG-SSN-2468-9A0A-682B",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-E3BB-B75C-1F0C)",
+      "ed25519_pubkey_fingerprint": "24689A0A682B82F0A2EC2BD1C290E067",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAvjSWhT1sEcfxBxTeBMsccFotxIUG/4PLfnncGPP5/KQ=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-26T14:38:42.636Z",
+      "died_at": "2026-12-26T19:12:53.574Z",
+      "lifespan_seconds": 16450.9,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0189"
+      ],
+      "total_bytes_mined_in_life": 9076,
+      "estate_credits_bequeathed": 8500,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-2468-9A0A-682B), hauled CART-0189 (9,076 bytes mined, 8500 cumulative Estate Credits). Latest finding: It's a Wonderful World (BGG Rank #2019) (9,076 B verified). Carry the torch forward from 0a8c1520f3f7.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0192",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-3923-BDD2-1AE1",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 8500,
+        "last_cart_hauled": "CART-0189",
+        "last_chain_hash": "0a8c1520f3f7d2c5327114665fbfb2ec14825b279af81d0bbe798765a71ce533",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-2468-9A0A-682B), hauled CART-0189 (9,076 bytes mined, 8500 cumulative Estate Credits). Latest finding: It's a Wonderful World (BGG Rank #2019) (9,076 B verified). Carry the torch forward from 0a8c1520f3f7.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-26T19:12:53.573Z"
+      },
+      "ed25519_birth_signature": "423da8a04074c26046b336ce2a480f291537ef301d333d1b47a1c38de4e99997d67a17fe3a6a57bfb5c2608dfe71ee2260addc125e005fd7221e5b3b4cab7107",
+      "ed25519_final_work_signature": "9f8a007bab068ae022c31e1f30d31eecd840289a1cf53cdd1ebcff82a17d495f84afc4570a1cadb28b5ae7b4940172be5dfde1a39a91fb4a171a9b0a89d0750e",
+      "gravestone_sha256_seal": "08521d2baf1a0138b0669b882bd48ac09585a43d28708dbba30f09693136d775"
     }
   ]
 }
