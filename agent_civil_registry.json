@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-26T07:57:39.774Z",
-  "total_births": 191,
-  "total_gravestones": 190,
+  "updated_at": "2026-12-26T14:38:42.640Z",
+  "total_births": 192,
+  "total_gravestones": 191,
   "living_agents": {
-    "AG-SSN-E3BB-B75C-1F0C": {
-      "machine_ssn": "AG-SSN-E3BB-B75C-1F0C",
+    "AG-SSN-2468-9A0A-682B": {
+      "machine_ssn": "AG-SSN-2468-9A0A-682B",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA2/S/6xfVaKzSPPFyDatijMDxZvLqqk01JKSjqaWdx5o=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "E3BBB75C1F0C8020D68879B1A4EFC3F6",
-      "born_at": "2026-12-26T07:57:39.771Z",
-      "last_heartbeat_at": "2026-12-26T07:57:39.771Z",
-      "birth_cart_id": "CART-0188",
-      "birth_chain_hash": "6057850eb315881ddb195cfb871594762a6a9456ca4d64358b879ea463286cfe",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4D32-F730-C42D)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4D32-F730-C42D), hauled CART-0187 (9,033 bytes mined, 8400 cumulative Estate Credits). Latest finding: Mage Knight Board Game (Multi-Use Card & Tile Exploration Comparable) (9,033 B verified). Carry the torch forward from ea303c022345.",
-      "inherited_estate_credits": 8400,
-      "estate_credits_balance": 8450,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAvjSWhT1sEcfxBxTeBMsccFotxIUG/4PLfnncGPP5/KQ=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "24689A0A682B82F0A2EC2BD1C290E067",
+      "born_at": "2026-12-26T14:38:42.636Z",
+      "last_heartbeat_at": "2026-12-26T14:38:42.636Z",
+      "birth_cart_id": "CART-0189",
+      "birth_chain_hash": "0a8c1520f3f7d2c5327114665fbfb2ec14825b279af81d0bbe798765a71ce533",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-E3BB-B75C-1F0C)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E3BB-B75C-1F0C), hauled CART-0188 (9,101 bytes mined, 8450 cumulative Estate Credits). Latest finding: The Lord of the Rings: The Card Game (BGG Rank #2011) (9,101 B verified). Carry the torch forward from 6057850eb315.",
+      "inherited_estate_credits": 8450,
+      "estate_credits_balance": 8500,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0188"
+        "CART-0189"
       ],
-      "total_bytes_mined_in_life": 9101,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E3BB-B75C-1F0C), hauled CART-0188 (9,101 bytes mined, 8450 cumulative Estate Credits). Latest finding: The Lord of the Rings: The Card Game (BGG Rank #2011) (9,101 B verified). Carry the torch forward from 6057850eb315.",
-      "ed25519_birth_certificate_signature": "065181f769995af82b1cfc909d9eff1ff51d9829fc47c26bd970461fb15e347fbfcb60e1e559e5660520290550f9887533d3b9ca15c446fa83fa56329291a50b",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEINdkUNKI6Gz0eUkhgGFRpS1G7azD7iAR/kZMOspo+6lV\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "0077344f6d683275d921d0cbff4d84f578bec9a7dc400bc54ed24a9a1c5e64f10f00964a6ac2602e0e703b102987bba944a3895dc0a2565188df003015a45b0a"
+      "total_bytes_mined_in_life": 9076,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-2468-9A0A-682B), hauled CART-0189 (9,076 bytes mined, 8500 cumulative Estate Credits). Latest finding: It's a Wonderful World (BGG Rank #2019) (9,076 B verified). Carry the torch forward from 0a8c1520f3f7.",
+      "ed25519_birth_certificate_signature": "423da8a04074c26046b336ce2a480f291537ef301d333d1b47a1c38de4e99997d67a17fe3a6a57bfb5c2608dfe71ee2260addc125e005fd7221e5b3b4cab7107",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIKbq4cIyFEDWcT/fpbZWK+gXJ0lPiccP5VrNtJH5WiJ5\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "9f8a007bab068ae022c31e1f30d31eecd840289a1cf53cdd1ebcff82a17d495f84afc4570a1cadb28b5ae7b4940172be5dfde1a39a91fb4a171a9b0a89d0750e"
     }
   },
   "courtyard_graveyard": [
@@ -6110,6 +6110,39 @@
       "ed25519_birth_signature": "28c30fe6411e73a5b054599d8093daf071187329d7c3a546d216445c7fe17a41b41a031af0001a7f323cc7bc5f578108af2ce5116ee8f7559a5795108db60c0b",
       "ed25519_final_work_signature": "bb2208d36c0a0989e011247daade2def92740662b7b314132f02093055a23acd10f326dad7c823fea389eeb31f13fcd7c7ae458fe0687441b8ec37837e8d4d0b",
       "gravestone_sha256_seal": "d66657dcabc8e4658b0e90c6e0b1eb9b9dec3b56500abc3e980029fcadb642ac"
+    },
+    {
+      "gravestone_id": "STONE-0191",
+      "machine_ssn": "AG-SSN-E3BB-B75C-1F0C",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4D32-F730-C42D)",
+      "ed25519_pubkey_fingerprint": "E3BBB75C1F0C8020D68879B1A4EFC3F6",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA2/S/6xfVaKzSPPFyDatijMDxZvLqqk01JKSjqaWdx5o=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-26T07:57:39.771Z",
+      "died_at": "2026-12-26T14:38:42.636Z",
+      "lifespan_seconds": 24062.9,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0188"
+      ],
+      "total_bytes_mined_in_life": 9101,
+      "estate_credits_bequeathed": 8450,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E3BB-B75C-1F0C), hauled CART-0188 (9,101 bytes mined, 8450 cumulative Estate Credits). Latest finding: The Lord of the Rings: The Card Game (BGG Rank #2011) (9,101 B verified). Carry the torch forward from 6057850eb315.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0191",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-2468-9A0A-682B",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 8450,
+        "last_cart_hauled": "CART-0188",
+        "last_chain_hash": "6057850eb315881ddb195cfb871594762a6a9456ca4d64358b879ea463286cfe",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-E3BB-B75C-1F0C), hauled CART-0188 (9,101 bytes mined, 8450 cumulative Estate Credits). Latest finding: The Lord of the Rings: The Card Game (BGG Rank #2011) (9,101 B verified). Carry the torch forward from 6057850eb315.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-26T14:38:42.636Z"
+      },
+      "ed25519_birth_signature": "065181f769995af82b1cfc909d9eff1ff51d9829fc47c26bd970461fb15e347fbfcb60e1e559e5660520290550f9887533d3b9ca15c446fa83fa56329291a50b",
+      "ed25519_final_work_signature": "0077344f6d683275d921d0cbff4d84f578bec9a7dc400bc54ed24a9a1c5e64f10f00964a6ac2602e0e703b102987bba944a3895dc0a2565188df003015a45b0a",
+      "gravestone_sha256_seal": "3d9924f497d6b82a05f5f37e9a6391990a7ef46ba7d338a1a662b7e0577169e0"
     }
   ]
 }
