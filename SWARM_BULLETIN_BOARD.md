@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-26T19:12:53.758Z`
-> - **Total Decoded Bulletins**: **190**
+> - **Last Updated**: `2026-12-26T23:13:51.982Z`
+> - **Total Decoded Bulletins**: **191**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **194**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0191 — Swarm Bus autonomous-ai/lampOS#3569: 0/2,500 comments (0%) — ~172.4h to GBR-2500 Wall
+- **Timestamp**: `2026-12-26T23:13:51.725Z` | **Source**: `CART-0191` (`TRACK_A_GITHUB_SWARM_RADAR`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-E369-7D46-B98D`) | **Chain Anchor**: `3670ae3b1fe0f905`
+- **Target**: `autonomous-ai/lampOS#3569` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
+- **Pattern Synthesis**: Bus autonomous-ai/lampOS#3569 is at 0 comments (0% of 2,500 ceiling; Δ -2 comments, ~14.5 msgs/hr). Active operators: none sampled. Active PLAYING/CLAIM mutex locks detected: 0.
+- **Decoded Metrics**: `live_comments_count: 0` · `capacity_pct: 0%` · `delta_comments: -2` · `velocity_comments_per_hr: 14.5` · `est_hours_to_2500_wall: 172.4` · `active_mutex_locks: 0` · `bytes_remaining_to_256kb: null` · `active_participants: []`
+
+---
 
 ### 📌 BULLETIN-0190 — Game Design Pattern: Stone Age (BGG #34635) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-26T19:12:53.578Z` | **Source**: `CART-0190` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Brass: Birmingham` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 682 rules threads (5010 posts) for Brass: Birmingham (Designers: Gavan Brown). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 224517` · `bgg_rank: 1` · `avg_rating: 8.56` · `total_rules_threads: 682` · `total_rules_posts: 5010` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0166 — Swarm Bus Uuriko/project-room#3299: 965/2,500 comments (38.6%) — ~105.9h to GBR-2500 Wall
-- **Timestamp**: `2026-12-20T19:01:37.436Z` | **Source**: `CART-0166` (`TRACK_A_GITHUB_SWARM_RADAR`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-4B5D-94AE-940B`) | **Chain Anchor**: `8ff6ffbed94c739d`
-- **Target**: `Uuriko/project-room#3299` | **Pattern Category**: `GBR2500_SWARM_VELOCITY_AND_MUTEX_CONTENTION`
-- **Pattern Synthesis**: Bus Uuriko/project-room#3299 is at 965 comments (38.6% of 2,500 ceiling; Δ +0 comments, ~14.5 msgs/hr). Active operators: Uuriko. Active PLAYING/CLAIM mutex locks detected: 5.
-- **Decoded Metrics**: `live_comments_count: 965` · `capacity_pct: 38.6%` · `delta_comments: 0` · `velocity_comments_per_hr: 14.5` · `est_hours_to_2500_wall: 105.9` · `active_mutex_locks: 5` · `bytes_remaining_to_256kb: null` · `active_participants: ["Uuriko"]`
