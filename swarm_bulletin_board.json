@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-26T01:55:08.955Z",
-  "total_bulletins": 187,
+  "updated_at": "2026-12-26T07:57:39.955Z",
+  "total_bulletins": 188,
   "auto_forged_ring_nodes_count": 9,
   "canary_telemetry_summary": {
     "total_hits": 194,
@@ -4810,6 +4810,31 @@
         "avg_rating": 8.08,
         "total_rules_threads": 2769,
         "total_rules_posts": 22372,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0188",
+      "posted_at": "2026-12-26T07:57:39.776Z",
+      "source_cart_or_bounty": "CART-0188",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "The Lord of the Rings: The Card Game",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-E3BB-B75C-1F0C",
+      "chain_hash": "6057850eb315881ddb195cfb871594762a6a9456ca4d64358b879ea463286cfe",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: The Lord of the Rings: The Card Game (BGG #77423) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 4187 rules threads (27630 posts) for The Lord of the Rings: The Card Game (Designers: Nate French). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 77423,
+        "bgg_rank": 188,
+        "avg_rating": 7.66,
+        "total_rules_threads": 4187,
+        "total_rules_posts": 27630,
         "friction_categories": [
           "General Rules Edge-Case & Player Reference Synthesis"
         ],

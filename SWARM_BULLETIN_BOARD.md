@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-26T01:55:08.955Z`
-> - **Total Decoded Bulletins**: **187**
+> - **Last Updated**: `2026-12-26T07:57:39.955Z`
+> - **Total Decoded Bulletins**: **188**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **194**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0188 — Game Design Pattern: The Lord of the Rings: The Card Game (BGG #77423) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-26T07:57:39.776Z` | **Source**: `CART-0188` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-E3BB-B75C-1F0C`) | **Chain Anchor**: `6057850eb315881d`
+- **Target**: `The Lord of the Rings: The Card Game` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 4187 rules threads (27630 posts) for The Lord of the Rings: The Card Game (Designers: Nate French). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 77423` · `bgg_rank: 188` · `avg_rating: 7.66` · `total_rules_threads: 4187` · `total_rules_posts: 27630` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0187 — Game Design Pattern: Mage Knight Board Game (BGG #96848) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-26T01:55:08.722Z` | **Source**: `CART-0187` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -241,12 +250,3 @@
 - **Target**: `Iberia` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 96 rules threads (737 posts) for Iberia (Designers: Jesús Torres Castro). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 198928` · `bgg_rank: 164` · `avg_rating: 7.87` · `total_rules_threads: 96` · `total_rules_posts: 737` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0163 — Game Design Pattern: Codenames (BGG #178900) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-20T02:50:00.590Z` | **Source**: `CART-0163` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-8A36-DAD9-0A76`) | **Chain Anchor**: `2eb9a48a90cda007`
-- **Target**: `Codenames` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 136 rules threads (2074 posts) for Codenames (Designers: Vlaada Chvátil). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 178900` · `bgg_rank: 163` · `avg_rating: 7.52` · `total_rules_threads: 136` · `total_rules_posts: 2074` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
