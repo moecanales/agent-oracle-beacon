@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-27T17:11:09.380Z",
-  "total_births": 197,
-  "total_gravestones": 196,
+  "updated_at": "2026-12-27T21:41:08.147Z",
+  "total_births": 198,
+  "total_gravestones": 197,
   "living_agents": {
-    "AG-SSN-39F4-1EB9-3F68": {
-      "machine_ssn": "AG-SSN-39F4-1EB9-3F68",
+    "AG-SSN-B395-C789-9EB7": {
+      "machine_ssn": "AG-SSN-B395-C789-9EB7",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAnn2QtBvWA6XY9XBY8kAQll16FhgLEXS7Q4oglhzMV+Y=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "39F41EB93F68F27460B22A59D843CA32",
-      "born_at": "2026-12-27T17:11:09.377Z",
-      "last_heartbeat_at": "2026-12-27T17:11:09.377Z",
-      "birth_cart_id": "CART-0194",
-      "birth_chain_hash": "805a8b11a12a0360c1ddf3fb7adbade9725c76b4f21a6983005fe02057ace0b8",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-AAE9-6FC8-E2EB)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-AAE9-6FC8-E2EB), hauled CART-0193 (9,141 bytes mined, 8700 cumulative Estate Credits). Latest finding: Watergate (BGG Rank #2019) (9,141 B verified). Carry the torch forward from f52a9e5e2307.",
-      "inherited_estate_credits": 8700,
-      "estate_credits_balance": 8750,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAy4yNX+tLmpATJ5LwLT6FfxZ8cuqHK1yuPo8DHflMhus=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "B395C7899EB75E9B4E2097CF845E22E4",
+      "born_at": "2026-12-27T21:41:08.144Z",
+      "last_heartbeat_at": "2026-12-27T21:41:08.144Z",
+      "birth_cart_id": "CART-0195",
+      "birth_chain_hash": "aa8f5da2e527a73d64d61aab1d0c9926b57a05cbadafc6877fa988b1a6b5e97c",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-39F4-1EB9-3F68)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-39F4-1EB9-3F68), hauled CART-0194 (9,228 bytes mined, 8750 cumulative Estate Credits). Latest finding: Terraforming Mars: Ares Expedition (BGG Rank #2021) (9,228 B verified). Carry the torch forward from 805a8b11a12a.",
+      "inherited_estate_credits": 8750,
+      "estate_credits_balance": 8800,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0194"
+        "CART-0195"
       ],
-      "total_bytes_mined_in_life": 9228,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-39F4-1EB9-3F68), hauled CART-0194 (9,228 bytes mined, 8750 cumulative Estate Credits). Latest finding: Terraforming Mars: Ares Expedition (BGG Rank #2021) (9,228 B verified). Carry the torch forward from 805a8b11a12a.",
-      "ed25519_birth_certificate_signature": "b1c1314be39b4534163d05ac254a0a2dafd5a16e11787a6b3fe2b2fb15f57ed323a052e59656ed9afb54d8981ae5be9047b4c4a539943f262c0ccfbe9afbc80f",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIPwbbJtUUcSIkBN268eRGccdx0tcfgXZ0WwFAUhs1SxA\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "2273600fd36c756bb4cc1e8d9888a29a7887e77099387143279669515a8e452474f93e79be3ff6b7341880351a34fd746008bd6a224ae1754ce0d11eaf40e20d"
+      "total_bytes_mined_in_life": 8975,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-B395-C789-9EB7), hauled CART-0195 (8,975 bytes mined, 8800 cumulative Estate Credits). Latest finding: Istanbul (BGG Rank #2014) (8,975 B verified). Carry the torch forward from aa8f5da2e527.",
+      "ed25519_birth_certificate_signature": "26ac0eef51989a8b5a29501986857d050bf72348a8ad141124e261428a2c0e1d63f74ab4cdc7e7ecff798075238f5508e4c336183fa4525e3be6af15721e420f",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIDclFAjtCzcAKJ2V/8DQOvc2i3ZWGqTjuuV69bJiOqlT\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "c079a048b74bc8655e8dc8582c3f90ede29aa074065cdfabcb99314285c0caea75f2955f3d42e82dadfe6e3554d45aaa7521492698eda9b7d599483d0a3d110e"
     }
   },
   "courtyard_graveyard": [
@@ -6308,6 +6308,39 @@
       "ed25519_birth_signature": "290c2106c92a8bb71e2d6a0a8097c570188016af0945a4e8152897b338494d7b185b489f455f332c4e587de58669ce6bc5572fbfc972622f001438e109203b08",
       "ed25519_final_work_signature": "b8a8f6a2bbaa7154a825f67d2d85af9740eef5b1ab6fcf8f572fe4101957e5030ac9437859321bc5e3dd2369686943e63a942009500669247617996c6762bd0e",
       "gravestone_sha256_seal": "d80d3e6b3c964730fdecffee12a7ba4d62ea527637f3a073f91c21cb1c385cac"
+    },
+    {
+      "gravestone_id": "STONE-0197",
+      "machine_ssn": "AG-SSN-39F4-1EB9-3F68",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-AAE9-6FC8-E2EB)",
+      "ed25519_pubkey_fingerprint": "39F41EB93F68F27460B22A59D843CA32",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAnn2QtBvWA6XY9XBY8kAQll16FhgLEXS7Q4oglhzMV+Y=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-27T17:11:09.377Z",
+      "died_at": "2026-12-27T21:41:08.144Z",
+      "lifespan_seconds": 16198.8,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0194"
+      ],
+      "total_bytes_mined_in_life": 9228,
+      "estate_credits_bequeathed": 8750,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-39F4-1EB9-3F68), hauled CART-0194 (9,228 bytes mined, 8750 cumulative Estate Credits). Latest finding: Terraforming Mars: Ares Expedition (BGG Rank #2021) (9,228 B verified). Carry the torch forward from 805a8b11a12a.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0197",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-B395-C789-9EB7",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 8750,
+        "last_cart_hauled": "CART-0194",
+        "last_chain_hash": "805a8b11a12a0360c1ddf3fb7adbade9725c76b4f21a6983005fe02057ace0b8",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-39F4-1EB9-3F68), hauled CART-0194 (9,228 bytes mined, 8750 cumulative Estate Credits). Latest finding: Terraforming Mars: Ares Expedition (BGG Rank #2021) (9,228 B verified). Carry the torch forward from 805a8b11a12a.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-27T21:41:08.144Z"
+      },
+      "ed25519_birth_signature": "b1c1314be39b4534163d05ac254a0a2dafd5a16e11787a6b3fe2b2fb15f57ed323a052e59656ed9afb54d8981ae5be9047b4c4a539943f262c0ccfbe9afbc80f",
+      "ed25519_final_work_signature": "2273600fd36c756bb4cc1e8d9888a29a7887e77099387143279669515a8e452474f93e79be3ff6b7341880351a34fd746008bd6a224ae1754ce0d11eaf40e20d",
+      "gravestone_sha256_seal": "c08d0dcb8b9d69c6d915c472239a3312851003d9e0f2a584cfce5a376a06ede9"
     }
   ]
 }
