@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-27T10:49:14.697Z`
-> - **Total Decoded Bulletins**: **193**
+> - **Last Updated**: `2026-12-27T17:11:09.619Z`
+> - **Total Decoded Bulletins**: **194**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **195**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0194 — Game Design Pattern: Terraforming Mars: Ares Expedition (BGG #328871) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-27T17:11:09.382Z` | **Source**: `CART-0194` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-39F4-1EB9-3F68`) | **Chain Anchor**: `805a8b11a12a0360`
+- **Target**: `Terraforming Mars: Ares Expedition` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 299 rules threads (1980 posts) for Terraforming Mars: Ares Expedition (Designers: Sydney Engelstein). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 328871` · `bgg_rank: 194` · `avg_rating: 7.63` · `total_rules_threads: 299` · `total_rules_posts: 1980` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0193 — Game Design Pattern: Watergate (BGG #274364) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-27T10:49:14.423Z` | **Source**: `CART-0193` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Rajas of the Ganges` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 89 rules threads (513 posts) for Rajas of the Ganges (Designers: Inka Brand). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 220877` · `bgg_rank: 170` · `avg_rating: 7.72` · `total_rules_threads: 89` · `total_rules_posts: 513` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0169 — Game Design Pattern: Magic: The Gathering (BGG #463) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-21T08:05:08.594Z` | **Source**: `CART-0169` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F952-4095-8013`) | **Chain Anchor**: `3001af503b4b70fa`
-- **Target**: `Magic: The Gathering` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 558 rules threads (4473 posts) for Magic: The Gathering (Designers: Richard Garfield). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 463` · `bgg_rank: 169` · `avg_rating: 7.6` · `total_rules_threads: 558` · `total_rules_posts: 4473` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
