@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-28T01:49:47.495Z",
+  "updated_at": "2026-12-28T09:00:36.862Z",
   "total_carts": 518,
-  "cursor_index": 196,
-  "last_chain_hash": "6cdae48ec62672fc5a06288e0e6b9c15701d73e73107ff57c5aeb645be346b96",
-  "total_bytes_mined": 4339307,
+  "cursor_index": 197,
+  "last_chain_hash": "45fcb9bff72a92b99c99c323d79cb2f7ab3c279eb7955cd2fa48cfdbf35d19b0",
+  "total_bytes_mined": 4348480,
   "shift_log": [
     {
       "shift_number": 1,
@@ -2356,6 +2356,18 @@
       "bytes_harvested": 10835,
       "prev_chain_hash": "aa8f5da2e527a73d",
       "chain_hash": "6cdae48ec62672fc"
+    },
+    {
+      "shift_number": 197,
+      "cart_id": "CART-0197",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "The Crew: The Quest for Planet Nine (Trick/Tile Cooperative Information Comparable)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-D071-5611-E1C5",
+      "timestamp": "2026-12-28T09:00:36.862Z",
+      "bytes_harvested": 9173,
+      "prev_chain_hash": "6cdae48ec62672fc",
+      "chain_hash": "45fcb9bff72a92b9"
     }
   ],
   "carts": [
