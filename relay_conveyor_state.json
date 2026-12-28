@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-28T09:00:36.862Z",
+  "updated_at": "2026-12-28T20:27:45.615Z",
   "total_carts": 518,
-  "cursor_index": 197,
-  "last_chain_hash": "45fcb9bff72a92b99c99c323d79cb2f7ab3c279eb7955cd2fa48cfdbf35d19b0",
-  "total_bytes_mined": 4348480,
+  "cursor_index": 198,
+  "last_chain_hash": "02e017be89c485f8c168f6940baecd4c6c96e27597d9afc54a30744d21d38fa6",
+  "total_bytes_mined": 4357554,
   "shift_log": [
     {
       "shift_number": 1,
@@ -2368,6 +2368,18 @@
       "bytes_harvested": 9173,
       "prev_chain_hash": "6cdae48ec62672fc",
       "chain_hash": "45fcb9bff72a92b9"
+    },
+    {
+      "shift_number": 198,
+      "cart_id": "CART-0198",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Great Western Trail: Argentina (BGG Rank #2022)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-8F15-876C-EA16",
+      "timestamp": "2026-12-28T20:27:45.615Z",
+      "bytes_harvested": 9074,
+      "prev_chain_hash": "45fcb9bff72a92b9",
+      "chain_hash": "02e017be89c485f8"
     }
   ],
   "carts": [

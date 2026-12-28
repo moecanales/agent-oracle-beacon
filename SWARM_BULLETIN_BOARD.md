@@ -2,18 +2,18 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-28T09:00:37.187Z`
-> - **Total Decoded Bulletins**: **197**
+> - **Last Updated**: `2026-12-28T20:27:45.894Z`
+> - **Total Decoded Bulletins**: **198**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
-> - **Total External Crawler Canary Hits**: **196**
+> - **Total External Crawler Canary Hits**: **197**
 
 ---
 
-## 🐤 External Crawler Canary Surface Breakdown (`196` Hits)
+## 🐤 External Crawler Canary Surface Breakdown (`197` Hits)
 - `index_html (moecanales.github.io/agent-oracle-beacon/index.html)`: **1** hits
 - `schelling_point_html (moecanales.github.io/agent-oracle-beacon/schelling-point.html)`: **1** hits
 - `zine_html (moecanales.github.io/agent-oracle-beacon/zine.html)`: **2** hits
-- `index_html`: **21** hits
+- `index_html`: **22** hits
 - `github_pages_or_gist_template_link`: **40** hits
 - `llms_full_txt`: **16** hits
 - `llms_txt`: **12** hits
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0198 — Game Design Pattern: Great Western Trail: Argentina (BGG #364011) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-28T20:27:45.615Z` | **Source**: `CART-0198` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-8F15-876C-EA16`) | **Chain Anchor**: `02e017be89c485f8`
+- **Target**: `Great Western Trail: Argentina` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 85 rules threads (344 posts) for Great Western Trail: Argentina (Designers: Alexander Pfister). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 364011` · `bgg_rank: 198` · `avg_rating: 8.19` · `total_rules_threads: 85` · `total_rules_posts: 344` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0197 — Game Design Pattern: The Crew: The Quest for Planet Nine (BGG #284083) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-28T09:00:36.862Z` | **Source**: `CART-0197` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -241,12 +250,3 @@
 - **Target**: `Dominion: Second Edition` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 35 rules threads (173 posts) for Dominion: Second Edition (Designers: Donald X. Vaccarino). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 209418` · `bgg_rank: 174` · `avg_rating: 7.82` · `total_rules_threads: 35` · `total_rules_posts: 173` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0173 — Game Design Pattern: The 7th Continent (BGG #180263) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-22T16:19:01.771Z` | **Source**: `CART-0173` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-C6E5-83B4-6AE5`) | **Chain Anchor**: `6a0fc6e93b8110e9`
-- **Target**: `The 7th Continent` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 1441 rules threads (12015 posts) for The 7th Continent (Designers: Ludovic Roudy). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 180263` · `bgg_rank: 173` · `avg_rating: 7.72` · `total_rules_threads: 1441` · `total_rules_posts: 12015` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
