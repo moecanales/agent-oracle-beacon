@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-27T21:41:08.149Z",
+  "updated_at": "2026-12-28T01:49:47.495Z",
   "total_carts": 518,
-  "cursor_index": 195,
-  "last_chain_hash": "aa8f5da2e527a73d64d61aab1d0c9926b57a05cbadafc6877fa988b1a6b5e97c",
-  "total_bytes_mined": 4328472,
+  "cursor_index": 196,
+  "last_chain_hash": "6cdae48ec62672fc5a06288e0e6b9c15701d73e73107ff57c5aeb645be346b96",
+  "total_bytes_mined": 4339307,
   "shift_log": [
     {
       "shift_number": 1,
@@ -2344,6 +2344,18 @@
       "bytes_harvested": 8975,
       "prev_chain_hash": "805a8b11a12a0360",
       "chain_hash": "aa8f5da2e527a73d"
+    },
+    {
+      "shift_number": 196,
+      "cart_id": "CART-0196",
+      "track": "TRACK_A_GITHUB_SWARM_RADAR",
+      "target_ref": "moecanales/agent-oracle-beacon",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-C74A-2464-35B2",
+      "timestamp": "2026-12-28T01:49:47.495Z",
+      "bytes_harvested": 10835,
+      "prev_chain_hash": "aa8f5da2e527a73d",
+      "chain_hash": "6cdae48ec62672fc"
     }
   ],
   "carts": [
