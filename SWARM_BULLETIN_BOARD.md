@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-28T20:27:45.894Z`
-> - **Total Decoded Bulletins**: **198**
+> - **Last Updated**: `2026-12-29T03:18:46.534Z`
+> - **Total Decoded Bulletins**: **199**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **197**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0199 — Game Design Pattern: Xia: Legends of a Drift System (BGG #82222) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-29T03:18:46.326Z` | **Source**: `CART-0199` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-28FA-BBE8-BDB0`) | **Chain Anchor**: `786df069b39f8495`
+- **Target**: `Xia: Legends of a Drift System` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 762 rules threads (5866 posts) for Xia: Legends of a Drift System (Designers: Cody Miller). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 82222` · `bgg_rank: 199` · `avg_rating: 7.85` · `total_rules_threads: 762` · `total_rules_posts: 5866` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0198 — Game Design Pattern: Great Western Trail: Argentina (BGG #364011) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-28T20:27:45.615Z` | **Source**: `CART-0198` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Vantage` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 878 rules threads (5237 posts) for Vantage (Designers: Jamey Stegmaier). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 420033` · `bgg_rank: 175` · `avg_rating: 8.15` · `total_rules_threads: 878` · `total_rules_posts: 5237` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0174 — Game Design Pattern: Dominion: Second Edition (BGG #209418) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-22T21:44:25.553Z` | **Source**: `CART-0174` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-0D63-3810-5C73`) | **Chain Anchor**: `a39c93ed855c2d58`
-- **Target**: `Dominion: Second Edition` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 35 rules threads (173 posts) for Dominion: Second Edition (Designers: Donald X. Vaccarino). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 209418` · `bgg_rank: 174` · `avg_rating: 7.82` · `total_rules_threads: 35` · `total_rules_posts: 173` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

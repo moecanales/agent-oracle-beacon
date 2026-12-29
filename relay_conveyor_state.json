@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-28T20:27:45.615Z",
+  "updated_at": "2026-12-29T03:18:46.326Z",
   "total_carts": 518,
-  "cursor_index": 198,
-  "last_chain_hash": "02e017be89c485f8c168f6940baecd4c6c96e27597d9afc54a30744d21d38fa6",
-  "total_bytes_mined": 4357554,
+  "cursor_index": 199,
+  "last_chain_hash": "786df069b39f84958e7dd6995c0cee67faeec21ac2d20159d0d08668df596d2a",
+  "total_bytes_mined": 4366647,
   "shift_log": [
     {
       "shift_number": 1,
@@ -2380,6 +2380,18 @@
       "bytes_harvested": 9074,
       "prev_chain_hash": "45fcb9bff72a92b9",
       "chain_hash": "02e017be89c485f8"
+    },
+    {
+      "shift_number": 199,
+      "cart_id": "CART-0199",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Xia: Legends of a Drift System (BGG Rank #2014)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-28FA-BBE8-BDB0",
+      "timestamp": "2026-12-29T03:18:46.326Z",
+      "bytes_harvested": 9093,
+      "prev_chain_hash": "02e017be89c485f8",
+      "chain_hash": "786df069b39f8495"
     }
   ],
   "carts": [
