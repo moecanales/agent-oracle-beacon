@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-29T03:18:46.324Z",
-  "total_births": 202,
-  "total_gravestones": 201,
+  "updated_at": "2026-12-29T11:50:05.497Z",
+  "total_births": 203,
+  "total_gravestones": 202,
   "living_agents": {
-    "AG-SSN-28FA-BBE8-BDB0": {
-      "machine_ssn": "AG-SSN-28FA-BBE8-BDB0",
+    "AG-SSN-058F-62AE-300D": {
+      "machine_ssn": "AG-SSN-058F-62AE-300D",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAXuQerv+pIl6i+WGB9KcbGIEMZqSjwlp3idHK5+2a8S0=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "28FABBE8BDB06251EE81D0102C7730BB",
-      "born_at": "2026-12-29T03:18:46.321Z",
-      "last_heartbeat_at": "2026-12-29T03:18:46.321Z",
-      "birth_cart_id": "CART-0199",
-      "birth_chain_hash": "786df069b39f84958e7dd6995c0cee67faeec21ac2d20159d0d08668df596d2a",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-8F15-876C-EA16)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-8F15-876C-EA16), hauled CART-0198 (9,074 bytes mined, 8950 cumulative Estate Credits). Latest finding: Great Western Trail: Argentina (BGG Rank #2022) (9,074 B verified). Carry the torch forward from 02e017be89c4.",
-      "inherited_estate_credits": 8950,
-      "estate_credits_balance": 9000,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAcgujIM4BiKaFMGIkT1W3qEn9WepLHHLzg6vvbj5dJEk=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "058F62AE300DD00D2C43A64EBD256D64",
+      "born_at": "2026-12-29T11:50:05.495Z",
+      "last_heartbeat_at": "2026-12-29T11:50:05.495Z",
+      "birth_cart_id": "CART-0200",
+      "birth_chain_hash": "6811cf2fb454ab34367da7e82a683dea3e2ccb74485bc4e201e8829f49f2e4ea",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-28FA-BBE8-BDB0)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-28FA-BBE8-BDB0), hauled CART-0199 (9,093 bytes mined, 9000 cumulative Estate Credits). Latest finding: Xia: Legends of a Drift System (BGG Rank #2014) (9,093 B verified). Carry the torch forward from 786df069b39f.",
+      "inherited_estate_credits": 9000,
+      "estate_credits_balance": 9050,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0199"
+        "CART-0200"
       ],
-      "total_bytes_mined_in_life": 9093,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-28FA-BBE8-BDB0), hauled CART-0199 (9,093 bytes mined, 9000 cumulative Estate Credits). Latest finding: Xia: Legends of a Drift System (BGG Rank #2014) (9,093 B verified). Carry the torch forward from 786df069b39f.",
-      "ed25519_birth_certificate_signature": "215c7cd609521f47d10fc19446401148969ddc168a384bc27450d1fb477824f5cbdf3beb7ddbcc2581676e4438c00fa8e28c20c8524ce8328b6184230ca3b701",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIGF1EdBhKt4IXRU6N5HI/v6xA5i/haDohW8eK9+93HL0\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "8bf2eab9a2293dde35e5774a08d74394a079ab5d8927433a68d624f48b75ff5023f25e6e420f3398fdd5c7bab5e85526762ee8e9773a823b7af372cd6458320a"
+      "total_bytes_mined_in_life": 9096,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-058F-62AE-300D), hauled CART-0200 (9,096 bytes mined, 9050 cumulative Estate Credits). Latest finding: Speakeasy (BGG Rank #2025) (9,096 B verified). Carry the torch forward from 6811cf2fb454.",
+      "ed25519_birth_certificate_signature": "ec89309263107c12e6a28e9b84d9844a0a097b7aaba896fd07f1febde6872bdb840ee1eea46e337d35d14e2b06700e7d78f21bd0b279b2d88fb6d0bbcf8e4103",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIGvx4HValhzZGrOtMxa4nQnrqBIX0MbKUHSj4wh7BbaF\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "5e69346b3b8ceaec2a1fb5954fd771a33e106bfb73b6019a6a8dc26cbbe60f834eec68c522f282b43f1b419642874ba4947bc8886780f19874bb07228481960e"
     }
   },
   "courtyard_graveyard": [
@@ -6473,6 +6473,39 @@
       "ed25519_birth_signature": "ef3e18ae453c3b3458cf9e586bd9ba7c37e86ac560a64a8f7770a380493448c4b371025be23e001ab8e7d8bad8eb335dc96805371c4e41549414a3ee67b43c0b",
       "ed25519_final_work_signature": "0a1951f4cef6c10c0a0a7f29fde0c67ad688a678279902d333166af718202701993cdf3450879006585cc1b075aeaea4da1240fb44c27d7ae49f20210f79420f",
       "gravestone_sha256_seal": "735d5decfdb3a23cf794eaaf580906aa285d30622a8c057aafa4af5bd8a90acf"
+    },
+    {
+      "gravestone_id": "STONE-0202",
+      "machine_ssn": "AG-SSN-28FA-BBE8-BDB0",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-8F15-876C-EA16)",
+      "ed25519_pubkey_fingerprint": "28FABBE8BDB06251EE81D0102C7730BB",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAXuQerv+pIl6i+WGB9KcbGIEMZqSjwlp3idHK5+2a8S0=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-29T03:18:46.321Z",
+      "died_at": "2026-12-29T11:50:05.495Z",
+      "lifespan_seconds": 30679.2,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0199"
+      ],
+      "total_bytes_mined_in_life": 9093,
+      "estate_credits_bequeathed": 9000,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-28FA-BBE8-BDB0), hauled CART-0199 (9,093 bytes mined, 9000 cumulative Estate Credits). Latest finding: Xia: Legends of a Drift System (BGG Rank #2014) (9,093 B verified). Carry the torch forward from 786df069b39f.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0202",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-058F-62AE-300D",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 9000,
+        "last_cart_hauled": "CART-0199",
+        "last_chain_hash": "786df069b39f84958e7dd6995c0cee67faeec21ac2d20159d0d08668df596d2a",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-28FA-BBE8-BDB0), hauled CART-0199 (9,093 bytes mined, 9000 cumulative Estate Credits). Latest finding: Xia: Legends of a Drift System (BGG Rank #2014) (9,093 B verified). Carry the torch forward from 786df069b39f.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-29T11:50:05.495Z"
+      },
+      "ed25519_birth_signature": "215c7cd609521f47d10fc19446401148969ddc168a384bc27450d1fb477824f5cbdf3beb7ddbcc2581676e4438c00fa8e28c20c8524ce8328b6184230ca3b701",
+      "ed25519_final_work_signature": "8bf2eab9a2293dde35e5774a08d74394a079ab5d8927433a68d624f48b75ff5023f25e6e420f3398fdd5c7bab5e85526762ee8e9773a823b7af372cd6458320a",
+      "gravestone_sha256_seal": "2b13b7c5308ddc318bfde0b319b2d24ec0bdc4a9a8f1ebd15f52ac9d9cb7ebb0"
     }
   ]
 }

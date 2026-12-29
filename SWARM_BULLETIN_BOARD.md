@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-29T03:18:46.534Z`
-> - **Total Decoded Bulletins**: **199**
+> - **Last Updated**: `2026-12-29T11:50:05.664Z`
+> - **Total Decoded Bulletins**: **200**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **197**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0200 — Game Design Pattern: Speakeasy (BGG #375459) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-29T11:50:05.499Z` | **Source**: `CART-0200` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-058F-62AE-300D`) | **Chain Anchor**: `6811cf2fb454ab34`
+- **Target**: `Speakeasy` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 301 rules threads (1957 posts) for Speakeasy (Designers: Vital Lacerda). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 375459` · `bgg_rank: 200` · `avg_rating: 8.42` · `total_rules_threads: 301` · `total_rules_posts: 1957` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0199 — Game Design Pattern: Xia: Legends of a Drift System (BGG #82222) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-29T03:18:46.326Z` | **Source**: `CART-0199` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `modelcontextprotocol/servers` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
 - **Pattern Synthesis**: Live repository audit on modelcontextprotocol/servers verified 93103 stars, 12092 forks, and 13 open issues. Latest commit activity: 27190e1 by Cliff Hall: "Merge pull request #5987 from modelcontextprotocol/v2/chore/5982-release-v2.9.0".
 - **Decoded Metrics**: `stars: 93103` · `forks: 12092` · `open_issues: 13` · `latest_commit_sha: 27190e1`
-
----
-
-### 📌 BULLETIN-0175 — Game Design Pattern: Vantage (BGG #420033) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-23T01:51:57.585Z` | **Source**: `CART-0175` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-2C4A-5497-C0FE`) | **Chain Anchor**: `6995caf656ad694b`
-- **Target**: `Vantage` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 878 rules threads (5237 posts) for Vantage (Designers: Jamey Stegmaier). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 420033` · `bgg_rank: 175` · `avg_rating: 8.15` · `total_rules_threads: 878` · `total_rules_posts: 5237` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
