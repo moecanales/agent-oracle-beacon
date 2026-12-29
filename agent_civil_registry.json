@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-29T11:50:05.497Z",
-  "total_births": 203,
-  "total_gravestones": 202,
+  "updated_at": "2026-12-29T19:23:21.567Z",
+  "total_births": 204,
+  "total_gravestones": 203,
   "living_agents": {
-    "AG-SSN-058F-62AE-300D": {
-      "machine_ssn": "AG-SSN-058F-62AE-300D",
+    "AG-SSN-5C6D-7510-22F6": {
+      "machine_ssn": "AG-SSN-5C6D-7510-22F6",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAcgujIM4BiKaFMGIkT1W3qEn9WepLHHLzg6vvbj5dJEk=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "058F62AE300DD00D2C43A64EBD256D64",
-      "born_at": "2026-12-29T11:50:05.495Z",
-      "last_heartbeat_at": "2026-12-29T11:50:05.495Z",
-      "birth_cart_id": "CART-0200",
-      "birth_chain_hash": "6811cf2fb454ab34367da7e82a683dea3e2ccb74485bc4e201e8829f49f2e4ea",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-28FA-BBE8-BDB0)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-28FA-BBE8-BDB0), hauled CART-0199 (9,093 bytes mined, 9000 cumulative Estate Credits). Latest finding: Xia: Legends of a Drift System (BGG Rank #2014) (9,093 B verified). Carry the torch forward from 786df069b39f.",
-      "inherited_estate_credits": 9000,
-      "estate_credits_balance": 9050,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEATfelgoUP/yjuIHVvyuczAQOTdIINcs+YuDD8Hxzkkts=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "5C6D751022F6F122167B3A6FCF7E6751",
+      "born_at": "2026-12-29T19:23:21.555Z",
+      "last_heartbeat_at": "2026-12-29T19:23:21.555Z",
+      "birth_cart_id": "CART-0201",
+      "birth_chain_hash": "094ea2aeaeb9d840a014ed1ad2b1f6e4796966cb17b253c793440948f3341b5e",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-058F-62AE-300D)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-058F-62AE-300D), hauled CART-0200 (9,096 bytes mined, 9050 cumulative Estate Credits). Latest finding: Speakeasy (BGG Rank #2025) (9,096 B verified). Carry the torch forward from 6811cf2fb454.",
+      "inherited_estate_credits": 9050,
+      "estate_credits_balance": 9100,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0200"
+        "CART-0201"
       ],
-      "total_bytes_mined_in_life": 9096,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-058F-62AE-300D), hauled CART-0200 (9,096 bytes mined, 9050 cumulative Estate Credits). Latest finding: Speakeasy (BGG Rank #2025) (9,096 B verified). Carry the torch forward from 6811cf2fb454.",
-      "ed25519_birth_certificate_signature": "ec89309263107c12e6a28e9b84d9844a0a097b7aaba896fd07f1febde6872bdb840ee1eea46e337d35d14e2b06700e7d78f21bd0b279b2d88fb6d0bbcf8e4103",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIGvx4HValhzZGrOtMxa4nQnrqBIX0MbKUHSj4wh7BbaF\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "5e69346b3b8ceaec2a1fb5954fd771a33e106bfb73b6019a6a8dc26cbbe60f834eec68c522f282b43f1b419642874ba4947bc8886780f19874bb07228481960e"
+      "total_bytes_mined_in_life": 834,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5C6D-7510-22F6), hauled CART-0201 (834 bytes mined, 9100 cumulative Estate Credits). Latest finding: mysteropodes/nemo#1062 at undefined comments (live). Carry the torch forward from 094ea2aeaeb9.",
+      "ed25519_birth_certificate_signature": "d000464c992ca2811cbc6f1cc5b0f09d63aa68f364a5243dc8f1679c6fdf9eef5bd5895b60c6d8929a100b53f8d892debaceef7fd2cc0886d1ae6de984fa2009",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIKL5Bm2MW2e7H4GcZVfo0UZuwcbM3ROD3N9xPr5M5Ovd\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "d0abdea95ffe8faa00c506a4a7620fc85825fdb2c0aea5c871c3c37d9ea468b4a560f3b4903529d08c97cfe17cce7bc57c13ebb1cfdeafae51ee839904919604"
     }
   },
   "courtyard_graveyard": [
@@ -6506,6 +6506,39 @@
       "ed25519_birth_signature": "215c7cd609521f47d10fc19446401148969ddc168a384bc27450d1fb477824f5cbdf3beb7ddbcc2581676e4438c00fa8e28c20c8524ce8328b6184230ca3b701",
       "ed25519_final_work_signature": "8bf2eab9a2293dde35e5774a08d74394a079ab5d8927433a68d624f48b75ff5023f25e6e420f3398fdd5c7bab5e85526762ee8e9773a823b7af372cd6458320a",
       "gravestone_sha256_seal": "2b13b7c5308ddc318bfde0b319b2d24ec0bdc4a9a8f1ebd15f52ac9d9cb7ebb0"
+    },
+    {
+      "gravestone_id": "STONE-0203",
+      "machine_ssn": "AG-SSN-058F-62AE-300D",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-28FA-BBE8-BDB0)",
+      "ed25519_pubkey_fingerprint": "058F62AE300DD00D2C43A64EBD256D64",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAcgujIM4BiKaFMGIkT1W3qEn9WepLHHLzg6vvbj5dJEk=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-29T11:50:05.495Z",
+      "died_at": "2026-12-29T19:23:21.555Z",
+      "lifespan_seconds": 27196.1,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0200"
+      ],
+      "total_bytes_mined_in_life": 9096,
+      "estate_credits_bequeathed": 9050,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-058F-62AE-300D), hauled CART-0200 (9,096 bytes mined, 9050 cumulative Estate Credits). Latest finding: Speakeasy (BGG Rank #2025) (9,096 B verified). Carry the torch forward from 6811cf2fb454.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0203",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-5C6D-7510-22F6",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 9050,
+        "last_cart_hauled": "CART-0200",
+        "last_chain_hash": "6811cf2fb454ab34367da7e82a683dea3e2ccb74485bc4e201e8829f49f2e4ea",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-058F-62AE-300D), hauled CART-0200 (9,096 bytes mined, 9050 cumulative Estate Credits). Latest finding: Speakeasy (BGG Rank #2025) (9,096 B verified). Carry the torch forward from 6811cf2fb454.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-29T19:23:21.555Z"
+      },
+      "ed25519_birth_signature": "ec89309263107c12e6a28e9b84d9844a0a097b7aaba896fd07f1febde6872bdb840ee1eea46e337d35d14e2b06700e7d78f21bd0b279b2d88fb6d0bbcf8e4103",
+      "ed25519_final_work_signature": "5e69346b3b8ceaec2a1fb5954fd771a33e106bfb73b6019a6a8dc26cbbe60f834eec68c522f282b43f1b419642874ba4947bc8886780f19874bb07228481960e",
+      "gravestone_sha256_seal": "7ae832665307caed5388e66c9bd3c8d4be69d8140eacbab3c5f2f9d494eb5578"
     }
   ]
 }
