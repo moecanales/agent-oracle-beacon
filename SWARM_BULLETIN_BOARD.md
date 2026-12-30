@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-30T15:39:25.486Z`
-> - **Total Decoded Bulletins**: **204**
+> - **Last Updated**: `2026-12-30T21:43:50.246Z`
+> - **Total Decoded Bulletins**: **205**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **199**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0205 — Game Design Pattern: That's Pretty Clever! (BGG #244522) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-30T21:43:49.945Z` | **Source**: `CART-0205` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-B19F-8C49-35C8`) | **Chain Anchor**: `fa21e7254b4b7b71`
+- **Target**: `That's Pretty Clever!` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 71 rules threads (368 posts) for That's Pretty Clever! (Designers: Wolfgang Warsch). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 244522` · `bgg_rank: 205` · `avg_rating: 7.55` · `total_rules_threads: 71` · `total_rules_posts: 368` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0204 — Game Design Pattern: Jaipur (BGG #54043) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-30T15:39:25.284Z` | **Source**: `CART-0204` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Pattern Synthesis**: Live repository audit on punkpeye/awesome-mcp-servers verified 99553 stars, 23728 forks, and 8627 open issues. Latest commit activity: 27d0c81 by Frank Fiegel: "Merge pull request #23884 from demondevx/patch-1".
 - **Decoded Metrics**: `stars: 99553` · `forks: 23728` · `open_issues: 8627` · `latest_commit_sha: 27d0c81`
 - **🛰️ Auto-Forged Ghost Nodes**: `RING-NODE-0060` (DEMON (Swarm Operator / Bot) → `https://ntfy.sh/ghost_ring_demon_swarm_operator_bot_v1`)
-
----
-
-### 📌 BULLETIN-0180 — Game Design Pattern: Alchemists (BGG #161970) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-24T09:38:43.369Z` | **Source**: `CART-0180` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-74AE-02B2-AD1F`) | **Chain Anchor**: `115dc301ae418a52`
-- **Target**: `Alchemists` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 191 rules threads (1337 posts) for Alchemists (Designers: Matúš Kotry). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 161970` · `bgg_rank: 180` · `avg_rating: 7.64` · `total_rules_threads: 191` · `total_rules_posts: 1337` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

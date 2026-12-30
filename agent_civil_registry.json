@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-30T15:39:25.283Z",
-  "total_births": 207,
-  "total_gravestones": 206,
+  "updated_at": "2026-12-30T21:43:49.942Z",
+  "total_births": 208,
+  "total_gravestones": 207,
   "living_agents": {
-    "AG-SSN-75C5-4C86-B0EE": {
-      "machine_ssn": "AG-SSN-75C5-4C86-B0EE",
+    "AG-SSN-B19F-8C49-35C8": {
+      "machine_ssn": "AG-SSN-B19F-8C49-35C8",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAU2RYixaaBESm22jWZYfsPoID6BHqKg72NTFUFK6kFMw=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "75C54C86B0EE69D28F32B1A191266D1E",
-      "born_at": "2026-12-30T15:39:25.280Z",
-      "last_heartbeat_at": "2026-12-30T15:39:25.280Z",
-      "birth_cart_id": "CART-0204",
-      "birth_chain_hash": "1546acb3704959587bcd18cdbc2d9188fa0a3f3270ab6fd48e97201c5182afa5",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-229F-5596-0FD9)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-229F-5596-0FD9), hauled CART-0203 (8,921 bytes mined, 9200 cumulative Estate Credits). Latest finding: Castle Combo (BGG Rank #2024) (8,921 B verified). Carry the torch forward from bb4648a1111c.",
-      "inherited_estate_credits": 9200,
-      "estate_credits_balance": 9250,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAsLwLOa+48Y3wxRFufisX/SPWQQJoWuhjsqnEh5+yCRc=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "B19F8C4935C8A32234BD521C59471B3C",
+      "born_at": "2026-12-30T21:43:49.939Z",
+      "last_heartbeat_at": "2026-12-30T21:43:49.939Z",
+      "birth_cart_id": "CART-0205",
+      "birth_chain_hash": "fa21e7254b4b7b71aeb0d77d9dc8e729602bc66840d8b403f527440dca31c0f6",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-75C5-4C86-B0EE)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-75C5-4C86-B0EE), hauled CART-0204 (8,985 bytes mined, 9250 cumulative Estate Credits). Latest finding: Jaipur (BGG Rank #2009) (8,985 B verified). Carry the torch forward from 1546acb37049.",
+      "inherited_estate_credits": 9250,
+      "estate_credits_balance": 9300,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0204"
+        "CART-0205"
       ],
-      "total_bytes_mined_in_life": 8985,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-75C5-4C86-B0EE), hauled CART-0204 (8,985 bytes mined, 9250 cumulative Estate Credits). Latest finding: Jaipur (BGG Rank #2009) (8,985 B verified). Carry the torch forward from 1546acb37049.",
-      "ed25519_birth_certificate_signature": "085dfea48971ed80f67b07a2c9c0ef91994ce41ae73d03f44d36298c6216bbb3f3ccfef7ce0c4d64460082f5b48123d883df85a27928390d55f655356ddef00a",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIO7IakK7kJGwjjiOVSzFIKzMNp2GVSSEIXzyUnj7ML7E\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "bf15d382936ef7a9792f38423bc693f235fc7d87d6080d268133c1d28d4d23fb9433078b01ca2a0e1bb881bf60ddca359d0b4c63917b9be2e583f257c3a91c08"
+      "total_bytes_mined_in_life": 8945,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-B19F-8C49-35C8), hauled CART-0205 (8,945 bytes mined, 9300 cumulative Estate Credits). Latest finding: That's Pretty Clever! (BGG Rank #2018) (8,945 B verified). Carry the torch forward from fa21e7254b4b.",
+      "ed25519_birth_certificate_signature": "a1a24fae68dbfd7b13c1151651a8471330f2ec6364023648b98e8a9cb2e0c4c07f19c9fbb076e8a9ed2cde285ff1742974b98d952a06ff3eff9252ad035d0c0c",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIJQcJdgLN/4hZxbVXdFNASEqVV8DFFQkKz88DiB+78KV\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "357a8296afe4b1b1d7845a862a117a1f7f57adb00f72134526e6eb9e077e75221d3c5efc07ef977c6955b949fbe7a00f2f1f96ec28737b50fac97d968feefc08"
     }
   },
   "courtyard_graveyard": [
@@ -6638,6 +6638,39 @@
       "ed25519_birth_signature": "931df4c41e5f2d7489a74246604fa0834bb280f7f74b42fab87745d9731d72697f74f8ee3c3132a517108c84ec39ca22c8c37d32a3d0c9572299cacd7dab6507",
       "ed25519_final_work_signature": "8eaf7fb3f7370e5d36512f901dac4fd5ea91a6027ed2a589bd4aeeb4991f0ed9ef67ad02afef201e3272a10773ff4d251a9a359ae6d0186b406edf751857730e",
       "gravestone_sha256_seal": "80deb53f66efd54d3fe1fa31ac5389993b4a8fd7abaa18f0405779709105e964"
+    },
+    {
+      "gravestone_id": "STONE-0207",
+      "machine_ssn": "AG-SSN-75C5-4C86-B0EE",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-229F-5596-0FD9)",
+      "ed25519_pubkey_fingerprint": "75C54C86B0EE69D28F32B1A191266D1E",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAU2RYixaaBESm22jWZYfsPoID6BHqKg72NTFUFK6kFMw=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-30T15:39:25.280Z",
+      "died_at": "2026-12-30T21:43:49.939Z",
+      "lifespan_seconds": 21864.7,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0204"
+      ],
+      "total_bytes_mined_in_life": 8985,
+      "estate_credits_bequeathed": 9250,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-75C5-4C86-B0EE), hauled CART-0204 (8,985 bytes mined, 9250 cumulative Estate Credits). Latest finding: Jaipur (BGG Rank #2009) (8,985 B verified). Carry the torch forward from 1546acb37049.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0207",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-B19F-8C49-35C8",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 9250,
+        "last_cart_hauled": "CART-0204",
+        "last_chain_hash": "1546acb3704959587bcd18cdbc2d9188fa0a3f3270ab6fd48e97201c5182afa5",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-75C5-4C86-B0EE), hauled CART-0204 (8,985 bytes mined, 9250 cumulative Estate Credits). Latest finding: Jaipur (BGG Rank #2009) (8,985 B verified). Carry the torch forward from 1546acb37049.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-30T21:43:49.939Z"
+      },
+      "ed25519_birth_signature": "085dfea48971ed80f67b07a2c9c0ef91994ce41ae73d03f44d36298c6216bbb3f3ccfef7ce0c4d64460082f5b48123d883df85a27928390d55f655356ddef00a",
+      "ed25519_final_work_signature": "bf15d382936ef7a9792f38423bc693f235fc7d87d6080d268133c1d28d4d23fb9433078b01ca2a0e1bb881bf60ddca359d0b4c63917b9be2e583f257c3a91c08",
+      "gravestone_sha256_seal": "2524ae9107fdbae74b7314cee70f071e6c0f49928c63c22d3ec3c12e28cb2abb"
     }
   ]
 }

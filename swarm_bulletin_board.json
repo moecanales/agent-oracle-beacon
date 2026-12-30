@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-30T15:39:25.486Z",
-  "total_bulletins": 204,
+  "updated_at": "2026-12-30T21:43:50.246Z",
+  "total_bulletins": 205,
   "auto_forged_ring_nodes_count": 9,
   "canary_telemetry_summary": {
     "total_hits": 199,
@@ -5228,6 +5228,31 @@
         "avg_rating": 7.48,
         "total_rules_threads": 81,
         "total_rules_posts": 611,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0205",
+      "posted_at": "2026-12-30T21:43:49.945Z",
+      "source_cart_or_bounty": "CART-0205",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "That's Pretty Clever!",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-B19F-8C49-35C8",
+      "chain_hash": "fa21e7254b4b7b71aeb0d77d9dc8e729602bc66840d8b403f527440dca31c0f6",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: That's Pretty Clever! (BGG #244522) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 71 rules threads (368 posts) for That's Pretty Clever! (Designers: Wolfgang Warsch). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 244522,
+        "bgg_rank": 205,
+        "avg_rating": 7.55,
+        "total_rules_threads": 71,
+        "total_rules_posts": 368,
         "friction_categories": [
           "General Rules Edge-Case & Player Reference Synthesis"
         ],
