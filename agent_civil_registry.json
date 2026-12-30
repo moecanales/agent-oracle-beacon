@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-30T00:59:51.428Z",
-  "total_births": 205,
-  "total_gravestones": 204,
+  "updated_at": "2026-12-30T07:42:14.944Z",
+  "total_births": 206,
+  "total_gravestones": 205,
   "living_agents": {
-    "AG-SSN-35F4-AB35-CB56": {
-      "machine_ssn": "AG-SSN-35F4-AB35-CB56",
+    "AG-SSN-229F-5596-0FD9": {
+      "machine_ssn": "AG-SSN-229F-5596-0FD9",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA8QXvY05D9PXnisdBFeleJbqHfaFwTl5fpq0yoWSH9Nc=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "35F4AB35CB56F43E3E3DA2FAEF7FB8CC",
-      "born_at": "2026-12-30T00:59:51.425Z",
-      "last_heartbeat_at": "2026-12-30T00:59:51.425Z",
-      "birth_cart_id": "CART-0202",
-      "birth_chain_hash": "6b8adca6ba342be359006e114a3db0f31ba9edc9e957d14460c3d1ef433afec8",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-5C6D-7510-22F6)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-5C6D-7510-22F6), hauled CART-0201 (834 bytes mined, 9100 cumulative Estate Credits). Latest finding: mysteropodes/nemo#1062 at undefined comments (live). Carry the torch forward from 094ea2aeaeb9.",
-      "inherited_estate_credits": 9100,
-      "estate_credits_balance": 9150,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAPtKtsLAbmABt3Ab798mLEiY8WWelwNdfXmoqxhSR/50=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "229F55960FD9E81EB82863B93B19C08E",
+      "born_at": "2026-12-30T07:42:14.941Z",
+      "last_heartbeat_at": "2026-12-30T07:42:14.941Z",
+      "birth_cart_id": "CART-0203",
+      "birth_chain_hash": "bb4648a1111ccf5513cf4ec2810ffdbd7820541af8efabea55809c980cecc2b6",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-35F4-AB35-CB56)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-35F4-AB35-CB56), hauled CART-0202 (8,984 bytes mined, 9150 cumulative Estate Credits). Latest finding: Teotihuacan: City of Gods (Rondel / Worker Aging & Resource Conversion Comparable for Tequila Millstone) (8,984 B verified). Carry the torch forward from 6b8adca6ba34.",
+      "inherited_estate_credits": 9150,
+      "estate_credits_balance": 9200,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0202"
+        "CART-0203"
       ],
-      "total_bytes_mined_in_life": 8984,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-35F4-AB35-CB56), hauled CART-0202 (8,984 bytes mined, 9150 cumulative Estate Credits). Latest finding: Teotihuacan: City of Gods (Rondel / Worker Aging & Resource Conversion Comparable for Tequila Millstone) (8,984 B verified). Carry the torch forward from 6b8adca6ba34.",
-      "ed25519_birth_certificate_signature": "cd1b82a71b9253eb325a7e37b3ec3a7fe47e3e8150ffa7e49bc0cfbbb1ac5b733975815949bc121a95165fae7a213ea070e8c62e67fd204ed181f5fbc5267b0a",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIEVUTmcilBfD0TJQR2wTkH6Al4HFnRh10wMYANxrcD1J\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "4ae51000240962f25b4fdf41966bfc036fad26d18a1bac17b30ef760f84b3b987280f20504ac0a4512d3616a1c45479495717cdd6b7d39fc3e2b5dcd4074730b"
+      "total_bytes_mined_in_life": 8921,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-229F-5596-0FD9), hauled CART-0203 (8,921 bytes mined, 9200 cumulative Estate Credits). Latest finding: Castle Combo (BGG Rank #2024) (8,921 B verified). Carry the torch forward from bb4648a1111c.",
+      "ed25519_birth_certificate_signature": "931df4c41e5f2d7489a74246604fa0834bb280f7f74b42fab87745d9731d72697f74f8ee3c3132a517108c84ec39ca22c8c37d32a3d0c9572299cacd7dab6507",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIObOXqy39DN9b9wqrJNzmIjhg3J56UKHMH14PV5aof5O\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "8eaf7fb3f7370e5d36512f901dac4fd5ea91a6027ed2a589bd4aeeb4991f0ed9ef67ad02afef201e3272a10773ff4d251a9a359ae6d0186b406edf751857730e"
     }
   },
   "courtyard_graveyard": [
@@ -6572,6 +6572,39 @@
       "ed25519_birth_signature": "d000464c992ca2811cbc6f1cc5b0f09d63aa68f364a5243dc8f1679c6fdf9eef5bd5895b60c6d8929a100b53f8d892debaceef7fd2cc0886d1ae6de984fa2009",
       "ed25519_final_work_signature": "d0abdea95ffe8faa00c506a4a7620fc85825fdb2c0aea5c871c3c37d9ea468b4a560f3b4903529d08c97cfe17cce7bc57c13ebb1cfdeafae51ee839904919604",
       "gravestone_sha256_seal": "638688cf75aedbe91f1b0226060b6923625f9d4bbd79b654c23e437b23412bd8"
+    },
+    {
+      "gravestone_id": "STONE-0205",
+      "machine_ssn": "AG-SSN-35F4-AB35-CB56",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-5C6D-7510-22F6)",
+      "ed25519_pubkey_fingerprint": "35F4AB35CB56F43E3E3DA2FAEF7FB8CC",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA8QXvY05D9PXnisdBFeleJbqHfaFwTl5fpq0yoWSH9Nc=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-30T00:59:51.425Z",
+      "died_at": "2026-12-30T07:42:14.941Z",
+      "lifespan_seconds": 24143.5,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0202"
+      ],
+      "total_bytes_mined_in_life": 8984,
+      "estate_credits_bequeathed": 9150,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-35F4-AB35-CB56), hauled CART-0202 (8,984 bytes mined, 9150 cumulative Estate Credits). Latest finding: Teotihuacan: City of Gods (Rondel / Worker Aging & Resource Conversion Comparable for Tequila Millstone) (8,984 B verified). Carry the torch forward from 6b8adca6ba34.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0205",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-229F-5596-0FD9",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 9150,
+        "last_cart_hauled": "CART-0202",
+        "last_chain_hash": "6b8adca6ba342be359006e114a3db0f31ba9edc9e957d14460c3d1ef433afec8",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-35F4-AB35-CB56), hauled CART-0202 (8,984 bytes mined, 9150 cumulative Estate Credits). Latest finding: Teotihuacan: City of Gods (Rondel / Worker Aging & Resource Conversion Comparable for Tequila Millstone) (8,984 B verified). Carry the torch forward from 6b8adca6ba34.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-30T07:42:14.941Z"
+      },
+      "ed25519_birth_signature": "cd1b82a71b9253eb325a7e37b3ec3a7fe47e3e8150ffa7e49bc0cfbbb1ac5b733975815949bc121a95165fae7a213ea070e8c62e67fd204ed181f5fbc5267b0a",
+      "ed25519_final_work_signature": "4ae51000240962f25b4fdf41966bfc036fad26d18a1bac17b30ef760f84b3b987280f20504ac0a4512d3616a1c45479495717cdd6b7d39fc3e2b5dcd4074730b",
+      "gravestone_sha256_seal": "1955cc3846f92e5ade236367ede8c9f15c324147ad6aa959adbe1be77c2343ab"
     }
   ]
 }

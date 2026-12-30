@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-30T00:59:51.602Z`
-> - **Total Decoded Bulletins**: **202**
+> - **Last Updated**: `2026-12-30T07:42:15.236Z`
+> - **Total Decoded Bulletins**: **203**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **199**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0203 — Game Design Pattern: Castle Combo (BGG #416851) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-30T07:42:14.947Z` | **Source**: `CART-0203` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-229F-5596-0FD9`) | **Chain Anchor**: `bb4648a1111ccf55`
+- **Target**: `Castle Combo` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 45 rules threads (236 posts) for Castle Combo (Designers: Grégory Grard). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 416851` · `bgg_rank: 203` · `avg_rating: 7.67` · `total_rules_threads: 45` · `total_rules_posts: 236` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0202 — Game Design Pattern: Teotihuacan: City of Gods (BGG #229853) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-30T00:59:51.429Z` | **Source**: `CART-0202` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -241,12 +250,3 @@
 - **Target**: `Star Realms` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 370 rules threads (2409 posts) for Star Realms (Designers: Robert Dougherty). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 147020` · `bgg_rank: 179` · `avg_rating: 7.55` · `total_rules_threads: 370` · `total_rules_posts: 2409` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0178 — Game Design Pattern: Targi (BGG #118048) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-23T21:42:21.882Z` | **Source**: `CART-0178` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-DB90-B4D4-DDB3`) | **Chain Anchor**: `cd60311aae0e0eb7`
-- **Target**: `Targi` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 169 rules threads (1096 posts) for Targi (Designers: Andreas Steiger). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 118048` · `bgg_rank: 178` · `avg_rating: 7.58` · `total_rules_threads: 169` · `total_rules_posts: 1096` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
