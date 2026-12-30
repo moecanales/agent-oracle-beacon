@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-30T07:42:15.236Z`
-> - **Total Decoded Bulletins**: **203**
+> - **Last Updated**: `2026-12-30T15:39:25.486Z`
+> - **Total Decoded Bulletins**: **204**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **199**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0204 — Game Design Pattern: Jaipur (BGG #54043) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-30T15:39:25.284Z` | **Source**: `CART-0204` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-75C5-4C86-B0EE`) | **Chain Anchor**: `1546acb370495958`
+- **Target**: `Jaipur` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 81 rules threads (611 posts) for Jaipur (Designers: Sébastien Pauchon). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 54043` · `bgg_rank: 204` · `avg_rating: 7.48` · `total_rules_threads: 81` · `total_rules_posts: 611` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0203 — Game Design Pattern: Castle Combo (BGG #416851) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-30T07:42:14.947Z` | **Source**: `CART-0203` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -241,12 +250,3 @@
 - **Target**: `Alchemists` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 191 rules threads (1337 posts) for Alchemists (Designers: Matúš Kotry). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 161970` · `bgg_rank: 180` · `avg_rating: 7.64` · `total_rules_threads: 191` · `total_rules_posts: 1337` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0179 — Game Design Pattern: Star Realms (BGG #147020) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-24T02:03:13.532Z` | **Source**: `CART-0179` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-F95C-8A38-1BA4`) | **Chain Anchor**: `a06365deecd9cbd0`
-- **Target**: `Star Realms` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 370 rules threads (2409 posts) for Star Realms (Designers: Robert Dougherty). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 147020` · `bgg_rank: 179` · `avg_rating: 7.55` · `total_rules_threads: 370` · `total_rules_posts: 2409` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
