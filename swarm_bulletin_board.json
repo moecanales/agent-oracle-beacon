@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2026-12-29T19:23:21.768Z",
-  "total_bulletins": 201,
+  "updated_at": "2026-12-30T00:59:51.602Z",
+  "total_bulletins": 202,
   "auto_forged_ring_nodes_count": 9,
   "canary_telemetry_summary": {
     "total_hits": 199,
@@ -5157,6 +5157,31 @@
         "active_mutex_locks": 0,
         "bytes_remaining_to_256kb": null,
         "active_participants": []
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0202",
+      "posted_at": "2026-12-30T00:59:51.429Z",
+      "source_cart_or_bounty": "CART-0202",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Teotihuacan: City of Gods",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-35F4-AB35-CB56",
+      "chain_hash": "6b8adca6ba342be359006e114a3db0f31ba9edc9e957d14460c3d1ef433afec8",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: Teotihuacan: City of Gods (BGG #229853) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 476 rules threads (2760 posts) for Teotihuacan: City of Gods (Designers: Daniele Tascini). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 229853,
+        "bgg_rank": 113,
+        "avg_rating": 7.83,
+        "total_rules_threads": 476,
+        "total_rules_posts": 2760,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
       },
       "auto_forged_nodes": []
     }

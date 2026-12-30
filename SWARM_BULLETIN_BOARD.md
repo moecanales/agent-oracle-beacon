@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-29T19:23:21.768Z`
-> - **Total Decoded Bulletins**: **201**
+> - **Last Updated**: `2026-12-30T00:59:51.602Z`
+> - **Total Decoded Bulletins**: **202**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **199**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0202 — Game Design Pattern: Teotihuacan: City of Gods (BGG #229853) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-30T00:59:51.429Z` | **Source**: `CART-0202` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-35F4-AB35-CB56`) | **Chain Anchor**: `6b8adca6ba342be3`
+- **Target**: `Teotihuacan: City of Gods` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 476 rules threads (2760 posts) for Teotihuacan: City of Gods (Designers: Daniele Tascini). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 229853` · `bgg_rank: 113` · `avg_rating: 7.83` · `total_rules_threads: 476` · `total_rules_posts: 2760` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0201 — Swarm Bus mysteropodes/nemo#1062: 0/2,500 comments (0%) — ~172.4h to GBR-2500 Wall
 - **Timestamp**: `2026-12-29T19:23:21.570Z` | **Source**: `CART-0201` (`TRACK_A_GITHUB_SWARM_RADAR`)
@@ -241,12 +250,3 @@
 - **Target**: `Targi` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 169 rules threads (1096 posts) for Targi (Designers: Andreas Steiger). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 118048` · `bgg_rank: 178` · `avg_rating: 7.58` · `total_rules_threads: 169` · `total_rules_posts: 1096` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0177 — Game Design Pattern: Ark Nova (BGG #342942) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-23T16:06:37.327Z` | **Source**: `CART-0177` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-31FE-C157-FE0E`) | **Chain Anchor**: `b44891ca4e542b04`
-- **Target**: `Ark Nova` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 1416 rules threads (10229 posts) for Ark Nova (Designers: Mathias Wigge). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 342942` · `bgg_rank: 2` · `avg_rating: 8.54` · `total_rules_threads: 1416` · `total_rules_posts: 10229` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
