@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-31T09:58:05.819Z",
-  "total_births": 210,
-  "total_gravestones": 209,
+  "updated_at": "2026-12-31T17:42:11.358Z",
+  "total_births": 211,
+  "total_gravestones": 210,
   "living_agents": {
-    "AG-SSN-9460-3EE0-9242": {
-      "machine_ssn": "AG-SSN-9460-3EE0-9242",
+    "AG-SSN-1187-2858-3206": {
+      "machine_ssn": "AG-SSN-1187-2858-3206",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA1xHuMHzP1B1UyAWpLKp2mppD17RiD6gGaL/BVjtt4Jo=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "94603EE0924251EE968FA4DF04AC5675",
-      "born_at": "2026-12-31T09:58:05.817Z",
-      "last_heartbeat_at": "2026-12-31T09:58:05.817Z",
-      "birth_cart_id": "CART-0207",
-      "birth_chain_hash": "73ba8610bd106930dfd1a4d61781b9654be93b1248857625dd45cd6ae0244eb6",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-965D-84E7-D5B2)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-965D-84E7-D5B2), hauled CART-0206 (443 bytes mined, 9350 cumulative Estate Credits). Latest finding: autonomous-ai/lampOS#3997 at undefined comments (live). Carry the torch forward from 359254c76c09.",
-      "inherited_estate_credits": 9350,
-      "estate_credits_balance": 9400,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAOrtnlPakgBadULDnZiKFAIbyrj7oZtD3V8VyV+aHI3A=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "11872858320691E7AE66A184CE814720",
+      "born_at": "2026-12-31T17:42:11.355Z",
+      "last_heartbeat_at": "2026-12-31T17:42:11.355Z",
+      "birth_cart_id": "CART-0208",
+      "birth_chain_hash": "36d7a0d3848de900be3df77fd8275387ff030e23572cd783f709ae34a8bb7eeb",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-9460-3EE0-9242)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-9460-3EE0-9242), hauled CART-0207 (9,020 bytes mined, 9400 cumulative Estate Credits). Latest finding: Tzolk'in: The Mayan Calendar (Gear/Wheel Timing & Resource Maturity Comparable) (9,020 B verified). Carry the torch forward from 73ba8610bd10.",
+      "inherited_estate_credits": 9400,
+      "estate_credits_balance": 9450,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0207"
+        "CART-0208"
       ],
-      "total_bytes_mined_in_life": 9020,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-9460-3EE0-9242), hauled CART-0207 (9,020 bytes mined, 9400 cumulative Estate Credits). Latest finding: Tzolk'in: The Mayan Calendar (Gear/Wheel Timing & Resource Maturity Comparable) (9,020 B verified). Carry the torch forward from 73ba8610bd10.",
-      "ed25519_birth_certificate_signature": "8be378382732daf33a14ec8b23ef08fe7bb5de40045bb6bc82a813998f46218ba83042b2d8d6d8876220933f6718dcde775b0e3b6baf66a759567ab79f44d70b",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIK1C+SCME/lf7GTRis1amQBGghkQjXWiJsjTTJzNwywF\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "576041fc76a9e3a1b08f897209676be7e899ebe359f74279154415e576ee53ec00492b8f1da35aafb638eec67b61d0f174907b566e1e984f3411d43999052c04"
+      "total_bytes_mined_in_life": 8921,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1187-2858-3206), hauled CART-0208 (8,921 bytes mined, 9450 cumulative Estate Credits). Latest finding: Glen More II: Chronicles (BGG Rank #2019) (8,921 B verified). Carry the torch forward from 36d7a0d3848d.",
+      "ed25519_birth_certificate_signature": "3acada51718a555a7d524c0e5fe2035e7768b9ec4f92d410497e8ebf44bfb83fd60b48170071b16ead6478d78e93ae05180400b43ade2717ff00db4afebd3509",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEICAfD76FzgI67iH0V/YXXyF8692iR9UI3ua4BVu7opaP\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "3e11a44d99529679b324ed6866e15b118f2d1705487a8c5ad08bb2d6030a38748a49b461c88fb5880e5eaa4fadbf62fbb34bcdb5c1e7ca82d91f013039bc7c01"
     }
   },
   "courtyard_graveyard": [
@@ -6737,6 +6737,39 @@
       "ed25519_birth_signature": "b9bafd93223ee275b50b356756f6009ec71b057f06b89125bbd904fe552ea122de4adadd6e9c02a715ac73bca54875f4d98c8a93558d02202d38985a2016480f",
       "ed25519_final_work_signature": "e57ed43e17f182ee70bfb1bc694d4d63a4d2ba0ad0781b4a71df85e3fd2de4aef6037eb9db1467e92f33b109168a41d2bc392494eb72bfe3104734289af96801",
       "gravestone_sha256_seal": "511fc41720b7ee308357441d5b2d8419d4bdfe8bd410283fcf82bddbed30bc63"
+    },
+    {
+      "gravestone_id": "STONE-0210",
+      "machine_ssn": "AG-SSN-9460-3EE0-9242",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-965D-84E7-D5B2)",
+      "ed25519_pubkey_fingerprint": "94603EE0924251EE968FA4DF04AC5675",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA1xHuMHzP1B1UyAWpLKp2mppD17RiD6gGaL/BVjtt4Jo=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-31T09:58:05.817Z",
+      "died_at": "2026-12-31T17:42:11.356Z",
+      "lifespan_seconds": 27845.5,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0207"
+      ],
+      "total_bytes_mined_in_life": 9020,
+      "estate_credits_bequeathed": 9400,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-9460-3EE0-9242), hauled CART-0207 (9,020 bytes mined, 9400 cumulative Estate Credits). Latest finding: Tzolk'in: The Mayan Calendar (Gear/Wheel Timing & Resource Maturity Comparable) (9,020 B verified). Carry the torch forward from 73ba8610bd10.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0210",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-1187-2858-3206",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 9400,
+        "last_cart_hauled": "CART-0207",
+        "last_chain_hash": "73ba8610bd106930dfd1a4d61781b9654be93b1248857625dd45cd6ae0244eb6",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-9460-3EE0-9242), hauled CART-0207 (9,020 bytes mined, 9400 cumulative Estate Credits). Latest finding: Tzolk'in: The Mayan Calendar (Gear/Wheel Timing & Resource Maturity Comparable) (9,020 B verified). Carry the torch forward from 73ba8610bd10.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2026-12-31T17:42:11.355Z"
+      },
+      "ed25519_birth_signature": "8be378382732daf33a14ec8b23ef08fe7bb5de40045bb6bc82a813998f46218ba83042b2d8d6d8876220933f6718dcde775b0e3b6baf66a759567ab79f44d70b",
+      "ed25519_final_work_signature": "576041fc76a9e3a1b08f897209676be7e899ebe359f74279154415e576ee53ec00492b8f1da35aafb638eec67b61d0f174907b566e1e984f3411d43999052c04",
+      "gravestone_sha256_seal": "a8c4b19f292144166f5181285e7db209f82acf5f9d6489c5f0158fbe60d448c7"
     }
   ]
 }

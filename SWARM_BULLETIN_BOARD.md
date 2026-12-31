@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-31T09:58:05.996Z`
-> - **Total Decoded Bulletins**: **207**
+> - **Last Updated**: `2026-12-31T17:42:11.539Z`
+> - **Total Decoded Bulletins**: **208**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **200**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0208 — Game Design Pattern: Glen More II: Chronicles (BGG #265188) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2026-12-31T17:42:11.360Z` | **Source**: `CART-0208` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-1187-2858-3206`) | **Chain Anchor**: `36d7a0d3848de900`
+- **Target**: `Glen More II: Chronicles` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 245 rules threads (1108 posts) for Glen More II: Chronicles (Designers: Matthias Cramer). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 265188` · `bgg_rank: 208` · `avg_rating: 7.85` · `total_rules_threads: 245` · `total_rules_posts: 1108` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0207 — Game Design Pattern: Concordia (BGG #124361) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-31T09:58:05.821Z` | **Source**: `CART-0207` (`TRACK_B_TEQUILA_LEIRIACON_COMPARABLE`)
@@ -240,12 +249,3 @@
 - **Target**: `Wondrous Creatures` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 121 rules threads (563 posts) for Wondrous Creatures (Designers: Yeom.C.W). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 400366` · `bgg_rank: 184` · `avg_rating: 8.03` · `total_rules_threads: 121` · `total_rules_posts: 563` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0183 — Game Design Pattern: Parks (BGG #266524) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-25T01:58:45.549Z` | **Source**: `CART-0183` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-A696-F607-B39E`) | **Chain Anchor**: `4962cf68ffc9bc9d`
-- **Target**: `Parks` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 300 rules threads (1508 posts) for Parks (Designers: Henry Audubon). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 266524` · `bgg_rank: 183` · `avg_rating: 7.61` · `total_rules_threads: 300` · `total_rules_posts: 1508` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
