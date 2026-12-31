@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2026-12-31T02:01:48.745Z",
+  "updated_at": "2026-12-31T09:58:05.821Z",
   "total_carts": 518,
-  "cursor_index": 206,
-  "last_chain_hash": "359254c76c09b992410162bdca69742a5381894bd16bd9e502c3b06a3639a15e",
-  "total_bytes_mined": 4412855,
+  "cursor_index": 207,
+  "last_chain_hash": "73ba8610bd106930dfd1a4d61781b9654be93b1248857625dd45cd6ae0244eb6",
+  "total_bytes_mined": 4421875,
   "shift_log": [
     {
       "shift_number": 1,
@@ -2476,6 +2476,18 @@
       "bytes_harvested": 443,
       "prev_chain_hash": "fa21e7254b4b7b71",
       "chain_hash": "359254c76c09b992"
+    },
+    {
+      "shift_number": 207,
+      "cart_id": "CART-0207",
+      "track": "TRACK_B_TEQUILA_LEIRIACON_COMPARABLE",
+      "target_ref": "Tzolk'in: The Mayan Calendar (Gear/Wheel Timing & Resource Maturity Comparable)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-9460-3EE0-9242",
+      "timestamp": "2026-12-31T09:58:05.821Z",
+      "bytes_harvested": 9020,
+      "prev_chain_hash": "359254c76c09b992",
+      "chain_hash": "73ba8610bd106930"
     }
   ],
   "carts": [
