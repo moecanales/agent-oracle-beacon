@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2026-12-31T22:56:55.736Z`
-> - **Total Decoded Bulletins**: **209**
+> - **Last Updated**: `2027-01-01T03:28:57.689Z`
+> - **Total Decoded Bulletins**: **210**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **201**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0210 — Game Design Pattern: Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases (BGG #2511) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2027-01-01T03:28:57.386Z` | **Source**: `CART-0210` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-4E62-F88A-EC84`) | **Chain Anchor**: `bc9327049fa77675`
+- **Target**: `Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 42 rules threads (250 posts) for Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases (Designers: Raymond Edwards). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 2511` · `bgg_rank: 210` · `avg_rating: 7.6` · `total_rules_threads: 42` · `total_rules_posts: 250` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0209 — Game Design Pattern: Kemet (BGG #127023) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2026-12-31T22:56:55.472Z` | **Source**: `CART-0209` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `google/A2A` | **Pattern Category**: `GITHUB_SWARM_REPO_TELEMETRY`
 - **Pattern Synthesis**: Live repository audit on google/A2A verified 0 stars, 0 forks, and 0 open issues. Latest commit activity: No recent commits.
 - **Decoded Metrics**: `stars: 0` · `forks: 0` · `open_issues: 0` · `latest_commit_sha: null`
-
----
-
-### 📌 BULLETIN-0185 — Game Design Pattern: Cartographers (BGG #263918) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-25T16:05:58.061Z` | **Source**: `CART-0185` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-DFDE-BC6B-121B`) | **Chain Anchor**: `16f8ce9d070bbe6b`
-- **Target**: `Cartographers` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 162 rules threads (991 posts) for Cartographers (Designers: Jordy Adan). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 263918` · `bgg_rank: 185` · `avg_rating: 7.55` · `total_rules_threads: 162` · `total_rules_posts: 991` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

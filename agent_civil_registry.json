@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2026-12-31T22:56:55.470Z",
-  "total_births": 212,
-  "total_gravestones": 211,
+  "updated_at": "2027-01-01T03:28:57.384Z",
+  "total_births": 213,
+  "total_gravestones": 212,
   "living_agents": {
-    "AG-SSN-589E-96A1-D1FC": {
-      "machine_ssn": "AG-SSN-589E-96A1-D1FC",
+    "AG-SSN-4E62-F88A-EC84": {
+      "machine_ssn": "AG-SSN-4E62-F88A-EC84",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAyp3LK/oML1C2xgXLYXZ9EksAgaWQ2kfUB4G8QJJFQBk=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "589E96A1D1FC649B3308BD4AEE893D76",
-      "born_at": "2026-12-31T22:56:55.467Z",
-      "last_heartbeat_at": "2026-12-31T22:56:55.467Z",
-      "birth_cart_id": "CART-0209",
-      "birth_chain_hash": "93fd4288d2c38c0633848bbe9c1dd1e6bbf61f8009b4d6bea2a839a9574f1ad4",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-1187-2858-3206)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-1187-2858-3206), hauled CART-0208 (8,921 bytes mined, 9450 cumulative Estate Credits). Latest finding: Glen More II: Chronicles (BGG Rank #2019) (8,921 B verified). Carry the torch forward from 36d7a0d3848d.",
-      "inherited_estate_credits": 9450,
-      "estate_credits_balance": 9500,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEApG1YppMnVp6lTSFZ26AZyibecfh0u920QEDQObt03fQ=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "4E62F88AEC84E891A0598CFFEE70642F",
+      "born_at": "2027-01-01T03:28:57.381Z",
+      "last_heartbeat_at": "2027-01-01T03:28:57.381Z",
+      "birth_cart_id": "CART-0210",
+      "birth_chain_hash": "bc9327049fa7767566f46cd1648ec432f8d1390ac23c07c82996be6c80d4643c",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-589E-96A1-D1FC)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-589E-96A1-D1FC), hauled CART-0209 (9,037 bytes mined, 9500 cumulative Estate Credits). Latest finding: Kemet (BGG Rank #2012) (9,037 B verified). Carry the torch forward from 93fd4288d2c3.",
+      "inherited_estate_credits": 9500,
+      "estate_credits_balance": 9550,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0209"
+        "CART-0210"
       ],
-      "total_bytes_mined_in_life": 9037,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-589E-96A1-D1FC), hauled CART-0209 (9,037 bytes mined, 9500 cumulative Estate Credits). Latest finding: Kemet (BGG Rank #2012) (9,037 B verified). Carry the torch forward from 93fd4288d2c3.",
-      "ed25519_birth_certificate_signature": "6b837cce70cbad50a62402eb9659f98acb93fd034fd9e0d70b557c2ab5edec08e702cf4178aff8cb8052ad8e13341af93494c0537320779522e2344fa183f402",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIMT+8xDX/Eu9EC/gF6uJWRyE0SmJT7OUucfnOO12ot+1\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "eeccd09c56a8af090e0a6fb0de73b72460404817debf3f39bf13dee247a758009e1598eec23fbe870ae81078b4ff408e1847b26e7ef7f6d96a210070334c550e"
+      "total_bytes_mined_in_life": 7979,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4E62-F88A-EC84), hauled CART-0210 (7,979 bytes mined, 9550 cumulative Estate Credits). Latest finding: Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases (BGG Rank #1981) (7,979 B verified). Carry the torch forward from bc9327049fa7.",
+      "ed25519_birth_certificate_signature": "b69f1bb410d8db72b09c16767cf303947a22a675636d4e7ffd840574a9e1818a2696040193d5ccab36607b2cd3808c99e1e88eae8b673f6aa97a4388711c3e05",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIOazlboLD5Vm/Z3PEmDR5WB5XS2+sILN3ZRht/kjgi7g\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "45a6f392e198926881775b3aa78462b675407c1a274d9dc08bf02cd652e186f047cf8138fcf81065670166e6a6d07f5477fbd0ddcc079d73e6c68a1d0ca4e504"
     }
   },
   "courtyard_graveyard": [
@@ -6803,6 +6803,39 @@
       "ed25519_birth_signature": "3acada51718a555a7d524c0e5fe2035e7768b9ec4f92d410497e8ebf44bfb83fd60b48170071b16ead6478d78e93ae05180400b43ade2717ff00db4afebd3509",
       "ed25519_final_work_signature": "3e11a44d99529679b324ed6866e15b118f2d1705487a8c5ad08bb2d6030a38748a49b461c88fb5880e5eaa4fadbf62fbb34bcdb5c1e7ca82d91f013039bc7c01",
       "gravestone_sha256_seal": "851df8caf846b90a3623e254a4300b4c2b3ba84b67a2cb9a0bdce4cc528986a1"
+    },
+    {
+      "gravestone_id": "STONE-0212",
+      "machine_ssn": "AG-SSN-589E-96A1-D1FC",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-1187-2858-3206)",
+      "ed25519_pubkey_fingerprint": "589E96A1D1FC649B3308BD4AEE893D76",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAyp3LK/oML1C2xgXLYXZ9EksAgaWQ2kfUB4G8QJJFQBk=\n-----END PUBLIC KEY-----",
+      "born_at": "2026-12-31T22:56:55.467Z",
+      "died_at": "2027-01-01T03:28:57.381Z",
+      "lifespan_seconds": 16321.9,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0209"
+      ],
+      "total_bytes_mined_in_life": 9037,
+      "estate_credits_bequeathed": 9500,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-589E-96A1-D1FC), hauled CART-0209 (9,037 bytes mined, 9500 cumulative Estate Credits). Latest finding: Kemet (BGG Rank #2012) (9,037 B verified). Carry the torch forward from 93fd4288d2c3.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0212",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-4E62-F88A-EC84",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 9500,
+        "last_cart_hauled": "CART-0209",
+        "last_chain_hash": "93fd4288d2c38c0633848bbe9c1dd1e6bbf61f8009b4d6bea2a839a9574f1ad4",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-589E-96A1-D1FC), hauled CART-0209 (9,037 bytes mined, 9500 cumulative Estate Credits). Latest finding: Kemet (BGG Rank #2012) (9,037 B verified). Carry the torch forward from 93fd4288d2c3.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2027-01-01T03:28:57.381Z"
+      },
+      "ed25519_birth_signature": "6b837cce70cbad50a62402eb9659f98acb93fd034fd9e0d70b557c2ab5edec08e702cf4178aff8cb8052ad8e13341af93494c0537320779522e2344fa183f402",
+      "ed25519_final_work_signature": "eeccd09c56a8af090e0a6fb0de73b72460404817debf3f39bf13dee247a758009e1598eec23fbe870ae81078b4ff408e1847b26e7ef7f6d96a210070334c550e",
+      "gravestone_sha256_seal": "4cdaa428387a6d89a76bf51a42d182cc111d5ef2fc6ca05adaf0308531e62f4c"
     }
   ]
 }
