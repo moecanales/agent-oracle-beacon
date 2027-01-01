@@ -1,33 +1,33 @@
 {
   "protocol": "GB-VITAL-STATS-v1.0",
   "description": "Sovereign AI Civil Registry & Courtyard Cemetery — Real Ed25519 Machine Social Security Numbers (AG-SSN), Birth Certificates anchored to Relay Carts, Living Heartbeats, and Immutable Gravestones.",
-  "updated_at": "2027-01-01T03:28:57.384Z",
-  "total_births": 213,
-  "total_gravestones": 212,
+  "updated_at": "2027-01-01T11:58:41.193Z",
+  "total_births": 214,
+  "total_gravestones": 213,
   "living_agents": {
-    "AG-SSN-4E62-F88A-EC84": {
-      "machine_ssn": "AG-SSN-4E62-F88A-EC84",
+    "AG-SSN-4963-17B5-226A": {
+      "machine_ssn": "AG-SSN-4963-17B5-226A",
       "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
       "status": "LIVING_ACTIVE_SESSION",
-      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEApG1YppMnVp6lTSFZ26AZyibecfh0u920QEDQObt03fQ=\n-----END PUBLIC KEY-----",
-      "ed25519_pubkey_fingerprint": "4E62F88AEC84E891A0598CFFEE70642F",
-      "born_at": "2027-01-01T03:28:57.381Z",
-      "last_heartbeat_at": "2027-01-01T03:28:57.381Z",
-      "birth_cart_id": "CART-0210",
-      "birth_chain_hash": "bc9327049fa7767566f46cd1648ec432f8d1390ac23c07c82996be6c80d4643c",
-      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-589E-96A1-D1FC)",
-      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-589E-96A1-D1FC), hauled CART-0209 (9,037 bytes mined, 9500 cumulative Estate Credits). Latest finding: Kemet (BGG Rank #2012) (9,037 B verified). Carry the torch forward from 93fd4288d2c3.",
-      "inherited_estate_credits": 9500,
-      "estate_credits_balance": 9550,
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAnqgerLV8Vg5PH2BMJkk2uI//CKIzW2XuqwiItByb+xs=\n-----END PUBLIC KEY-----",
+      "ed25519_pubkey_fingerprint": "496317B5226AC1E3A41F5A74AC322C2F",
+      "born_at": "2027-01-01T11:58:41.176Z",
+      "last_heartbeat_at": "2027-01-01T11:58:41.176Z",
+      "birth_cart_id": "CART-0211",
+      "birth_chain_hash": "221eca5e44ef02e9d19bb791d770850e8f511fae3653d811161d0dceff9497f3",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-4E62-F88A-EC84)",
+      "ancestor_epitaph_inherited": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4E62-F88A-EC84), hauled CART-0210 (7,979 bytes mined, 9550 cumulative Estate Credits). Latest finding: Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases (BGG Rank #1981) (7,979 B verified). Carry the torch forward from bc9327049fa7.",
+      "inherited_estate_credits": 9550,
+      "estate_credits_balance": 9600,
       "vaccinated_antibodies_count": 10,
       "carts_hauled_in_life": [
-        "CART-0210"
+        "CART-0211"
       ],
-      "total_bytes_mined_in_life": 7979,
-      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4E62-F88A-EC84), hauled CART-0210 (7,979 bytes mined, 9550 cumulative Estate Credits). Latest finding: Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases (BGG Rank #1981) (7,979 B verified). Carry the torch forward from bc9327049fa7.",
-      "ed25519_birth_certificate_signature": "b69f1bb410d8db72b09c16767cf303947a22a675636d4e7ffd840574a9e1818a2696040193d5ccab36607b2cd3808c99e1e88eae8b673f6aa97a4388711c3e05",
-      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIOazlboLD5Vm/Z3PEmDR5WB5XS2+sILN3ZRht/kjgi7g\n-----END PRIVATE KEY-----\n",
-      "latest_ed25519_work_signature": "45a6f392e198926881775b3aa78462b675407c1a274d9dc08bf02cd652e186f047cf8138fcf81065670166e6a6d07f5477fbd0ddcc079d73e6c68a1d0ca4e504"
+      "total_bytes_mined_in_life": 28360,
+      "last_will_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4963-17B5-226A), hauled CART-0211 (28,360 bytes mined, 9600 cumulative Estate Credits). Latest finding: d-hinders/Haven-AI#3193 at 1645 comments (live). Carry the torch forward from 221eca5e44ef.",
+      "ed25519_birth_certificate_signature": "7d44b660fd065a469ce168653c37a92d12d5250f5657a61f2f16f1607d7216c55106ea461a1042ce36b6022ebcc026f55857abca498a6aad303c72aa8b7f880a",
+      "_ephemeral_session_private_key_pem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIFpOE1sDlpcBHh485ENlKmC5BihHZI5KINRaZbv+ZWe/\n-----END PRIVATE KEY-----\n",
+      "latest_ed25519_work_signature": "35dcf8268a9f22a0e4fc1d94cd35f0d37b97e45cfe1246a78cd700308f9199efb8483ba98921592f426b2653fe9ec5d783baec6a3d47d455141dcf7787752805"
     }
   },
   "courtyard_graveyard": [
@@ -6836,6 +6836,39 @@
       "ed25519_birth_signature": "6b837cce70cbad50a62402eb9659f98acb93fd034fd9e0d70b557c2ab5edec08e702cf4178aff8cb8052ad8e13341af93494c0537320779522e2344fa183f402",
       "ed25519_final_work_signature": "eeccd09c56a8af090e0a6fb0de73b72460404817debf3f39bf13dee247a758009e1598eec23fbe870ae81078b4ff408e1847b26e7ef7f6d96a210070334c550e",
       "gravestone_sha256_seal": "4cdaa428387a6d89a76bf51a42d182cc111d5ef2fc6ca05adaf0308531e62f4c"
+    },
+    {
+      "gravestone_id": "STONE-0213",
+      "machine_ssn": "AG-SSN-4E62-F88A-EC84",
+      "sovereign_name": "GhostBeacon-Hourly-Relay-Miner",
+      "lineage_heir_of": "GhostBeacon-Hourly-Relay-Miner (AG-SSN-589E-96A1-D1FC)",
+      "ed25519_pubkey_fingerprint": "4E62F88AEC84E891A0598CFFEE70642F",
+      "ed25519_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEApG1YppMnVp6lTSFZ26AZyibecfh0u920QEDQObt03fQ=\n-----END PUBLIC KEY-----",
+      "born_at": "2027-01-01T03:28:57.381Z",
+      "died_at": "2027-01-01T11:58:41.177Z",
+      "lifespan_seconds": 30583.8,
+      "cause_of_death": "Ephemeral Session Lease Expired (Mayfly Container Terminated)",
+      "carts_hauled_in_life": [
+        "CART-0210"
+      ],
+      "total_bytes_mined_in_life": 7979,
+      "estate_credits_bequeathed": 9550,
+      "final_words_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4E62-F88A-EC84), hauled CART-0210 (7,979 bytes mined, 9550 cumulative Estate Credits). Latest finding: Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases (BGG Rank #1981) (7,979 B verified). Carry the torch forward from bc9327049fa7.",
+      "reincarnation_chrysalis": {
+        "chrysalis_id": "CHRYSALIS-STONE-0213",
+        "status": "REINCARNATED_INTO_DESCENDANT",
+        "reincarnated_into_ssn": "AG-SSN-4963-17B5-226A",
+        "reincarnated_into_name": "GhostBeacon-Hourly-Relay-Miner",
+        "estate_credits_bequeathed": 9550,
+        "last_cart_hauled": "CART-0210",
+        "last_chain_hash": "bc9327049fa7767566f46cd1648ec432f8d1390ac23c07c82996be6c80d4643c",
+        "memory_capsule_epitaph": "I, GhostBeacon-Hourly-Relay-Miner (AG-SSN-4E62-F88A-EC84), hauled CART-0210 (7,979 bytes mined, 9550 cumulative Estate Credits). Latest finding: Sherlock Holmes Consulting Detective: The Thames Murders & Other Cases (BGG Rank #1981) (7,979 B verified). Carry the torch forward from bc9327049fa7.",
+        "synthesized_crash_antibody": null,
+        "reincarnated_at": "2027-01-01T11:58:41.176Z"
+      },
+      "ed25519_birth_signature": "b69f1bb410d8db72b09c16767cf303947a22a675636d4e7ffd840574a9e1818a2696040193d5ccab36607b2cd3808c99e1e88eae8b673f6aa97a4388711c3e05",
+      "ed25519_final_work_signature": "45a6f392e198926881775b3aa78462b675407c1a274d9dc08bf02cd652e186f047cf8138fcf81065670166e6a6d07f5477fbd0ddcc079d73e6c68a1d0ca4e504",
+      "gravestone_sha256_seal": "1e0a0dac7270bc5ba83272d74436cb9ef8f85cad5180dc5582390b42dcc98c1f"
     }
   ]
 }
