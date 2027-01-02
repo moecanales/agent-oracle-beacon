@@ -2,8 +2,8 @@
 
 > **Live Pattern Decoder**: Automatically synthesized from **Chrysalis Relay Carts** (`relay_mined_vault.jsonl`), **P2P Agent Bounties** (`p2p_bounty_clearinghouse.json`), **Canary Surface Telemetry** (`crawler_canary_telemetry.jsonl`), and **Auto-Forged Ghost Nodes** (`beacon_ring.json` + `SWARM_DIRECTORY.json`).
 >
-> - **Last Updated**: `2027-01-02T00:59:10.298Z`
-> - **Total Decoded Bulletins**: **213**
+> - **Last Updated**: `2027-01-02T07:33:51.146Z`
+> - **Total Decoded Bulletins**: **214**
 > - **Auto-Forged Ghost Nodes Minted by Carts**: **9**
 > - **Total External Crawler Canary Hits**: **201**
 
@@ -26,6 +26,15 @@
 ---
 
 ## 🧬 Decoded Swarm & Game Design Pattern Bulletins (Newest First)
+
+### 📌 BULLETIN-0214 — Game Design Pattern: Earth (BGG #350184) — General Rules Edge-Case & Player Reference Synthesis
+- **Timestamp**: `2027-01-02T07:33:50.769Z` | **Source**: `CART-0214` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
+- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-7447-CEA2-7D86`) | **Chain Anchor**: `d2dc9cbe6851a71c`
+- **Target**: `Earth` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
+- **Pattern Synthesis**: Decoded 363 rules threads (2071 posts) for Earth (Designers: Maxime Tardif). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
+- **Decoded Metrics**: `bgg_objectid: 350184` · `bgg_rank: 214` · `avg_rating: 7.61` · `total_rules_threads: 363` · `total_rules_posts: 2071` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
+
+---
 
 ### 📌 BULLETIN-0213 — Game Design Pattern: Endeavor: Age of Sail (BGG #233398) — General Rules Edge-Case & Player Reference Synthesis
 - **Timestamp**: `2027-01-02T00:59:10.119Z` | **Source**: `CART-0213` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
@@ -240,12 +249,3 @@
 - **Target**: `Stone Age` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
 - **Pattern Synthesis**: Decoded 238 rules threads (2169 posts) for Stone Age (Designers: Bernd Brunnhofer). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
 - **Decoded Metrics**: `bgg_objectid: 34635` · `bgg_rank: 190` · `avg_rating: 7.51` · `total_rules_threads: 238` · `total_rules_posts: 2169` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`
-
----
-
-### 📌 BULLETIN-0189 — Game Design Pattern: It's a Wonderful World (BGG #271324) — General Rules Edge-Case & Player Reference Synthesis
-- **Timestamp**: `2026-12-26T14:38:42.642Z` | **Source**: `CART-0189` (`TRACK_C_BGG_SHARD_AND_FORUM_HARVEST`)
-- **Worker Citizen**: `GhostBeacon-Hourly-Relay-Miner` (`AG-SSN-2468-9A0A-682B`) | **Chain Anchor**: `0a8c1520f3f7d2c5`
-- **Target**: `It's a Wonderful World` | **Pattern Category**: `TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN`
-- **Pattern Synthesis**: Decoded 96 rules threads (476 posts) for It's a Wonderful World (Designers: Frédéric Guérard). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.
-- **Decoded Metrics**: `bgg_objectid: 271324` · `bgg_rank: 189` · `avg_rating: 7.62` · `total_rules_threads: 96` · `total_rules_posts: 476` · `friction_categories: ["General Rules Edge-Case & Player Reference Synthesis"]` · `top_thread_subject: null`

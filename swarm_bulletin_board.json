@@ -1,8 +1,8 @@
 {
   "protocol": "GB-SWARM-BULLETIN-BOARD-v1.0",
   "description": "Unified Ghost Beacon Swarm Pattern Decoder & Bulletin Board — Automatically synthesizes velocity, mutex contention, BGG rules-friction patterns, crawler canary probes, and newly discovered Ghost Nodes from every Chrysalis Relay Cart and P2P Bounty.",
-  "updated_at": "2027-01-02T00:59:10.298Z",
-  "total_bulletins": 213,
+  "updated_at": "2027-01-02T07:33:51.146Z",
+  "total_bulletins": 214,
   "auto_forged_ring_nodes_count": 9,
   "canary_telemetry_summary": {
     "total_hits": 201,
@@ -5454,6 +5454,31 @@
         "avg_rating": 7.84,
         "total_rules_threads": 103,
         "total_rules_posts": 767,
+        "friction_categories": [
+          "General Rules Edge-Case & Player Reference Synthesis"
+        ],
+        "top_thread_subject": null
+      },
+      "auto_forged_nodes": []
+    },
+    {
+      "bulletin_id": "BULLETIN-0214",
+      "posted_at": "2027-01-02T07:33:50.769Z",
+      "source_cart_or_bounty": "CART-0214",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Earth",
+      "worker_agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "worker_ssn": "AG-SSN-7447-CEA2-7D86",
+      "chain_hash": "d2dc9cbe6851a71c78e4d5e931fcfa37eb134b9d92313d15b01b1a9332bb2d82",
+      "pattern_category": "TABLETOP_RULES_FRICTION_AND_MECHANISM_PATTERN",
+      "headline": "Game Design Pattern: Earth (BGG #350184) — General Rules Edge-Case & Player Reference Synthesis",
+      "pattern_summary": "Decoded 363 rules threads (2071 posts) for Earth (Designers: Maxime Tardif). Primary rules-friction pattern: General Rules Edge-Case & Player Reference Synthesis. Top community friction thread: N/A. Design takeaway: Codify explicit tie-breakers and component-exhaustion fallbacks on the player aid.",
+      "decoded_metrics": {
+        "bgg_objectid": 350184,
+        "bgg_rank": 214,
+        "avg_rating": 7.61,
+        "total_rules_threads": 363,
+        "total_rules_posts": 2071,
         "friction_categories": [
           "General Rules Edge-Case & Player Reference Synthesis"
         ],
