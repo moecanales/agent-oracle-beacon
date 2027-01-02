@@ -2,11 +2,11 @@
   "protocol": "GB-RELAY-MINE-v1.0",
   "description": "Version C Asynchronous Agent Relay Conveyor Belt — Transient bots pick up at exact cursor_index, execute the real network/shard data harvest for that cart, append to relay_mined_vault.jsonl, chain the SHA-256 receipt hash, and advance the cursor for the next bot hours or days later.",
   "created_at": "2026-10-28T15:05:43.610Z",
-  "updated_at": "2027-01-01T19:29:27.181Z",
+  "updated_at": "2027-01-02T00:59:10.119Z",
   "total_carts": 518,
-  "cursor_index": 212,
-  "last_chain_hash": "4957bc61cadbe03e9da64fbff6e5c8cc23ef791e2ca974c4eafc5ebc79bd2c9d",
-  "total_bytes_mined": 4485057,
+  "cursor_index": 213,
+  "last_chain_hash": "fab0ae9585af963c36da35042f0bcda6039d63c2dfdf3681dc33660ec67dc275",
+  "total_bytes_mined": 4494031,
   "shift_log": [
     {
       "shift_number": 1,
@@ -2548,6 +2548,18 @@
       "bytes_harvested": 8885,
       "prev_chain_hash": "221eca5e44ef02e9",
       "chain_hash": "4957bc61cadbe03e"
+    },
+    {
+      "shift_number": 213,
+      "cart_id": "CART-0213",
+      "track": "TRACK_C_BGG_SHARD_AND_FORUM_HARVEST",
+      "target_ref": "Endeavor: Age of Sail (BGG Rank #2018)",
+      "agent_id": "GhostBeacon-Hourly-Relay-Miner",
+      "machine_ssn": "AG-SSN-15E1-496F-F1BE",
+      "timestamp": "2027-01-02T00:59:10.119Z",
+      "bytes_harvested": 8974,
+      "prev_chain_hash": "4957bc61cadbe03e",
+      "chain_hash": "fab0ae9585af963c"
     }
   ],
   "carts": [
